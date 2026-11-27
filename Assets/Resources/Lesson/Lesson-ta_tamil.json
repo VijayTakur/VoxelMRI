@@ -4,13 +4,13 @@
     "steps":  [
                   {
                       "step":  1,
-                      "title":  "[TA - Tamil] The scanner (Scanner Arimugam)",
+                      "title":  "ஸ்கேனர் (The Scanner)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "1.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Idhu oru MRI scanner: Idhu kaandham matrum radio alaigal moolam udalin utpurathai padam pidikkiradhu.",
+                                       "text":  "இது ஒரு எம்ஆர்ஐ ஸ்கேனர்: இது காந்தப்புலம் மற்றும் ரேடியோ அலைகள் மூலம் உடலின் உட்புறத்தை படம்பிடிக்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "scanner"
@@ -26,7 +26,7 @@
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Indha velli windings mukhya kaandhathai uruvaakkugindrana, 133 amperes minnottathai kondu sellugindrana.",
+                                       "text":  "இந்த வெள்ளி சுருள்கள் 133 ஆம்பியர் மின்னோட்டத்துடன் முக்கிய 1 டெஸ்லா காந்தப்புலத்தை உருவாக்குகின்றன.",
                                        "generic":  "These silver windings form the main magnet, carrying a steady current.",
                                        "refs":  [
                                                     "coil.b0"
@@ -42,7 +42,7 @@
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Avarrin pulam B0 bore vazhiyaaga 1 tesla-vil selgiradhu; indha kodugal adharkku vazhikaattugindrana.",
+                                       "text":  "அவற்றின் புலம், B0, ஒரு டெஸ்லாவில் துளை வழியாக செல்கிறது; இந்த கோடுகள் அதைக் காட்டுகின்றன.",
                                        "generic":  "Their field, B0, runs along the bore; these lines trace it.",
                                        "refs":  [
                                                     "field.b"
@@ -58,7 +58,7 @@
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Indha ambukal dhisaiyai kaattugindrana: Oodha niram Z, bore matrum pulathudan selgiradhu.",
+                                       "text":  "இந்த அம்புகள் திசைகளைக் காட்டுகின்றன: ஊதா Z துளை மற்றும் புலத்துடன் இயங்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "axis.z"
@@ -74,7 +74,7 @@
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Aaranju Y mele kaattugiradhu; Cyan X bore-in kurukke kaattugiradhu.",
+                                       "text":  "ஆரஞ்சு Y மேல்நோக்கி சுட்டுகிறது; சியான் X துளையின் குறுக்கே சுட்டுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "axis.y",
@@ -91,7 +91,7 @@
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Kaandhathukkul moondru gradient coils ullaana; ovvondrum pulathil maatram undaakkugiradhu.",
+                                       "text":  "காந்தத்தின் உள்ளே மூன்று சரிவு சுருள்கள் உள்ளன; ஒவ்வொன்றும் ஒரு திசையில் புலத்தை மாற்றுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "gradients"
@@ -107,7 +107,7 @@
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Ovvondrukkum dhisai niram ulladhu: X cyan, Y aaranju, Z oodha.",
+                                       "text":  "ஒவ்வொன்றும் அதன் திசையின் நிறத்தைக் கொண்டுள்ளது: X சுருள் சியான், Y ஆரஞ்சு, Z ஊதா.",
                                        "generic":  "",
                                        "refs":  [
                                                     "gradients"
@@ -123,7 +123,7 @@
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Coral RF coil anuppugiradhu; siriya loop tissue signal-ai perugiradhu.",
+                                       "text":  "பவள RF சுருள் கடத்துகிறது; சிறிய தங்க வளையம் திசுக்களின் சமிக்ஞையைப் பெறுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rf",
@@ -140,7 +140,7 @@
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Oru cable receive coil voltage-ai sampling electronics-ukku eduthu selgiradhu.",
+                                       "text":  "ஒரு கேபிள் ரிசீவ் சுருளின் மின்னழுத்தத்தை மாதிரி மற்றும் வடிகட்டுதல் மின்னணுவியலுக்கு கொண்டு செல்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rx",
@@ -157,7 +157,7 @@
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Bore-il kai ulladhu; scanner adhai slice by slice padam pidikkum.",
+                                       "text":  "ஒரு கை துளையில் உள்ளது; ஸ்கேனர் அதை துண்டு துண்டாக படம்பிடிக்கும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "hand"
@@ -174,13 +174,13 @@
                   },
                   {
                       "step":  2,
-                      "title":  "[TA - Tamil] From one spin to spatial encoding (Spin matrum Idanjaarntha Encoding)",
+                      "title":  "ஒரு சுழற்சியிலிருந்து இடஞ்சார்ந்த குறியாக்கம் வரை",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "2.14",
                                        "demo":  "single",
-                                       "text":  "[TA - Tamil] Oru hydrogen anuvil irundhu thodangavum: adhan spin kaandha tharunathai alikkiradhu.",
+                                       "text":  "ஒரு ஹைட்ரஜன் அணுக்கருவுடன் தொடங்குங்கள்: அதன் சுழற்சி காந்த திருப்புத்திறனை அளிக்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -196,7 +196,7 @@
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - This arrow shows the spin state\u0027s expectation value; its transverse component precesses around the field.",
+                                       "text":  "இந்த அம்பு சுழற்சி நிலையின் எதிர்பார்ப்பு மதிப்பைக் காட்டுகிறது; அதன் குறுக்கு கூறு புலத்தைச் சுற்றி சுழல்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -212,7 +212,7 @@
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - The local magnetic field sets the Larmor frequency; here we slow that precession.",
+                                       "text":  "உள்ளூர் காந்தப்புலம் லார்மோர் அதிர்வெண்ணை அமைக்கிறது; இங்கே நாம் அந்த சுழற்சியை மெதுவாக்குகிறோம்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -228,7 +228,7 @@
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - A resonant transverse RF field rotates the spin state, changing the moment\u0027s direction.",
+                                       "text":  "ஒரு ஒத்ததிர்வு RF புலம் சுழற்சி நிலையை சுழற்றி திருப்புத்திறனின் திசையை மாற்றுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -244,7 +244,7 @@
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Now fill this three-dimensional grid with identical small samples of hydrogen spins.",
+                                       "text":  "இப்போது இந்த முப்பரிமாண கட்டத்தை ஹைட்ரஜன் சுழற்சிகளின் சிறிய மாதிரிகளால் நிரப்பவும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -260,7 +260,7 @@
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Each sample sees the same ideal field and pulse, so all net moments tip together.",
+                                       "text":  "ஒவ்வொரு மாதிரியும் ஒரே மாதிரியான புலத்தையும் துடிப்பையும் காண்கிறது, எனவே அனைத்தும் ஒன்றாக சாய்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -276,7 +276,7 @@
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - After excitation, longitudinal magnetization recovers through energy exchange with the molecular surroundings.",
+                                       "text":  "தூண்டுதலுக்குப் பிறகு, மூலக்கூறு சூழலுடன் ஆற்றல் பரிமாற்றம் மூலம் நீளமான காந்தமாக்கல் மீட்கப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -292,7 +292,7 @@
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - T one is the time to recover about sixty-three percent of the missing longitudinal magnetization.",
+                                       "text":  "T1 என்பது இழந்த நீளமான காந்தமாக்கலில் சுமார் 63 சதவீதத்தை மீட்டெடுக்கும் நேரமாகும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -308,7 +308,7 @@
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Transverse coherence also decays: T two leaves about thirty-seven percent after one time constant.",
+                                       "text":  "குறுக்கு ஒத்திசைவும் குறைகிறது: T2 ஒரு நேர மாறிலிக்குப் பிறகு சுமார் 37 சதவீதத்தை விட்டுச்செல்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -324,7 +324,7 @@
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Now two materials have different relaxation times and local frequency offsets.",
+                                       "text":  "இப்போது இரண்டு பொருட்கள் வெவ்வேறு தளர்வு நேரங்களையும் உள்ளூர் அதிர்வெண் மாற்றங்களையும் கொண்டுள்ளன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -340,7 +340,7 @@
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Molecular motion and fluctuating magnetic interactions influence relaxation; shielding and susceptibility affect local resonance.",
+                                       "text":  "மூலக்கூறு இயக்கம் மற்றும் காந்த தொடர்புகள் தளர்வை பாதிக்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -356,7 +356,7 @@
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Electrical permittivity influences RF-field distribution; it alone does not determine these relaxation times.",
+                                       "text":  "மின் அனுமதிப்புத்திறன் RF புல விநியோகத்தை பாதிக்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -372,7 +372,7 @@
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - During RF excitation, G z makes resonance frequency vary with z across this volume.",
+                                       "text":  "RF தூண்டுதலின் போது Gz இந்த அளவு முழுவதும் Z உடன் அதிர்வெண் மாறுபாட்டை உருவாக்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -388,7 +388,7 @@
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - The RF frequency band excites a slab; these outer moments remain longitudinal.",
+                                       "text":  "RF அதிர்வெண் அலைவரிசை ஒரு அடுக்கை மட்டுமே தூண்டுகிறது; வெளிப்புற கூறுகள் அப்படியே இருக்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -404,7 +404,7 @@
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - During readout, G x makes precession frequency vary with x throughout the excited slice.",
+                                       "text":  "வாசிப்பின் போது Gx தூண்டப்பட்ட துண்டில் X முழுவதும் சுழற்சி அதிர்வெண்ணை மாற்றுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -420,7 +420,7 @@
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Positions sharing x contribute at the same frequency, so this measurement alone combines their contributions.",
+                                       "text":  "X ஐப் பகிர்ந்து கொள்ளும் நிலைகள் ஒரே அதிர்வெண்ணில் பங்களிக்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -436,7 +436,7 @@
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - A brief G y pulse accumulates different phases at different y positions.",
+                                       "text":  "ஒரு குறுகிய Gy துடிப்பு வெவ்வேறு Y நிலைகளில் வெவ்வேறு கட்டங்களை குவிக்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -452,7 +452,7 @@
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - When G y ends, its frequency shift ends, while the accumulated phase differences remain.",
+                                       "text":  "Gy முடியும் போது அதிர்வெண் மாற்றம் முடிகிறது, ஆனால் குவிந்த கட்ட வேறுபாடுகள் இருக்கும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -468,7 +468,7 @@
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Follow these two samples: they share x but occupy different y positions.",
+                                       "text":  "இந்த இரண்டு மாதிரிகளைப் பின்தொடரவும்: அவை X ஐப் பகிர்ந்து கொள்கின்றன ஆனால் வெவ்வேறு Y நிலைகளில் உள்ளன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -484,7 +484,7 @@
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Their first measurement adds both contributions: point eight plus point three gives one point one.",
+                                       "text":  "அவற்றின் முதல் அளவீடு இரண்டு பங்களிப்புகளையும் கூட்டுகிறது: 0.8 உடன் 0.3 கூட்டினால் 1.1 கிடைக்கும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -500,7 +500,7 @@
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - A second phase encoding makes their relative phase half a turn; their contributions now subtract.",
+                                       "text":  "இரண்டாவது கட்ட குறியாக்கம் அவற்றின் ஒப்பீட்டு கட்டத்தை அரை திருப்பமாக மாற்றுகிறது; இப்போது அவை கழிக்கப்படுகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -516,7 +516,7 @@
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Combining those two measurements recovers each contribution; many y positions require more independent encodings.",
+                                       "text":  "அந்த இரண்டு அளவீடுகளையும் இணைப்பதன் மூலம் ஒவ்வொரு பங்களிப்பும் மீட்கப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -532,7 +532,7 @@
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Each k-space sample combines the excited slice; a complete set reconstructs the spatial voxel values.",
+                                       "text":  "ஒவ்வொரு கே-ஸ்பேஸ் மாதிரியும் தூண்டப்பட்ட துண்டை இணைக்கிறது; ஒரு முழுமையான தொகுப்பு படத்தை உருவாக்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -760,13 +760,13 @@
                   },
                   {
                       "step":  3,
-                      "title":  "[TA - Tamil] Resonance (RF Othathirvu matrum Bloch)",
+                      "title":  "ஒத்ததிர்வு (Resonance \u0026 Bloch)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "3.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Indha pulathil, proton-gal 42.6 megahertz-il precess aagiradhu: Larmor frequency.",
+                                       "text":  "இந்த புலத்தில், புரோட்டான்கள் 42.6 மெகாஹெர்ட்ஸில் சுழல்கின்றன: இது லார்மோர் அதிர்வெண்.",
                                        "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
                                        "refs":  [
                                                     "closeup.lab",
@@ -787,7 +787,7 @@
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Avarrin suzhalvu inge medhuvaaga kaattappattulladhu, ovvoru 2 vinaadikkum oru sutru.",
+                                       "text":  "அவற்றின் சுழற்சி இங்கே மெதுவாக்கப்பட்டு, இரண்டு வினாடிகளுக்கு ஒரு திருப்பமாக காட்டப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "closeup.lab"
@@ -803,7 +803,7 @@
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Ippo RF coil-in minnottam B1 endra meliya kaantha pulathai undakkugiradhu, adhe frequency-il suzhalugiradhu.",
+                                       "text":  "இப்போது RF சுருள் அதே அதிர்வெண்ணில் சுழலும் பலவீனமான B1 புலத்தை உருவாக்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1",
@@ -824,7 +824,7 @@
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] RF Othathirvu matrum Bloch - These coral arrows show B1 filling the whole coil.",
+                                       "text":  "இந்த பவள அம்புகள் முழு சுருளையும் நிரப்பும் B1 புலத்தைக் காட்டுகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1"
@@ -844,7 +844,7 @@
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] RF Othathirvu matrum Bloch - The second view turns with that field, and time runs ten thousand times slower.",
+                                       "text":  "இரண்டாவது பார்வை அந்த புலத்துடன் சுழல்கிறது, மேலும் நேரம் பத்தாயிரம் மடங்கு மெதுவாக இயங்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "closeup.rot",
@@ -861,7 +861,7 @@
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] RF Othathirvu matrum Bloch - Near resonance, the rotating drive steadily tips the tissue\u0027s net magnetization.",
+                                       "text":  "ஒத்ததிர்வுக்கு அருகில், சுழலும் இயக்கி திசுக்களின் நிகர காந்தமாக்கலை சீராக சாய்க்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -881,7 +881,7 @@
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] RF Othathirvu matrum Bloch - The tipping adds up, though this field is 85 thousand times weaker than the magnet\u0027s.",
+                                       "text":  "இந்த புலம் காந்தத்தை விட 85,000 மடங்கு பலவீனமாக இருந்தாலும் சாய்வு கூடுகிறது.",
                                        "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
                                        "refs":  [
                                                     "closeup.rot",
@@ -902,7 +902,7 @@
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] RF Othathirvu matrum Bloch - Transverse magnetization is now strong, with matching phases across the excited tissue.",
+                                       "text":  "தூண்டப்பட்ட திசு முழுவதும் பொருந்தக்கூடிய கட்டங்களுடன் குறுக்கு காந்தமாக்கல் இப்போது வலுவாக உள்ளது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -923,13 +923,13 @@
                   },
                   {
                       "step":  4,
-                      "title":  "[TA - Tamil] Signal (Signal matrum Antenna Voltage)",
+                      "title":  "சமிக்ஞை கண்டறிதல் (Signal Detection)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "4.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Scanner-il, tipped proton-gal oru vinaadikkum 42.6 million murai suzhalgindrana.",
+                                       "text":  "ஸ்கேனரில், சாய்ந்த புரோட்டான்கள் வினாடிக்கு 42.6 மில்லியன் முறை சுழல்கின்றன.",
                                        "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
                                        "refs":  [
                                                     "spins.all"
@@ -949,7 +949,7 @@
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Maarugira kaandha flux receive loop-il voltage-ai induce seigiradhu.",
+                                       "text":  "மாறும் காந்தப்பாயம் ரிசீவ் லூப்பில் ஒரு மின்னழுத்தத்தை உருவாக்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rx"
@@ -969,7 +969,7 @@
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Receiver andha voltage-ai oru vinaadikku 122.88 million murai sample seigiradhu.",
+                                       "text":  "ரிசீவர் அந்த மின்னழுத்தத்தை நேரடியாக வினாடிக்கு 122.88 மில்லியன் முறை மாதிரியாக எடுக்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.adc"
@@ -989,7 +989,7 @@
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - It multiplies each sample by a cosine and a sine at the RF frequency.",
+                                       "text":  "இது ஒவ்வொரு மாதிரியையும் RF அதிர்வெண்ணில் கொசைன் மற்றும் சைன் மூலம் பெருக்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.mix"
@@ -1005,7 +1005,7 @@
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Filters keep the slow part: 32 thousand number pairs a second.",
+                                       "text":  "வடிகட்டிகள் மெதுவான பகுதியை வைத்திருக்கின்றன: வினாடிக்கு 32 ஆயிரம் எண் ஜோடிகள்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.filter"
@@ -1021,7 +1021,7 @@
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Each pair is this arrow, I and Q: the tipped magnetization as the coil sees it.",
+                                       "text":  "ஒவ்வொரு ஜோடியும் I மற்றும் Q அம்பு: சுருள் பார்க்கும் சாய்ந்த காந்தமாக்கல்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1037,7 +1037,7 @@
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Its colour is its phase, the same colours as the protons.",
+                                       "text":  "அதன் நிறம் அதன் கட்டமாகும், இது புரோட்டான்களின் அதே நிறங்களாகும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1053,7 +1053,7 @@
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Now time runs a hundred times faster.",
+                                       "text":  "இப்போது நேரம் நூறு மடங்கு வேகமாக ஓடுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1073,7 +1073,7 @@
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Each pair joins this line in the signal plot, drawn against time.",
+                                       "text":  "ஒவ்வொரு ஜோடியும் சிக்னல் வரைபடத்தில் நேரத்திற்கு எதிராக வரையப்பட்ட கோட்டுடன் இணைகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace"
@@ -1093,7 +1093,7 @@
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - The signal shrinks: across the hand the field differs by millionths, so protons drift apart.",
+                                       "text":  "சமிக்ஞை சுருங்குகிறது: கை முழுவதும் காந்தப்புலம் மாறுபடுவதால் புரோட்டான்கள் விலகிச் செல்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace",
@@ -1114,7 +1114,7 @@
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Each proton\u0027s tip fades, and its alignment along the field regrows.",
+                                       "text":  "ஒவ்வொரு புரோட்டானின் சாய்வும் மங்கி, புலத்தின் வழியே சீரமைப்பு மீண்டும் வளர்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1134,7 +1134,7 @@
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Muscle\u0027s tipped part fades within tens of milliseconds.",
+                                       "text":  "தசையின் சாய்ந்த பகுதி பத்து மில்லி விநாடிகளுக்குள் மங்கிவிடும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.kind:muscle"
@@ -1154,7 +1154,7 @@
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Signal matrum Antenna Voltage - Fat\u0027s fades more slowly, and fat\u0027s protons turn slightly slower, so their colour drifts.",
+                                       "text":  "கொழுப்பின் சமிக்ஞை மெதுவாக மங்கி, அவற்றின் நிறம் சற்று மாறுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.kind:fat"
@@ -1175,13 +1175,13 @@
                   },
                   {
                       "step":  5,
-                      "title":  "[TA - Tamil] Gradient (Gz Gradient Pulam)",
+                      "title":  "காந்த சரிவு (Magnetic Gradients)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "5.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Idaivelikku pin, proton-gal pulathudan thirumbi meendum tip aagindrana.",
+                                       "text":  "ஒரு இடைநிறுத்தத்திற்குப் பிறகு, புரோட்டான்கள் மீண்டும் களத்தில் வரிசையாகி சாய்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1197,7 +1197,7 @@
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Ivai Z gradient coils, oodha nirathil.",
+                                       "text":  "இவை ஊதா நிறத்தில் உள்ள Z சரிவு சுருள்கள்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1213,7 +1213,7 @@
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Avarrin minnottam pulse sequence-il, Gz varisaiyil therigiradhu.",
+                                       "text":  "அவற்றின் மின்னோட்டம் துடிப்பு வரிசையின் Gz வரிசையில் தோன்றும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "sequence"
@@ -1229,7 +1229,7 @@
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - It makes the field grow along the bore: the lines brighten where it is stronger.",
+                                       "text":  "இது துளை வழியாக புலத்தை வளரச் செய்கிறது: புலம் வலுவாக உள்ள இடங்களில் கோடுகள் பிரகாசிக்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b"
@@ -1249,7 +1249,7 @@
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - In the block, this violet arrow shows the field rising along z.",
+                                       "text":  "தொகுதியில், இந்த ஊதா அம்பு Z வழியே புலம் உயர்வதைக் காட்டுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field"
@@ -1269,7 +1269,7 @@
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - Each plane now precesses at its own frequency, so the colours twist along z.",
+                                       "text":  "ஒவ்வொரு தளமும் இப்போது அதன் சொந்த அதிர்வெண்ணில் சுழல்வதால் வண்ணங்கள் Z வழியே முறுக்குகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1289,7 +1289,7 @@
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - When the current stops, every plane shares one frequency again, and the twist stays.",
+                                       "text":  "மின்னோட்டம் நிறுத்தப்படும் போது, அனைத்து தளங்களும் மீண்டும் ஒரே அதிர்வெண்ணைப் பகிர்ந்து கொள்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1309,7 +1309,7 @@
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - With phases fanned out, the protons add up to almost nothing: the signal vanishes.",
+                                       "text":  "கட்டங்கள் விரிவடைவதால், புரோட்டான்கள் ஒன்றையொன்று ரத்து செய்கின்றன: சமிக்ஞை மறைந்துவிடும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1325,7 +1325,7 @@
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - Reversing the current unwinds the twist.",
+                                       "text":  "மின்னோட்டத்தை மாற்றுவது முறுக்கலை அவிழ்க்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1345,7 +1345,7 @@
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gz Gradient Pulam - The colours line up again, and the signal returns: an echo.",
+                                       "text":  "வண்ணங்கள் மீண்டும் சீரமைக்கப்பட்டு, சமிக்ஞை திரும்புகிறது: இது ஒரு எதிரொலி (Echo).",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal",
@@ -1363,13 +1363,13 @@
                   },
                   {
                       "step":  6,
-                      "title":  "[TA - Tamil] Slice (Slice Thervu matrum Pulse)",
+                      "title":  "துண்டு தேர்வு (Slice Selection)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "6.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Marroru idaivelikku pin, Z coils meendum minnottathai kondu sellugindrana.",
+                                       "text":  "மற்றொரு இடைநிறுத்தத்திற்குப் பிறகு, Z சுருள்கள் மீண்டும் மின்னோட்டத்தை கொண்டு செல்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1385,7 +1385,7 @@
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Ovvoru plane-in frequency-um bore vazhiyaaga koodugiradhu.",
+                                       "text":  "ஒவ்வொரு தளத்தின் அதிர்வெண்ணும் இப்போது துளை வழியாக சீராக உயர்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b",
@@ -1402,8 +1402,8 @@
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Z gradient active aaga irukkum podhu, indha pulse center frequency nadu plane-ai target seigiradhu.",
-                                       "generic":  "With the z gradient active, this pulse's centre frequency targets one plane.",
+                                       "text":  "Z சரிவு செயலில் உள்ள நிலையில், இந்த துடிப்பு நடுத்தர தளத்தை குறிவைக்கிறது.",
+                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1423,7 +1423,7 @@
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - Its field reaches the whole volume at once.",
+                                       "text":  "அதன் புலம் ஒரே நேரத்தில் முழு தொகுதியையும் சென்றடைகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1"
@@ -1443,7 +1443,7 @@
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - Only protons in a 1500-hertz band stay in step, so only their tipping adds up.",
+                                       "text":  "1500 ஹெர்ட்ஸ் அலைவரிசையில் உள்ள புரோட்டான்கள் மட்டுமே ஒத்திசைவில் தங்கி சாய்கின்றன.",
                                        "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
                                        "refs":  [
                                                     "spins.band"
@@ -1463,7 +1463,7 @@
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - Elsewhere the field slips past the protons, and its pushes cancel: they stay dim.",
+                                       "text":  "மற்ற இடங்களில் தள்ளுதல் ரத்து செய்யப்படுகிறது: அவை மங்கலாகவே இருக்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.off"
@@ -1483,7 +1483,7 @@
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - The tipped protons form a slab 5 millimetres thick.",
+                                       "text":  "சாய்ந்த புரோட்டான்கள் 5 மிமீ தடிமன் கொண்ட ஒரு அடுக்கை உருவாக்குகின்றன.",
                                        "generic":  "The tipped protons form one slab.",
                                        "refs":  [
                                                     "spins.band",
@@ -1500,7 +1500,7 @@
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - Its thickness is the pulse\u0027s bandwidth divided by how fast frequency changes along z.",
+                                       "text":  "அதன் தடிமன் துடிப்பின் அலைவரிசை மற்றும் அதிர்வெண் மாற்ற விகிதத்தைப் பொறுத்தது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1516,7 +1516,7 @@
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - Through the slab\u0027s thickness, their colours have drifted apart.",
+                                       "text":  "அடுக்கின் தடிமன் வழியாக அவற்றின் நிறங்கள் பிரிந்துவிட்டன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1532,7 +1532,7 @@
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Slice Thervu matrum Pulse - A reversed z pulse, half as long, brings them back in line.",
+                                       "text":  "பாதி நீளமுள்ள தலைகீழ் Z துடிப்பு அவற்றை மீண்டும் நேர்க்கோட்டிற்கு கொண்டுவருகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1553,13 +1553,13 @@
                   },
                   {
                       "step":  7,
-                      "title":  "[TA - Tamil] Readout (Gx Readout matrum Echo)",
+                      "title":  "அதிர்வெண் வாசிப்பு மற்றும் எதிரொலி (Readout)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "7.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Ivai X gradient coils, cyan nirathil.",
+                                       "text":  "இவை சியான் நிறத்தில் உள்ள X சரிவு சுருள்கள்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1579,7 +1579,7 @@
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Oru siriya reversed pulse mudhalil slab nirangalai X vazhiyaaga wind seigiradhu.",
+                                       "text":  "ஒரு குறுகிய தலைகீழ் துடிப்பு முதலில் அடுக்கின் வண்ணங்களை X வழியே முறுக்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1600,7 +1600,7 @@
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Piragu minnottam flip aagiradhu, receiver sampling thodangugiradhu.",
+                                       "text":  "பின்னர் மின்னோட்டம் மாறுகிறது, மற்றும் ரிசீவர் மாதிரிகளை எடுக்கத் தொடங்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1620,7 +1620,7 @@
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - The field now rises along x, as the cyan arrow shows.",
+                                       "text":  "சியான் அம்பு காட்டுவது போல புலம் இப்போது X வழியே உயர்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field",
@@ -1641,7 +1641,7 @@
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - So protons at each x precess at their own rate, unwinding the twist.",
+                                       "text":  "ஒவ்வொரு X-லும் உள்ள புரோட்டான்கள் தங்கள் சொந்த வேகத்தில் சுழன்று முறுக்கலை அவிழ்க்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1661,7 +1661,7 @@
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - Halfway, the twist is undone: one colour again, and the signal peaks.",
+                                       "text":  "பாதி வழியில் முறுக்கு அவிழ்ந்து, சமிக்ஞை உச்சத்தை அடைகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace",
@@ -1682,7 +1682,7 @@
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - Every sample is the sum over the whole slab at that instant.",
+                                       "text":  "ஒவ்வொரு மாதிரியும் அந்த கணத்தில் முழு அடுக்கின் கூட்டுத்தொகையாகும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1703,7 +1703,7 @@
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - Protons sharing an x but not a y turn alike, so this readout cannot separate them.",
+                                       "text":  "X ஐப் பகிர்ந்து கொள்ளும் புரோட்டான்கள் ஒரே மாதிரியாக மாறுவதால் இந்த வாசிப்பு அவற்றை பிரிக்க முடியாது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.col"
@@ -1723,7 +1723,7 @@
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - These samples fill one row of a table of measurements, called k-space.",
+                                       "text":  "இந்த மாதிரிகள் கே-ஸ்பேஸ் எனப்படும் அட்டவணையின் ஒரு வரிசையை நிரப்புகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1739,7 +1739,7 @@
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gx Readout matrum Echo - Along the row, kx counts the turns of x twist at each sample.",
+                                       "text":  "வரிசையில் kx ஒவ்வொரு மாதிரியிலும் X முறுக்கின் திருப்பங்களை கணக்கிடுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1756,13 +1756,13 @@
                   },
                   {
                       "step":  8,
-                      "title":  "[TA - Tamil] Phase (Gy Phase Encoding Kattam)",
+                      "title":  "கட்ட குறியாக்க கட்டம் (Phase Encoding)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "8.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Idaivelikku pin, adhe slab meendum excite aagiradhu.",
+                                       "text":  "ஒரு இடைநிறுத்தத்திற்குப் பிறகு, அதே அடுக்கு மீண்டும் தூண்டப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1778,7 +1778,7 @@
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Indha murai Y gradient coils, aaranju nirathil, mudhalil pulse kondu sellugindrana.",
+                                       "text":  "இந்த முறை ஆரஞ்சு நிற Y சரிவு சுருள்கள் முதலில் ஒரு துடிப்பைக் கொண்டு செல்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gy",
@@ -1799,7 +1799,7 @@
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Pulam ippodhu Y vazhiyaaga koodugiradhu.",
+                                       "text":  "புலம் இப்போது Y வழியே உயர்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field",
@@ -1820,7 +1820,7 @@
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gy Phase Encoding Kattam - Protons higher up precess faster, and the colours twist along y.",
+                                       "text":  "மேலே உள்ள புரோட்டான்கள் வேகமாக சுழன்று வண்ணங்கள் Y வழியே முறுக்குகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1840,7 +1840,7 @@
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gy Phase Encoding Kattam - When the current stops, the twist stays.",
+                                       "text":  "மின்னோட்டம் நிற்கும் போது முறுக்கு அப்படியே இருக்கும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1856,7 +1856,7 @@
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gy Phase Encoding Kattam - Its number of turns, ky, is set by the pulse\u0027s strength times its duration.",
+                                       "text":  "அதன் திருப்பங்களின் எண்ணிக்கை ky துடிப்பின் வலிமை மற்றும் கால அளவால் நிர்ணயிக்கப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gy",
@@ -1873,7 +1873,7 @@
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gy Phase Encoding Kattam - The readout then runs as before.",
+                                       "text":  "பின்னர் வாசிப்பு முன்பு போலவே இயங்குகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1893,7 +1893,7 @@
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gy Phase Encoding Kattam - Each sample now adds up the slab\u0027s protons with the y twist included.",
+                                       "text":  "ஒவ்வொரு மாதிரியும் இப்போது Y முறுக்குடன் அடுக்கின் புரோட்டான்களைச் சேர்க்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1914,7 +1914,7 @@
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Gy Phase Encoding Kattam - These samples fill a different row of k-space.",
+                                       "text":  "இந்த மாதிரிகள் கே-ஸ்பேஸின் வேறு வரிசையை நிரப்புகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1935,13 +1935,13 @@
                   },
                   {
                       "step":  9,
-                      "title":  "[TA - Tamil] Image (K-Space matrum 2D Padam)",
+                      "title":  "கே-ஸ்பேஸ் மற்றும் பட மறுசீரமைப்பு (Image)",
                       "strobe":  "rows",
                       "cues":  [
                                    {
                                        "id":  "9.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Scanner idhai meendum seigiradhu, ovvoru muraiyum oru maattrru Y pulse-udan.",
+                                       "text":  "ஸ்கேனர் ஒவ்வொரு முறையும் வெவ்வேறு Y துடிப்புடன் இதை மீண்டும் செய்கிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1957,7 +1957,7 @@
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Inge ovvoru repetition-um adhan echo-vil mattum therigiradhu.",
+                                       "text":  "இங்கே ஒவ்வொரு மறுநிகழ்வும் அதன் எதிரொலியில் மட்டுமே காட்டப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1973,7 +1973,7 @@
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Adhiga sutrugal K-space naduvilirundhu dhooramaana varisaigalai nirappugindrana.",
+                                       "text":  "அதிக திருப்பங்கள் கே-ஸ்பேஸின் மையத்திலிருந்து தொலைவில் உள்ள வரிசைகளை நிரப்புகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace"
@@ -1989,7 +1989,7 @@
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] K-Space matrum 2D Padam - The image forms where the slab is, sharpening as rows arrive.",
+                                       "text":  "வரிசைகள் வர வர, அடுக்கு இருக்கும் இடத்தில் படம் கூர்மையாகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image.slabs",
@@ -2006,7 +2006,7 @@
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] K-Space matrum 2D Padam - For each point, the samples are added again with that point\u0027s twists undone.",
+                                       "text":  "ஒவ்வொரு புள்ளிக்கும் அந்த புள்ளியின் திருப்பங்கள் நீக்கப்பட்டு மாதிரிகள் மீண்டும் சேர்க்கப்படுகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2022,7 +2022,7 @@
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] K-Space matrum 2D Padam - Only that point\u0027s own signal adds up; the rest cancels.",
+                                       "text":  "அந்த புள்ளியின் சொந்த சமிக்ஞை மட்டுமே கூடுகிறது; மீதமுள்ளவை ரத்து செய்யப்படுகின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2038,7 +2038,7 @@
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] K-Space matrum 2D Padam - Rows with few turns carry the most signal; outer rows add the fine detail.",
+                                       "text":  "சில திருப்பங்களைக் கொண்ட வரிசைகள் அதிக சமிக்ஞையைக் கொண்டு செல்கின்றன; வெளிப்புற வரிசைகள் நுண்ணிய விவரங்களைச் சேர்க்கின்றன.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace"
@@ -2055,13 +2055,13 @@
                   },
                   {
                       "step":  10,
-                      "title":  "[TA - Tamil] Volume (Muzhumai 3D Volume Scan)",
+                      "title":  "முழுமையான 3D தொகுதி ஸ்கேன் (Volume)",
                       "strobe":  "slices",
                       "cues":  [
                                    {
                                        "id":  "10.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] RF frequency maatri bore vazhiyaaga matching plane-ai nagarthavum.",
+                                       "text":  "RF அதிர்வெண்ணை மாற்றுவது பொருந்தும் தளத்தை துளை வழியாக நகர்த்துகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "hand.glow",
@@ -2078,7 +2078,7 @@
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Ovvoru slab-um adhe muraiyil excite matrum alavida padugiradhu.",
+                                       "text":  "ஒவ்வொரு அடுக்கையும் அதே வழியில் தூண்டி அளவிடப்படுகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image.slabs"
@@ -2094,7 +2094,7 @@
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Muzhu stack kai-ai moodugiradhu, ovvoru slice-um alavitta pinba serkkappadugiradhu.",
+                                       "text":  "முழு அடுக்கானது கையை மூடுகிறது, ஒவ்வொரு துண்டும் அளவிடப்பட்ட பின்னரே சேர்க்கப்படும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "recon",
@@ -2111,7 +2111,7 @@
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Muzhumai 3D Volume Scan - Its brightness comes from each tissue\u0027s protons and how fast they relax.",
+                                       "text":  "அதன் பிரகாசம் திசுக்களின் புரோட்டான்கள் மற்றும் அவை எவ்வளவு விரைவாக தளர்கின்றன என்பதிலிருந்து வருகிறது.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2127,7 +2127,7 @@
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Muzhumai 3D Volume Scan - Cortical bone and tendon lose their signal within a millisecond, so they stay dark.",
+                                       "text":  "எலும்பு மற்றும் தசைநார்கள் ஒரு மில்லி விநாடிக்குள் சமிக்ஞையை இழக்கின்றன, எனவே அவை இருட்டாகவே இருக்கும்.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2143,7 +2143,7 @@
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Muzhumai 3D Volume Scan - Every sample, row and image here came from the protons you watched.",
+                                       "text":  "இங்குள்ள ஒவ்வொரு மாதிரி, வரிசை மற்றும் படமும் நீங்கள் பார்த்த புரோட்டான்களிலிருந்து வந்தவை.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all",

@@ -4,13 +4,13 @@
     "steps":  [
                   {
                       "step":  1,
-                      "title":  "[TE - Telugu] The scanner (Scanner Parichayam)",
+                      "title":  "స్కానర్ (The Scanner)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "1.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Idhi MRI scanner: Idhi ayaskaantatvam mariyu radio tarangaalatho shareeram lopali bhaaganni scan chesthundi.",
+                                       "text":  "ఇది ఒక MRI స్కానర్: ఇది అయస్కాంత క్షేత్రం మరియు రేడియో తరంగాలతో శరీర అంతర్గత భాగాలను చిత్రీకరిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "scanner"
@@ -26,7 +26,7 @@
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ee vendi windings mukhyamaina magnet erparusthaayi, 133 amperes sthira current nu theeskuntaayi.",
+                                       "text":  "ఈ వెండి వైండింగ్‌లు 133 ఆంపియర్ల కరెంట్‌తో ప్రధాన 1 టెస్లా అయస్కాంత క్షేత్రాన్ని ఏర్పరుస్తాయి.",
                                        "generic":  "These silver windings form the main magnet, carrying a steady current.",
                                        "refs":  [
                                                     "coil.b0"
@@ -42,7 +42,7 @@
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Vaati kshetram B0 bore venta 1 tesla daggara nadusthundi; ee geethalu daanni trace chesthaayi.",
+                                       "text":  "వాటి క్షేత్రం, B0, ఒక టెస్లా వద్ద బోర్ వెంట నడుస్తుంది; ఈ గీతలు దానిని సూచిస్తాయి.",
                                        "generic":  "Their field, B0, runs along the bore; these lines trace it.",
                                        "refs":  [
                                                     "field.b"
@@ -58,7 +58,7 @@
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ee baanaalu dishulanu soochisthaayi: Violet lo Z, bore mariyu kshetram tho nadusthundi.",
+                                       "text":  "ఈ బాణాలు దిశలను చూపుతాయి: ఊదా Z బోర్ మరియు క్షేత్రం వెంట నడుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "axis.z"
@@ -74,7 +74,7 @@
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Orange Y paiki choopisthundi; Cyan X bore ki addamga choopisthundi.",
+                                       "text":  "నారింజ Y పైకి చూపుతుంది; సియాన్ X బోర్ అడ్డంగా చూపుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "axis.y",
@@ -91,7 +91,7 @@
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Magnet lopala moodu gradient coils unnaayi; prathidi kshetram lo maarpu thesthundhi.",
+                                       "text":  "అయస్కాంతం లోపల మూడు గ్రేడియంట్ కాయిల్స్ ఉన్నాయి; ప్రతి ఒక్కటి ఒక దిశలో క్షేత్రాన్ని మారుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "gradients"
@@ -107,7 +107,7 @@
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Prathidaaniki daani disha rangu untundhi: X coils cyan, Y orange, Z violet.",
+                                       "text":  "ప్రతి దానికి దాని దిశ రంగు ఉంటుంది: X కాయిల్ సియాన్, Y నారింజ, Z ఊదా.",
                                        "generic":  "",
                                        "refs":  [
                                                     "gradients"
@@ -123,7 +123,7 @@
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Coral RF coil transmit chesthundhi; chinna loop tissue signal nu receive chesthundhi.",
+                                       "text":  "కోరల్ RF కాయిల్ ప్రసారం చేస్తుంది; చిన్న బంగారు లూప్ కణజాలం యొక్క సంకేతాన్ని అందుకుంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rf",
@@ -140,7 +140,7 @@
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Oka cable receive coil voltage nu sampling electronics loki theeskunthundi.",
+                                       "text":  "కేబుల్ రిసీవ్ కాయిల్ యొక్క వోల్టేజ్‌ను సాంప్లింగ్ మరియు ఫిల్టరింగ్ ఎలక్ట్రానిక్స్‌లోకి తీసుకువెళుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rx",
@@ -157,7 +157,7 @@
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Bore lo cheyi unchabadindhi; scanner daanni slice by slice chithristundhi.",
+                                       "text":  "ఒక చేయి బోర్ లో ఉంది; స్కానర్ దానిని స్లైస్ బై స్లైస్ గా చిత్రీకరిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "hand"
@@ -174,13 +174,13 @@
                   },
                   {
                       "step":  2,
-                      "title":  "[TE - Telugu] From one spin to spatial encoding (Spin mariyu Pradesika Encoding)",
+                      "title":  "ఒకే స్పిన్ నుండి ప్రాదేశిక ఎన్‌కోడింగ్ వరకు",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "2.14",
                                        "demo":  "single",
-                                       "text":  "[TE - Telugu] Oka hydrogen nucleus tho prarambhinchandi: daani spin ayaskaanta moment isthundi.",
+                                       "text":  "ఒక హైడ్రోజన్ కేంద్రకంతో ప్రారంభించండి: దాని స్పిన్ అయస్కాంత భ్రామకాన్ని ఇస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -196,7 +196,7 @@
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - This arrow shows the spin state\u0027s expectation value; its transverse component precesses around the field.",
+                                       "text":  "ఈ బాణం స్పిన్ స్థితిని చూపుతుంది; దాని విలోమ భాగం క్షేత్రం చుట్టూ తిరుగుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -212,7 +212,7 @@
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - The local magnetic field sets the Larmor frequency; here we slow that precession.",
+                                       "text":  "స్థానిక అయస్కాంత క్షేత్రం లార్మోర్ ఫ్రీక్వెన్సీని నిర్ణయిస్తుంది; ఇక్కడ మనం భ్రమణాన్ని నెమ్మదింపజేస్తాము.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -228,7 +228,7 @@
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - A resonant transverse RF field rotates the spin state, changing the moment\u0027s direction.",
+                                       "text":  "అనునాద RF క్షేత్రం స్పిన్ స్థితిని తిప్పి అయస్కాంత భ్రామకం దిశను మారుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -244,7 +244,7 @@
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Now fill this three-dimensional grid with identical small samples of hydrogen spins.",
+                                       "text":  "ఇప్పుడు ఈ 3D గ్రిడ్‌ను హైడ్రోజన్ స్పిన్‌ల చిన్న నమూనాలతో నింపండి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -260,7 +260,7 @@
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Each sample sees the same ideal field and pulse, so all net moments tip together.",
+                                       "text":  "ప్రతి నమూనా ఒకే క్షేత్రాన్ని చూస్తుంది, కాబట్టి అన్ని భ్రామకాలు కలిసి వంగుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -276,7 +276,7 @@
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - After excitation, longitudinal magnetization recovers through energy exchange with the molecular surroundings.",
+                                       "text":  "ఉత్తేజం తర్వాత, అణువుల మధ్య శక్తి మార్పిడి ద్వారా రేఖాంశ అయస్కాంతీకరణ కోలుకుంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -292,7 +292,7 @@
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - T one is the time to recover about sixty-three percent of the missing longitudinal magnetization.",
+                                       "text":  "T1 అనేది కోల్పోయిన రేఖాంశ అయస్కాంతీకరణలో దాదాపు 63 శాతాన్ని తిరిగి పొందే సమయం.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -308,7 +308,7 @@
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Transverse coherence also decays: T two leaves about thirty-seven percent after one time constant.",
+                                       "text":  "విలోమ సమన్వయం కూడా తగ్గుతుంది: T1 ఒక సమయ స్థిరాంకం తర్వాత దాదాపు 37 శాతాన్ని వదిలివేస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -324,7 +324,7 @@
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Now two materials have different relaxation times and local frequency offsets.",
+                                       "text":  "రెండు వేర్వేరు పదార్థాలు వేర్వేరు విశ్రాంతి సమయాలు మరియు పౌనఃపున్య ఆఫ్‌సెట్‌లను కలిగి ఉంటాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -340,7 +340,7 @@
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Molecular motion and fluctuating magnetic interactions influence relaxation; shielding and susceptibility affect local resonance.",
+                                       "text":  "పరమాణు కదలిక మరియు పరస్పర చర్యలు విశ్రాంతి సమయాన్ని ప్రభావితం చేస్తాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -356,7 +356,7 @@
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Electrical permittivity influences RF-field distribution; it alone does not determine these relaxation times.",
+                                       "text":  "విద్యుత్ పర్మిటివిటీ RF ఫీల్డ్ పంపిణీని ప్రభావితం చేస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -372,7 +372,7 @@
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - During RF excitation, G z makes resonance frequency vary with z across this volume.",
+                                       "text":  "RF ఉద్దీపన సమయంలో Gz Z అక్షం వెంట పౌనఃపున్యంలో వైవిధ్యాన్ని తెస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -388,7 +388,7 @@
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - The RF frequency band excites a slab; these outer moments remain longitudinal.",
+                                       "text":  "RF ఫ్రీక్వెన్సీ బ్యాండ్ ఒక భాగాన్ని మాత్రమే ఉత్తేజపరుస్తుంది; బయటి స్పిన్లు అలాగే ఉంటాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -404,7 +404,7 @@
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - During readout, G x makes precession frequency vary with x throughout the excited slice.",
+                                       "text":  "రీడౌట్ సమయంలో Gx ఉత్తేజిత స్లైస్‌లో X వెంట భ్రమణ ఫ్రీక్వెన్సీని మారుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -420,7 +420,7 @@
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Positions sharing x contribute at the same frequency, so this measurement alone combines their contributions.",
+                                       "text":  "ఒకే X ఉన్న స్థానాలు ఒకే ఫ్రీక్వెన్సీలో సంకేతాన్ని అందిస్తాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -436,7 +436,7 @@
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - A brief G y pulse accumulates different phases at different y positions.",
+                                       "text":  "ఒక చిన్న Gy పల్స్ వేర్వేరు Y స్థానాల్లో వేర్వేరు దశలను కూడబెడుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -452,7 +452,7 @@
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - When G y ends, its frequency shift ends, while the accumulated phase differences remain.",
+                                       "text":  "Gy ముగిసినప్పుడు ఫ్రీక్వెన్సీ మార్పు ఆగుతుంది, కానీ సేకరించిన దశ తేడాలు అలాగే ఉంటాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -468,7 +468,7 @@
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Follow these two samples: they share x but occupy different y positions.",
+                                       "text":  "ఈ రెండు నమూనాలను గమనించండి: అవి X ని పంచుకుంటాయి కానీ వేర్వేరు Y స్థానాల్లో ఉంటాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -484,7 +484,7 @@
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Their first measurement adds both contributions: point eight plus point three gives one point one.",
+                                       "text":  "వాటి మొదటి కొలత రెండింటినీ కలుపుతుంది: 0.8 మరియు 0.3 కలిసి 1.1 అవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -500,7 +500,7 @@
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - A second phase encoding makes their relative phase half a turn; their contributions now subtract.",
+                                       "text":  "రెండవ దశ ఎన్‌కోడింగ్ వాటి సాపేక్ష దశను సగం మలుపు చేస్తుంది; ఇప్పుడు అవి తీసివేయబడతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -516,7 +516,7 @@
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Combining those two measurements recovers each contribution; many y positions require more independent encodings.",
+                                       "text":  "ఆ రెండు కొలతలను కలపడం ద్వారా ప్రతి భాగాన్ని విడిగా పొందవచ్చు.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -532,7 +532,7 @@
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Each k-space sample combines the excited slice; a complete set reconstructs the spatial voxel values.",
+                                       "text":  "ప్రతి K-స్పేస్ నమూనా స్లైస్‌ను కలుపుతుంది; పూర్తి సెట్ చిత్రాన్ని పునర్నిర్మిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -760,13 +760,13 @@
                   },
                   {
                       "step":  3,
-                      "title":  "[TE - Telugu] Resonance (RF Anunaadam mariyu Bloch)",
+                      "title":  "అనునాదం (Resonance \u0026 Bloch)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "3.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ee kshetram lo, proton-lu 42.6 megahertz daggara precess avthaayi: Larmor frequency.",
+                                       "text":  "ఈ క్షేత్రంలో, ప్రోటాన్‌లు 42.6 మెగాహెర్ట్జ్ వద్ద తిరుగుతాయి: ఇది లార్మోర్ ఫ్రీక్వెన్సీ.",
                                        "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
                                        "refs":  [
                                                     "closeup.lab",
@@ -787,7 +787,7 @@
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Vaati thiragadam ikkada nemmadhiga choopincharu, prathi 2 secondlaku oka round.",
+                                       "text":  "వాటి భ్రమణం ఇక్కడ నెమ్మదిగా చూపబడింది, ప్రతి రెండు సెకన్లకు ఒక మలుపు.",
                                        "generic":  "",
                                        "refs":  [
                                                     "closeup.lab"
@@ -803,7 +803,7 @@
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ippudu RF coil current B1 ane balaheena kshetraanni erparusthundi, adhe frequency tho thiruguthundi.",
+                                       "text":  "ఇప్పుడు RF కాయిల్ అదే ఫ్రీక్వెన్సీలో తిరిగే బలహీనమైన B1 క్షేత్రాన్ని సృష్టిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1",
@@ -824,7 +824,7 @@
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] RF Anunaadam mariyu Bloch - These coral arrows show B1 filling the whole coil.",
+                                       "text":  "ఈ పగడపు రంగు బాణాలు మొత్తం కాయిల్‌ను నింపే B1 క్షేత్రాన్ని చూపుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1"
@@ -844,7 +844,7 @@
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] RF Anunaadam mariyu Bloch - The second view turns with that field, and time runs ten thousand times slower.",
+                                       "text":  "రెండవ వీక్షణ ఆ క్షేత్రంతో తిరుగుతుంది, మరియు సమయం 10,000 రెట్లు నెమ్మదిగా నడుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "closeup.rot",
@@ -861,7 +861,7 @@
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] RF Anunaadam mariyu Bloch - Near resonance, the rotating drive steadily tips the tissue\u0027s net magnetization.",
+                                       "text":  "అనునాదం వద్ద, తిరిగే క్షేత్రం కణజాలం యొక్క నికర అయస్కాంతీకరణను స్థిరంగా వంచుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -881,7 +881,7 @@
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] RF Anunaadam mariyu Bloch - The tipping adds up, though this field is 85 thousand times weaker than the magnet\u0027s.",
+                                       "text":  "ఈ క్షేత్రం ప్రధాన అయస్కాంతం కంటే 85,000 రెట్లు బలహీనంగా ఉన్నప్పటికీ వంపు పెరుగుతుంది.",
                                        "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
                                        "refs":  [
                                                     "closeup.rot",
@@ -902,7 +902,7 @@
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] RF Anunaadam mariyu Bloch - Transverse magnetization is now strong, with matching phases across the excited tissue.",
+                                       "text":  "ఉత్తేజిత కణజాలం అంతటా సరిపోలే దశలతో విలోమ అయస్కాంతీకరణ ఇప్పుడు బలంగా ఉంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -923,13 +923,13 @@
                   },
                   {
                       "step":  4,
-                      "title":  "[TE - Telugu] Signal (Signal mariyu Antenna Voltage)",
+                      "title":  "సిగ్నల్ డిటెక్షన్ (Signal Detection)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "4.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Scanner lo, tipped proton-lu prathi second ki 42.6 million saarlu thiruguthaayi.",
+                                       "text":  "స్కానర్‌లో, వంగిన ప్రోటాన్‌లు సెకనుకు 42.6 మిలియన్ సార్లు తిరుగుతాయి.",
                                        "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
                                        "refs":  [
                                                     "spins.all"
@@ -949,7 +949,7 @@
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Maaruthunna magnetic flux receive loop lo voltage nu induce chesthundhi.",
+                                       "text":  "మారుతున్న అయస్కాంత ప్రవాహం రిసీవ్ లూప్‌లో వోల్టేజ్‌ను ప్రేరేపిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rx"
@@ -969,7 +969,7 @@
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Receiver aa voltage nu prathi second ki 122.88 million saarlu sample chesthundhi.",
+                                       "text":  "రిసీవర్ ఆ వోల్టేజ్‌ను సెకనుకు 122.88 మిలియన్ సార్లు నేరుగా నమూనా చేస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.adc"
@@ -989,7 +989,7 @@
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - It multiplies each sample by a cosine and a sine at the RF frequency.",
+                                       "text":  "ఇది ప్రతి నమూనాను RF ఫ్రీక్వెన్సీ వద్ద కొసైన్ మరియు సైన్‌లతో గుణిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.mix"
@@ -1005,7 +1005,7 @@
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Filters keep the slow part: 32 thousand number pairs a second.",
+                                       "text":  "ఫిల్టర్‌లు నెమ్మది భాగాన్ని ఉంచుతాయి: సెకనుకు 32 వేల సంఖ్యా జంటలు.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.filter"
@@ -1021,7 +1021,7 @@
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Each pair is this arrow, I and Q: the tipped magnetization as the coil sees it.",
+                                       "text":  "ప్రతి జంట I మరియు Q బాణం: కాయిల్ చూసే వంగిన అయస్కాంతీకరణ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1037,7 +1037,7 @@
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Its colour is its phase, the same colours as the protons.",
+                                       "text":  "దాని రంగు దాని దశ, సరిగ్గా ప్రోటాన్‌ల రంగుల మాదిరిగానే ఉంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1053,7 +1053,7 @@
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Now time runs a hundred times faster.",
+                                       "text":  "ఇప్పుడు సమయం వంద రెట్లు వేగంగా నడుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1073,7 +1073,7 @@
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Each pair joins this line in the signal plot, drawn against time.",
+                                       "text":  "ప్రతి జంట సిగ్నల్ ప్లాట్‌లో సమయానికి వ్యతిరేకంగా గీసిన గీతలో చేరుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace"
@@ -1093,7 +1093,7 @@
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - The signal shrinks: across the hand the field differs by millionths, so protons drift apart.",
+                                       "text":  "సిగ్నల్ తగ్గుతుంది: చేతి అంతటా అయస్కాంత క్షేత్రం స్వల్పంగా మారడంతో ప్రోటాన్లు చెల్లాచెదురవుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace",
@@ -1114,7 +1114,7 @@
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Each proton\u0027s tip fades, and its alignment along the field regrows.",
+                                       "text":  "ప్రతి ప్రోటాన్ యొక్క విలోమ భాగం క్షీణిస్తుంది మరియు రేఖాంశ అమరిక మళ్లీ పెరుగుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1134,7 +1134,7 @@
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Muscle\u0027s tipped part fades within tens of milliseconds.",
+                                       "text":  "కండరాల విలోమ భాగం కొన్ని మిల్లీసెకన్లలో మాయమవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.kind:muscle"
@@ -1154,7 +1154,7 @@
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Signal mariyu Antenna Voltage - Fat\u0027s fades more slowly, and fat\u0027s protons turn slightly slower, so their colour drifts.",
+                                       "text":  "కొవ్వు సిగ్నల్ మరింత నెమ్మదిగా క్షీణిస్తుంది మరియు వాటి రంగు కొద్దిగా మారుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.kind:fat"
@@ -1175,13 +1175,13 @@
                   },
                   {
                       "step":  5,
-                      "title":  "[TE - Telugu] Gradient (Gz Gradient Kshetram)",
+                      "title":  "అయస్కాంత గ్రేడియంట్ (Magnetic Gradients)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "5.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Viraamam tharvaatha, proton-lu kshetram venta vachi malli tip avthaayi.",
+                                       "text":  "విరామం తర్వాత, ప్రోటాన్‌లు మళ్లీ క్షేత్రం వెంట అమరి మళ్లీ వంగుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1197,7 +1197,7 @@
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ivi Z gradient coils, violet rangu lo.",
+                                       "text":  "ఇవి ఊదా రంగులో ఉన్న Z గ్రేడియంట్ కాయిల్స్.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1213,7 +1213,7 @@
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Vaati current pulse sequence lo, Gz row lo kanipisthundi.",
+                                       "text":  "వాటి కరెంట్ పల్స్ సీక్వెన్స్ యొక్క Gz వరుసలో కనిపిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "sequence"
@@ -1229,7 +1229,7 @@
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - It makes the field grow along the bore: the lines brighten where it is stronger.",
+                                       "text":  "ఇది బోర్ వెంట క్షేత్రాన్ని పెంచుతుంది: క్షేత్రం బలంగా ఉన్న చోట గీతలు ప్రకాశిస్తాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b"
@@ -1249,7 +1249,7 @@
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - In the block, this violet arrow shows the field rising along z.",
+                                       "text":  "బ్లాక్‌లో, ఈ ఊదా బాణం Z వెంట పెరుగుతున్న క్షేత్రాన్ని చూపుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field"
@@ -1269,7 +1269,7 @@
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - Each plane now precesses at its own frequency, so the colours twist along z.",
+                                       "text":  "ప్రతి తలం దాని స్వంత పౌనఃపున్యం వద్ద తిరుగుతుంది, రంగులు Z వెంట మెలితిరుగుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1289,7 +1289,7 @@
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - When the current stops, every plane shares one frequency again, and the twist stays.",
+                                       "text":  "కరెంట్ ఆగినప్పుడు, ప్రతి తలం మళ్లీ ఒకే ఫ్రీక్వెన్సీని పంచుకుంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1309,7 +1309,7 @@
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - With phases fanned out, the protons add up to almost nothing: the signal vanishes.",
+                                       "text":  "దశలు చెల్లాచెదురు కావడంతో ప్రోటాన్లు రద్దవుతాయి: సిగ్నల్ అదృశ్యమవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1325,7 +1325,7 @@
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - Reversing the current unwinds the twist.",
+                                       "text":  "కరెంట్‌ను రివర్స్ చేయడం వల్ల మెలిక విప్పుకుంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1345,7 +1345,7 @@
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gz Gradient Kshetram - The colours line up again, and the signal returns: an echo.",
+                                       "text":  "రంగులు మళ్లీ వరుసలో ఉంటాయి మరియు సిగ్నల్ తిరిగి వస్తుంది: ఇది ఎకో (Echo).",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal",
@@ -1363,13 +1363,13 @@
                   },
                   {
                       "step":  6,
-                      "title":  "[TE - Telugu] Slice (Slice Empika mariyu Pulse)",
+                      "title":  "స్లైస్ ఎంపిక (Slice Selection)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "6.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Maro viraamam tharvaatha, Z coils malli current nu theeskuntaayi.",
+                                       "text":  "మరొక విరామం తర్వాత, Z కాయిల్స్ మళ్లీ కరెంట్‌ను తీసుకువెళతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1385,7 +1385,7 @@
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Prathi plane frequency bore venta peruguthundi.",
+                                       "text":  "ప్రతి తలం యొక్క ఫ్రీక్వెన్సీ ఇప్పుడు బోర్ వెంట క్రమంగా పెరుగుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b",
@@ -1402,8 +1402,8 @@
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Z gradient active ga unnappudu, ee pulse center frequency madhya plane nu target chesthundhi.",
-                                       "generic":  "With the z gradient active, this pulse's centre frequency targets one plane.",
+                                       "text":  "Z గ్రేడియంట్ యాక్టివ్‌గా ఉన్నప్పుడు ఈ పల్స్ మధ్య తలాన్ని లక్ష్యంగా చేసుకుంటుంది.",
+                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1423,7 +1423,7 @@
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - Its field reaches the whole volume at once.",
+                                       "text":  "దాని క్షేత్రం ఒకేసారి మొత్తం భాగాన్ని చేరుకుంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1"
@@ -1443,7 +1443,7 @@
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - Only protons in a 1500-hertz band stay in step, so only their tipping adds up.",
+                                       "text":  "1500 హెర్ట్జ్ బ్యాండ్‌లోని ప్రోటాన్‌లు మాత్రమే అనుగుణంగా ఉండి వంగుతాయి.",
                                        "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
                                        "refs":  [
                                                     "spins.band"
@@ -1463,7 +1463,7 @@
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - Elsewhere the field slips past the protons, and its pushes cancel: they stay dim.",
+                                       "text":  "ఇతర ప్రాంతాలలో నెట్టివేత రద్దవుతుంది: అవి మసకగానే ఉంటాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.off"
@@ -1483,7 +1483,7 @@
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - The tipped protons form a slab 5 millimetres thick.",
+                                       "text":  "వంగిన ప్రోటాన్‌లు 5 మి.మీ మందపాటి స్లాబ్‌ను ఏర్పరుస్తాయి.",
                                        "generic":  "The tipped protons form one slab.",
                                        "refs":  [
                                                     "spins.band",
@@ -1500,7 +1500,7 @@
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - Its thickness is the pulse\u0027s bandwidth divided by how fast frequency changes along z.",
+                                       "text":  "దాని మందం పల్స్ బ్యాండ్‌విడ్త్ మరియు Z వెంట ఫ్రీక్వెన్సీ మార్పు రేటుపై ఆధారపడి ఉంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1516,7 +1516,7 @@
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - Through the slab\u0027s thickness, their colours have drifted apart.",
+                                       "text":  "స్లాబ్ మందం వెంట వాటి రంగులు వేరు చేయబడ్డాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1532,7 +1532,7 @@
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Slice Empika mariyu Pulse - A reversed z pulse, half as long, brings them back in line.",
+                                       "text":  "సగం నిడివి గల రివర్స్డ్ Z పల్స్ వాటిని మళ్లీ సరళ రేఖలోకి తెస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1553,13 +1553,13 @@
                   },
                   {
                       "step":  7,
-                      "title":  "[TE - Telugu] Readout (Gx Readout mariyu Echo)",
+                      "title":  "ఫ్రీక్వెన్సీ రీడౌట్ మరియు ఎకో (Readout)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "7.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ivi X gradient coils, cyan rangu lo.",
+                                       "text":  "ఇవి సియాన్ రంగులో ఉన్న X గ్రేడియంట్ కాయిల్స్.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1579,7 +1579,7 @@
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Oka chinna reversed pulse mundhuga slab rangulanu X venta wind chesthundhi.",
+                                       "text":  "ఒక చిన్న రివర్స్డ్ పల్స్ మొదట స్లాబ్ రంగులను X వెంట తిప్పుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1600,7 +1600,7 @@
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Appudu current flip avthundi, receiver sampling modhalupeduthundi.",
+                                       "text":  "తరువాత కరెంట్ మారుతుంది మరియు రిసీవర్ శాంప్లింగ్ ప్రారంభమవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1620,7 +1620,7 @@
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - The field now rises along x, as the cyan arrow shows.",
+                                       "text":  "సియాన్ బాణం చూపినట్లు క్షేత్రం ఇప్పుడు X వెంట పెరుగుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field",
@@ -1641,7 +1641,7 @@
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - So protons at each x precess at their own rate, unwinding the twist.",
+                                       "text":  "ప్రతి X వద్ద ఉన్న ప్రోటాన్లు వాటి స్వంత వేగంతో తిరిగి మెలికను విప్పుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1661,7 +1661,7 @@
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - Halfway, the twist is undone: one colour again, and the signal peaks.",
+                                       "text":  "సగం మార్గంలో మెలిక పూర్తిగా తీసివేయబడి సిగ్నల్ గరిష్ట స్థాయికి చేరుకుంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace",
@@ -1682,7 +1682,7 @@
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - Every sample is the sum over the whole slab at that instant.",
+                                       "text":  "ప్రతి నమూనా ఆ క్షణంలో మొత్తం స్లాబ్ యొక్క మొత్తం అవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1703,7 +1703,7 @@
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - Protons sharing an x but not a y turn alike, so this readout cannot separate them.",
+                                       "text":  "X ని పంచుకునే ప్రోటాన్లు ఒకే విధంగా తిరుగుతాయి, కాబట్టి ఈ రీడౌట్ వాటిని వేరు చేయలేదు.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.col"
@@ -1723,7 +1723,7 @@
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - These samples fill one row of a table of measurements, called k-space.",
+                                       "text":  "ఈ నమూనాలు K-స్పేస్ అనే పట్టిక యొక్క ఒక వరుసను నింపుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1739,7 +1739,7 @@
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gx Readout mariyu Echo - Along the row, kx counts the turns of x twist at each sample.",
+                                       "text":  "వరుస వెంట kx ప్రతి నమూనా వద్ద X మెలికల సంఖ్యను లెక్కిస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1756,13 +1756,13 @@
                   },
                   {
                       "step":  8,
-                      "title":  "[TE - Telugu] Phase (Gy Phase Encoding Grid)",
+                      "title":  "ఫేజ్ ఎన్‌కోడింగ్ గ్రిడ్ (Phase Encoding)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "8.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Viraamam tharvaatha, adhe slab malli excite avthundi.",
+                                       "text":  "విరామం తర్వాత, అదే స్లాబ్ మళ్లీ ఉత్తేజితమవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1778,7 +1778,7 @@
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ee saari Y gradient coils, orange lo, mundhuga pulse theeskuntaayi.",
+                                       "text":  "ఈసారి నారింజ రంగు Y గ్రేడియంట్ కాయిల్స్ మొదట పల్స్‌ను తీసుకువెళతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gy",
@@ -1799,7 +1799,7 @@
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Kshetram ippudu Y venta peruguthundi.",
+                                       "text":  "క్షేత్రం ఇప్పుడు Y వెంట పెరుగుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field",
@@ -1820,7 +1820,7 @@
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gy Phase Encoding Grid - Protons higher up precess faster, and the colours twist along y.",
+                                       "text":  "పైభాగంలో ఉన్న ప్రోటాన్లు వేగంగా తిరుగుతాయి మరియు రంగులు Y వెంట మెలితిరుగుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1840,7 +1840,7 @@
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gy Phase Encoding Grid - When the current stops, the twist stays.",
+                                       "text":  "కరెంట్ ఆగినప్పుడు మెలిక అలాగే ఉంటుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1856,7 +1856,7 @@
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gy Phase Encoding Grid - Its number of turns, ky, is set by the pulse\u0027s strength times its duration.",
+                                       "text":  "దాని మలుపుల సంఖ్య ky పల్స్ బలం మరియు వ్యవధి ద్వారా నిర్ణయించబడుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gy",
@@ -1873,7 +1873,7 @@
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gy Phase Encoding Grid - The readout then runs as before.",
+                                       "text":  "తరువాత రీడౌట్ మునుపటిలా నడుస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1893,7 +1893,7 @@
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gy Phase Encoding Grid - Each sample now adds up the slab\u0027s protons with the y twist included.",
+                                       "text":  "ప్రతి నమూనా ఇప్పుడు Y మెలికతో స్లాబ్ ప్రోటాన్‌లను కలుపుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1914,7 +1914,7 @@
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Gy Phase Encoding Grid - These samples fill a different row of k-space.",
+                                       "text":  "ఈ నమూనాలు K-స్పేస్ యొక్క మరొక వరుసను నింపుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1935,13 +1935,13 @@
                   },
                   {
                       "step":  9,
-                      "title":  "[TE - Telugu] Image (K-Space mariyu 2D Chithram)",
+                      "title":  "కె-స్పేస్ మరియు చిత్ర పునర్నిర్మాణం (Image)",
                       "strobe":  "rows",
                       "cues":  [
                                    {
                                        "id":  "9.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Scanner deenni repeat chesthundhi, prathi saari vere Y pulse tho.",
+                                       "text":  "స్కానర్ ప్రతిసారీ వేర్వేరు Y పల్స్‌తో దీన్ని పునరావృతం చేస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1957,7 +1957,7 @@
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ikkada prathi repetition daani echo daggare kanipisthundi.",
+                                       "text":  "ఇక్కడ ప్రతి పునరావృతం దాని ఎకో వద్ద మాత్రమే చూపబడుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1973,7 +1973,7 @@
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Ekkuva turns K-space madhya nundi dhooramga unna rows nu fill chesthaayi.",
+                                       "text":  "ఎక్కువ మలుపులు K-స్పేస్ మధ్య నుండి దూరంగా ఉన్న వరుసలను నింపుతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace"
@@ -1989,7 +1989,7 @@
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] K-Space mariyu 2D Chithram - The image forms where the slab is, sharpening as rows arrive.",
+                                       "text":  "వరుసలు వచ్చే కొద్దీ స్లాబ్ ఉన్న ప్రదేశంలో చిత్రం స్పష్టమవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image.slabs",
@@ -2006,7 +2006,7 @@
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] K-Space mariyu 2D Chithram - For each point, the samples are added again with that point\u0027s twists undone.",
+                                       "text":  "ప్రతి బిందువుకు మెలికలను రద్దు చేసి నమూనాలు మళ్లీ జోడించబడతాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2022,7 +2022,7 @@
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] K-Space mariyu 2D Chithram - Only that point\u0027s own signal adds up; the rest cancels.",
+                                       "text":  "ఆ బిందువు యొక్క స్వంత సిగ్నల్ మాత్రమే కలుస్తుంది; మిగిలినది రద్దవుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2038,7 +2038,7 @@
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] K-Space mariyu 2D Chithram - Rows with few turns carry the most signal; outer rows add the fine detail.",
+                                       "text":  "కొద్ది మలుపులు ఉన్న వరుసలు ఎక్కువ సిగ్నల్‌ను మోస్తాయి; బయటి వరుసలు చక్కటి వివరాలను జోడిస్తాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace"
@@ -2055,13 +2055,13 @@
                   },
                   {
                       "step":  10,
-                      "title":  "[TE - Telugu] Volume (Poorthi 3D Volume Scan)",
+                      "title":  "పూర్తి 3D వాల్యూమ్ స్కాన్ (Volume)",
                       "strobe":  "slices",
                       "cues":  [
                                    {
                                        "id":  "10.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] RF frequency marchi bore venta matching plane nu move cheyandi.",
+                                       "text":  "RF ఫ్రీక్వెన్సీని మార్చడం వల్ల సరిపోలే తలం బోర్ వెంట కదులుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "hand.glow",
@@ -2078,7 +2078,7 @@
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Prathi slab nu adhe vidhamga excite mariyu measure chesthaaru.",
+                                       "text":  "ప్రతి స్లాబ్ అదే విధంగా ఉత్తేజపరచబడి కొలవబడుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image.slabs"
@@ -2094,7 +2094,7 @@
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Poorthi stack cheyini cover chesthundhi, prathi slice measure ayina tharvathe add avthundi.",
+                                       "text":  "పూర్తి స్టాక్ చేతిని కవర్ చేస్తుంది, ప్రతి స్లైస్ కొలిచిన తర్వాత మాత్రమే జోడించబడుతుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "recon",
@@ -2111,7 +2111,7 @@
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Poorthi 3D Volume Scan - Its brightness comes from each tissue\u0027s protons and how fast they relax.",
+                                       "text":  "దాని ప్రకాశం కణజాలం యొక్క ప్రోటాన్లు మరియు అవి ఎంత వేగంగా విశ్రాంతి పొందుతాయి అనే దాని నుండి వస్తుంది.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2127,7 +2127,7 @@
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Poorthi 3D Volume Scan - Cortical bone and tendon lose their signal within a millisecond, so they stay dark.",
+                                       "text":  "ఎముక మరియు స్నాయువులు ఒక మిల్లీసెకనులో సిగ్నల్‌ను కోల్పోతాయి, కాబట్టి అవి చీకటిగా ఉంటాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2143,7 +2143,7 @@
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Poorthi 3D Volume Scan - Every sample, row and image here came from the protons you watched.",
+                                       "text":  "ఇక్కడ ఉన్న ప్రతి నమూనా, వరుస మరియు చిత్రం మీరు చూసిన ప్రోటాన్‌ల నుండి వచ్చాయి.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all",

@@ -4,13 +4,13 @@
     "steps":  [
                   {
                       "step":  1,
-                      "title":  "[KN - Kannada] The scanner (Scanner Parichaya)",
+                      "title":  "ಸ್ಕ್ಯಾನರ್ (The Scanner)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "1.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Idhu MRI scanner: Kaantiyathe mathu radio tarangagalinda shareerada olabhagavannu chithrisuttade.",
+                                       "text":  "ಇದು MRI ಸ್ಕ್ಯಾನರ್: ಇದು ಕಾಂತಕ್ಷೇತ್ರ ಮತ್ತು ರೇಡಿಯೋ ತರಂಗಗಳಿಂದ ಒಳಾಂಗಗಳನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "scanner"
@@ -26,7 +26,7 @@
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ee belliya windings mukhya magnet roopisuttave, 133 amperes sthira pravahavannu oyuttade.",
+                                       "text":  "ಈ ಬೆಳ್ಳಿಯ ಸುರುಳಿಗಳು ಮುಖ್ಯ 1 ಟೆಸ್ಲಾ ಕಾಂತಕ್ಷೇತ್ರವನ್ನು 133 ಆಂಪಿಯರ್ ಪ್ರವಾಹದಿಂದ ಉತ್ಪಾದಿಸುತ್ತವೆ.",
                                        "generic":  "These silver windings form the main magnet, carrying a steady current.",
                                        "refs":  [
                                                     "coil.b0"
@@ -42,7 +42,7 @@
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Avara kshetra B0 bore uddakku 1 tesla nalli chalistade; ee rekhegalu adannu gurutisuttave.",
+                                       "text":  "ಅವುಗಳ ಕಾಂತಕ್ಷೇತ್ರ B0 ಬೋರ್ ಉದ್ದಕ್ಕೂ 1 ಟೆಸ್ಲಾ ತೀವ್ರತೆಯಲ್ಲಿ ಹರಿಯುತ್ತದೆ.",
                                        "generic":  "Their field, B0, runs along the bore; these lines trace it.",
                                        "refs":  [
                                                     "field.b"
@@ -58,7 +58,7 @@
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ee banagalu dikkugalannu soochisuttave: Violet nalli Z, bore mathu kshetrada jothe chalistade.",
+                                       "text":  "ಈ ಬಾಣಗಳು ದಿಕ್ಕುಗಳನ್ನು ತೋರಿಸುತ್ತವೆ: ನೇರಳೆ Z ಅಕ್ಷ ಕಾಂತಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಸಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "axis.z"
@@ -74,7 +74,7 @@
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Kittale Y melmukhavaagide; Cyan X bore addalaagi soochisuttade.",
+                                       "text":  "ಕಿತ್ತಳೆ Y ಮೇಲೆ ತೋರಿಸುತ್ತದೆ; ಸಯಾನ್ X ಬೋರ್‌ನ ಅಡ್ಡಲಾಗಿ ತೋರಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "axis.y",
@@ -91,7 +91,7 @@
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Magnet olage mooru gradient coils kulithive; prathiyondhu kshetrada badalaavaneyannu maaduttade.",
+                                       "text":  "ಮುಖ್ಯ ಕಾಂತದ ಒಳಗೆ ಮೂರು ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳಿವೆ; ಪ್ರತಿಯೊಂದೂ ಒಂದು ದಿಕ್ಕಿನಲ್ಲಿ ಕ್ಷೇತ್ರವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "gradients"
@@ -107,7 +107,7 @@
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Prathiyondakku adara dikkina banna ide: X coils cyan, Y orange, Z violet.",
+                                       "text":  "ಪ್ರತಿಯೊಂದೂ ಅದರ ದಿಕ್ಕಿನ ಬಣ್ಣವನ್ನು ಹೊಂದಿದೆ: X ಸಯಾನ್, Y ಕಿತ್ತಳೆ, Z ನೇರಳೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "gradients"
@@ -123,7 +123,7 @@
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Coral RF coil transmit maaduttade; chinna loop tissue signal annu receive maaduttade.",
+                                       "text":  "ಕೋರಲ್ RF ಸುರುಳಿ ಪ್ರಸಾರ ಮಾಡುತ್ತದೆ; ಸಣ್ಣ ಚಿನ್ನದ ಲೂಪ್ ಅಂಗಾಂಶದ ಸಂಕೇತವನ್ನು ಪಡೆಯುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rf",
@@ -140,7 +140,7 @@
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ondu cable receive coil voltage annu electronics sampling ge oyuttade.",
+                                       "text":  "ಕೇಬಲ್ ರಿಸೀವರ್ ಲೂಪ್‌ನ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಸ್ಯಾಂಪ್ಲಿಂಗ್ ಮತ್ತು ಫಿಲ್ಟರಿಂಗ್ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್‌ಗೆ ಕೊಂಡೊಯ್ಯುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rx",
@@ -157,7 +157,7 @@
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Bore nalli kai idalaagide; scanner adannu slice by slice chithrisuttade.",
+                                       "text":  "ಕೈ ಬೋರ್‌ನಲ್ಲಿದೆ; ಸ್ಕ್ಯಾನರ್ ಅದನ್ನು ಸ್ಲೈಸ್ ಬೈ ಸ್ಲೈಸ್ ಆಗಿ ಚಿತ್ರಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "hand"
@@ -174,13 +174,13 @@
                   },
                   {
                       "step":  2,
-                      "title":  "[KN - Kannada] From one spin to spatial encoding (Spin mathu Sthalika Encoding)",
+                      "title":  "ಏಕ ಸ್ಪಿನ್‌ನಿಂದ ಪ್ರಾದೇಶಿಕ ಎನ್‌ಕೋಡಿಂಗ್‌ವರೆಗೆ",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "2.14",
                                        "demo":  "single",
-                                       "text":  "[KN - Kannada] Ondu hydrogen nucleus jothe prarambhisi: adara spin kaantiya moment needuttade.",
+                                       "text":  "ಒಂದು ಜಲಜನಕ ನ್ಯೂಕ್ಲಿಯಸ್‌ನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ: ಅದರ ಸ್ಪಿನ್ ಕಾಂತೀಯ ಮೊಮೆಂಟ್ ನೀಡುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -196,7 +196,7 @@
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - This arrow shows the spin state\u0027s expectation value; its transverse component precesses around the field.",
+                                       "text":  "ಈ ಬಾಣವು ಸ್ಪಿನ್ ಸ್ಥಿತಿಯನ್ನು ತೋರಿಸುತ್ತದೆ; ಅದರ ಅಡ್ಡ ಘಟಕವು ಕ್ಷೇತ್ರದ ಸುತ್ತ ಪರಿಭ್ರಮಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -212,7 +212,7 @@
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - The local magnetic field sets the Larmor frequency; here we slow that precession.",
+                                       "text":  "ಸ್ಥಳೀಯ ಕಾಂತಕ್ಷೇತ್ರವು ಲಾರ್ಮರ್ ಆವರ್ತನವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ; ಇಲ್ಲಿ ನಾವು ಪರಿಭ್ರಮಣವನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತೇವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -228,7 +228,7 @@
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - A resonant transverse RF field rotates the spin state, changing the moment\u0027s direction.",
+                                       "text":  "ಅನುರಣನ RF ಕ್ಷೇತ್ರವು ಸ್ಪಿನ್ ಸ್ಥಿತಿಯನ್ನು ತಿರುಗಿಸಿ ಮೊಮೆಂಟ್‌ನ ದಿಕ್ಕನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -244,7 +244,7 @@
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Now fill this three-dimensional grid with identical small samples of hydrogen spins.",
+                                       "text":  "ಈಗ 3D ಗ್ರಿಡ್ ಅನ್ನು ಜಲಜನಕ ಸ್ಪಿನ್‌ಗಳ ಸಣ್ಣ ಮಾದರಿಗಳಿಂದ ತುಂಬಿಸಿ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -260,7 +260,7 @@
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Each sample sees the same ideal field and pulse, so all net moments tip together.",
+                                       "text":  "ಪ್ರತಿಯೊಂದು ಮಾದರಿಯು ಅದೇ ಕ್ಷೇತ್ರ ಮತ್ತು ನಾಡಿಯನ್ನು ನೋಡುವುದರಿಂದ ಒಟ್ಟಿಗೆ ಟಿಪ್ ಆಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -276,7 +276,7 @@
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - After excitation, longitudinal magnetization recovers through energy exchange with the molecular surroundings.",
+                                       "text":  "ಉತ್ತೇಜನದ ನಂತರ, ಉದ್ದುದ್ದವಾದ ಕಾಂತೀಯತೆಯು ಸುತ್ತಮುತ್ತಲಿನ ಅಣುಗಳೊಂದಿಗೆ ಶಕ್ತಿ ವಿನಿಮಯದ ಮೂಲಕ ಚೇತರಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -292,7 +292,7 @@
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - T one is the time to recover about sixty-three percent of the missing longitudinal magnetization.",
+                                       "text":  "T1 ಕಳೆದುಹೋದ ಉದ್ದುದ್ದವಾದ ಕಾಂತೀಯತೆಯ ಸುಮಾರು 63 ಪ್ರತಿಶತವನ್ನು ಮರಳಿ ಪಡೆಯುವ ಸಮಯವಾಗಿದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -308,7 +308,7 @@
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Transverse coherence also decays: T two leaves about thirty-seven percent after one time constant.",
+                                       "text":  "ಅಡ್ಡ ಸುಸಂಬದ್ಧತೆಯೂ ಕ್ಷೀಣಿಸುತ್ತದೆ: T2 ಒಂದು ಸಮಯ ಸ್ಥಿರಾಂಕದ ನಂತರ ಸುಮಾರು 37 ಪ್ರತಿಶತವನ್ನು ಉಳಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -324,7 +324,7 @@
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Now two materials have different relaxation times and local frequency offsets.",
+                                       "text":  "ಈಗ ಎರಡು ವಸ್ತುಗಳು ವಿಭಿನ್ನ ವಿಶ್ರಾಂತಿ ಸಮಯ ಮತ್ತು ಆವರ್ತನ ಆಫ್‌ಸೆಟ್‌ಗಳನ್ನು ಹೊಂದಿವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -340,7 +340,7 @@
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Molecular motion and fluctuating magnetic interactions influence relaxation; shielding and susceptibility affect local resonance.",
+                                       "text":  "ಅಣುಗಳ ಚಲನೆ ಮತ್ತು ಕಾಂತೀಯ ಪರಸ್ಪರ ಕ್ರಿಯೆಗಳು ವಿಶ್ರಾಂತಿಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -356,7 +356,7 @@
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Electrical permittivity influences RF-field distribution; it alone does not determine these relaxation times.",
+                                       "text":  "ವಿದ್ಯುತ್ ಪರ್ಮಿಟಿವಿಟಿ RF ಕ್ಷೇತ್ರ ವಿತರಣೆಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -372,7 +372,7 @@
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - During RF excitation, G z makes resonance frequency vary with z across this volume.",
+                                       "text":  "RF ಪ್ರಚೋದನೆಯ ಸಮಯದಲ್ಲಿ Gz ಅಕ್ಷದ ಉದ್ದಕ್ಕೂ ಆವರ್ತನ ವ್ಯತ್ಯಾಸವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -388,7 +388,7 @@
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - The RF frequency band excites a slab; these outer moments remain longitudinal.",
+                                       "text":  "RF ಆವರ್ತನ ಬ್ಯಾಂಡ್ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ; ಹೊರಗಿನ ಸ್ಪಿನ್‌ಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -404,7 +404,7 @@
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - During readout, G x makes precession frequency vary with x throughout the excited slice.",
+                                       "text":  "ರೀಡೌಟ್ ಸಮಯದಲ್ಲಿ Gx ಪ್ರಚೋದಿತ ಸ್ಲೈಸ್‌ನಲ್ಲಿ X ಉದ್ದಕ್ಕೂ ಆವರ್ತನವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -420,7 +420,7 @@
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Positions sharing x contribute at the same frequency, so this measurement alone combines their contributions.",
+                                       "text":  "X ಹಂಚಿಕೊಳ್ಳುವ ಸ್ಥಾನಗಳು ಅದೇ ಆವರ್ತನದಲ್ಲಿ ಕೊಡುಗೆ ನೀಡುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -436,7 +436,7 @@
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - A brief G y pulse accumulates different phases at different y positions.",
+                                       "text":  "ಸಂಕ್ಷಿಪ್ತ Gy ನಾಡಿಯು ವಿಭಿನ್ನ Y ಸ್ಥಾನಗಳಲ್ಲಿ ವಿಭಿನ್ನ ಹಂತಗಳನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -452,7 +452,7 @@
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - When G y ends, its frequency shift ends, while the accumulated phase differences remain.",
+                                       "text":  "Gy ಮುಗಿದಾಗ ಆವರ್ತನ ಬದಲಾವಣೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ, ಆದರೆ ಸಂಗ್ರಹವಾದ ಹಂತ ವ್ಯತ್ಯಾಸ ಉಳಿಯುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -468,7 +468,7 @@
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Follow these two samples: they share x but occupy different y positions.",
+                                       "text":  "ಈ ಎರಡು ಮಾದರಿಗಳನ್ನು ಗಮನಿಸಿ: ಅವು X ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ ಆದರೆ ವಿಭಿನ್ನ Y ಸ್ಥಾನಗಳನ್ನು ಆಕ್ರಮಿಸುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -484,7 +484,7 @@
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Their first measurement adds both contributions: point eight plus point three gives one point one.",
+                                       "text":  "ಅವುಗಳ ಮೊದಲ ಅಳತೆಯು ಎರಡೂ ಕೊಡುಗೆಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ: 0.8 ಪ್ಲಸ್ 0.3 ನೀಡುತ್ತದೆ 1.1.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -500,7 +500,7 @@
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - A second phase encoding makes their relative phase half a turn; their contributions now subtract.",
+                                       "text":  "ಎರಡನೇ ಹಂತದ ಎನ್‌ಕೋಡಿಂಗ್ ಅವುಗಳ ಸಾಪೇಕ್ಷ ಹಂತವನ್ನು ಅರ್ಧ ತಿರುವು ಮಾಡುತ್ತದೆ; ಅವು ಈಗ ಕಳೆಯಲ್ಪಡುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -516,7 +516,7 @@
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Combining those two measurements recovers each contribution; many y positions require more independent encodings.",
+                                       "text":  "ಆ ಎರಡು ಅಳತೆಗಳನ್ನು ಸಂಯೋಜಿಸುವುದರಿಂದ ಪ್ರತಿಯೊಂದು ಕೊಡುಗೆಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪಡೆಯಬಹುದು.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -532,7 +532,7 @@
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Each k-space sample combines the excited slice; a complete set reconstructs the spatial voxel values.",
+                                       "text":  "ಪ್ರತಿಯೊಂದು K-ಸ್ಪೇಸ್ ಮಾದರಿಯು ಸ್ಲೈಸ್ ಅನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ; ಪೂರ್ಣ ಸೆಟ್ ವೋಕ್ಸೆಲ್ ಮೌಲ್ಯಗಳನ್ನು ಪುನರ್ನಿರ್ಮಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -760,13 +760,13 @@
                   },
                   {
                       "step":  3,
-                      "title":  "[KN - Kannada] Resonance (RF Anuranana mathu Bloch)",
+                      "title":  "ಅನುರಣನ (Resonance \u0026 Bloch)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "3.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ee kshetradalli, protons 42.6 megahertz nalli precess aaguttave: Larmor frequency.",
+                                       "text":  "ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪ್ರೋಟಾನ್‌ಗಳು 42.6 ಮೆಗಾಹರ್ಟ್ಜ್‌ನಲ್ಲಿ ಪರಿಭ್ರಮಿಸುತ್ತವೆ: ಇದು ಲಾರ್ಮರ್ ಆವರ್ತನ.",
                                        "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
                                        "refs":  [
                                                     "closeup.lab",
@@ -787,7 +787,7 @@
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Avara tiruguvikeyannu illi nidhaanavaagi thorisalaagide, prathi 2 second ge ondu sutthu.",
+                                       "text":  "ಅವುಗಳ ತಿರುಗುವಿಕೆಯನ್ನು ಇಲ್ಲಿ ನಿಧಾನಗೊಳಿಸಲಾಗಿದೆ, ಪ್ರತಿ ಎರಡು ಸೆಕೆಂಡಿಗೆ ಒಂದು ತಿರುವು.",
                                        "generic":  "",
                                        "refs":  [
                                                     "closeup.lab"
@@ -803,7 +803,7 @@
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Eega RF coil pravaha durbala B1 kshetrvannu maaduttade, ade aavruttiyalli tiruguttade.",
+                                       "text":  "ಈಗ RF ಕಾಯಿಲ್ ಅದೇ ಆವರ್ತನದಲ್ಲಿ ತಿರುಗುವ ದುರ್ಬಲ B1 ಕ್ಷೇತ್ರವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1",
@@ -824,7 +824,7 @@
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] RF Anuranana mathu Bloch - These coral arrows show B1 filling the whole coil.",
+                                       "text":  "ಈ ಹವಳ ಬಣ್ಣದ ಬಾಣಗಳು ಇಡೀ ಕಾಯಿಲ್ ತುಂಬಿದ B1 ಕ್ಷೇತ್ರವನ್ನು ತೋರಿಸುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1"
@@ -844,7 +844,7 @@
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] RF Anuranana mathu Bloch - The second view turns with that field, and time runs ten thousand times slower.",
+                                       "text":  "ಎರಡನೇ ನೋಟವು ಆ ಕ್ಷೇತ್ರದೊಂದಿಗೆ ತಿರುಗುತ್ತದೆ ಮತ್ತು ಸಮಯವು 10,000 ಪಟ್ಟು ನಿಧಾನವಾಗಿರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "closeup.rot",
@@ -861,7 +861,7 @@
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] RF Anuranana mathu Bloch - Near resonance, the rotating drive steadily tips the tissue\u0027s net magnetization.",
+                                       "text":  "ಅನುರಣನದ ಬಳಿ, ತಿರುಗುವ ಪ್ರೇರಣೆಯು ಅಂಗಾಂಶದ ನಿವ್ವಳ ಕಾಂತೀಯತೆಯನ್ನು ಸ್ಥಿರವಾಗಿ ತಿರುಗಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -881,7 +881,7 @@
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] RF Anuranana mathu Bloch - The tipping adds up, though this field is 85 thousand times weaker than the magnet\u0027s.",
+                                       "text":  "ಈ ಕ್ಷೇತ್ರವು ಮುಖ್ಯ ಕಾಂತಕ್ಕಿಂತ 85,000 ಪಟ್ಟು ದುರ್ಬಲವಾಗಿದ್ದರೂ ತಿರುವು ಸಂಗ್ರಹವಾಗುತ್ತದೆ.",
                                        "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
                                        "refs":  [
                                                     "closeup.rot",
@@ -902,7 +902,7 @@
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] RF Anuranana mathu Bloch - Transverse magnetization is now strong, with matching phases across the excited tissue.",
+                                       "text":  "ಉತ್ತೇಜಿತ ಅಂಗಾಂಶದಾದ್ಯಂತ ಹೊಂದಾಣಿಕೆಯ ಹಂತಗಳೊಂದಿಗೆ ಅಡ್ಡ ಕಾಂತೀಯತೆಯು ಈಗ ಪ್ರಬಲವಾಗಿದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -923,13 +923,13 @@
                   },
                   {
                       "step":  4,
-                      "title":  "[KN - Kannada] Signal (Signal mathu Antenna Voltage)",
+                      "title":  "ಸಿಗ್ನಲ್ ಪತ್ತೆ (Signal Detection)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "4.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Scanner nalli, tipped protons prathi second ge 42.6 million bari tiruguttave.",
+                                       "text":  "ಸ್ಕ್ಯಾನರ್‌ನಲ್ಲಿ, ತಿರುಗಿದ ಪ್ರೋಟಾನ್‌ಗಳು ಸೆಕೆಂಡಿಗೆ 42.6 ಮಿಲಿಯನ್ ಬಾರಿ ಸುತ್ತುತ್ತವೆ.",
                                        "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
                                        "refs":  [
                                                     "spins.all"
@@ -949,7 +949,7 @@
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Badalaaguva magnetic flux receive loop nalli voltage annu induce maaduttade.",
+                                       "text":  "ಬದಲಾಗುವ ಕಾಂತೀಯ ಹರಿವು ರಿಸೀವರ್ ಲೂಪ್‌ನಲ್ಲಿ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಪ್ರೇರೇಪಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.rx"
@@ -969,7 +969,7 @@
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Receiver aa voltage annu prathi second ge 122.88 million bari sample maaduttade.",
+                                       "text":  "ರಿಸೀವರ್ ಆ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಸೆಕೆಂಡಿಗೆ 122.88 ಮಿಲಿಯನ್ ಬಾರಿ ನೇರವಾಗಿ ಮಾದರಿ ಮಾಡುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.adc"
@@ -989,7 +989,7 @@
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - It multiplies each sample by a cosine and a sine at the RF frequency.",
+                                       "text":  "ಇದು ಪ್ರತಿ ಮಾದರಿಯನ್ನು RF ಆವರ್ತನದಲ್ಲಿ ಕೊಸೈನ್ ಮತ್ತು ಸೈನ್‌ಗಳಿಂದ ಗುಣಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.mix"
@@ -1005,7 +1005,7 @@
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Filters keep the slow part: 32 thousand number pairs a second.",
+                                       "text":  "ಫಿಲ್ಟರ್‌ಗಳು ನಿಧಾನ ಭಾಗವನ್ನು ಉಳಿಸುತ್ತವೆ: ಸೆಕೆಂಡಿಗೆ 32 ಸಾವಿರ ಸಂಖ್ಯೆಯ ಜೋಡಿಗಳು.",
                                        "generic":  "",
                                        "refs":  [
                                                     "rx.filter"
@@ -1021,7 +1021,7 @@
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Each pair is this arrow, I and Q: the tipped magnetization as the coil sees it.",
+                                       "text":  "ಪ್ರತಿ ಜೋಡಿಯು I ಮತ್ತು Q ಬಾಣವಾಗಿದೆ: ಕಾಯಿಲ್ ನೋಡುವಂತೆ ತಿರುಗಿದ ಕಾಂತೀಯತೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1037,7 +1037,7 @@
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Its colour is its phase, the same colours as the protons.",
+                                       "text":  "ಅದರ ಬಣ್ಣವು ಅದರ ಹಂತವಾಗಿದೆ, ಪ್ರೋಟಾನ್‌ಗಳಂತೆಯೇ ಅದೇ ಬಣ್ಣಗಳು.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1053,7 +1053,7 @@
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Now time runs a hundred times faster.",
+                                       "text":  "ಈಗ ಸಮಯವು ನೂರು ಪಟ್ಟು ವೇಗವಾಗಿ ಚಲಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1073,7 +1073,7 @@
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Each pair joins this line in the signal plot, drawn against time.",
+                                       "text":  "ಪ್ರತಿ ಜೋಡಿಯು ಸಿಗ್ನಲ್ ಪ್ಲಾಟ್‌ನಲ್ಲಿ ಸಮಯದ ವಿರುದ್ಧ ಎಳೆಯಲಾದ ರೇಖೆಯನ್ನು ಸೇರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace"
@@ -1093,7 +1093,7 @@
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - The signal shrinks: across the hand the field differs by millionths, so protons drift apart.",
+                                       "text":  "ಸಿಗ್ನಲ್ ಕುಗ್ಗುತ್ತದೆ: ಕೈಯಾದ್ಯಂತ ಕಾಂತಕ್ಷೇತ್ರವು ಸ್ವಲ್ಪ ಬದಲಾಗುವುದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ಚದುರುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace",
@@ -1114,7 +1114,7 @@
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Each proton\u0027s tip fades, and its alignment along the field regrows.",
+                                       "text":  "ಪ್ರತಿ ಪ್ರೋಟಾನ್‌ನ ಅಡ್ಡ ಘಟಕವು ಮರೆಯಾಗುತ್ತದೆ ಮತ್ತು ಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಮರುಜೋಡಣೆಯಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1134,7 +1134,7 @@
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Muscle\u0027s tipped part fades within tens of milliseconds.",
+                                       "text":  "ಸ್ನಾಯುವಿನ ಅಡ್ಡ ಘಟಕವು ಹತ್ತಾರು ಮಿಲಿಸೆಕೆಂಡುಗಳಲ್ಲಿ ಮರೆಯಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.kind:muscle"
@@ -1154,7 +1154,7 @@
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Signal mathu Antenna Voltage - Fat\u0027s fades more slowly, and fat\u0027s protons turn slightly slower, so their colour drifts.",
+                                       "text":  "ಕೊಬ್ಬಿನ ಸಿಗ್ನಲ್ ನಿಧಾನವಾಗಿ ಮರೆಯಾಗುತ್ತದೆ ಮತ್ತು ಅವು ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ತಿರುಗುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.kind:fat"
@@ -1175,13 +1175,13 @@
                   },
                   {
                       "step":  5,
-                      "title":  "[KN - Kannada] Gradient (Gz Gradient Kshetra)",
+                      "title":  "ಕಾಂತೀಯ ಗ್ರೇಡಿಯಂಟ್‌ಗಳು (Magnetic Gradients)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "5.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Viraamada nantara, protons kshetrada uddakku marali banni matte tip aaguttave.",
+                                       "text":  "ವಿರಾಮದ ನಂತರ ಪ್ರೋಟಾನ್‌ಗಳು ಮತ್ತೆ ಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಬರುತ್ತವೆ ಮತ್ತು ಮತ್ತೆ ಟಿಪ್ ಆಗುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1197,7 +1197,7 @@
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ivu Z gradient coils, violet bannadalli.",
+                                       "text":  "ಇವು ನೇರಳೆ ಬಣ್ಣದ Z ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1213,7 +1213,7 @@
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Avara pravaha pulse sequence nalli, Gz row nalli kaanuttade.",
+                                       "text":  "ಅವುಗಳ ವಿದ್ಯುತ್ ಪ್ರವಾಹವು ಪಲ್ಸ್ ಸೀಕ್ವೆನ್ಸ್‌ನ Gz ಸಾಲಿನಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "sequence"
@@ -1229,7 +1229,7 @@
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - It makes the field grow along the bore: the lines brighten where it is stronger.",
+                                       "text":  "ಇದು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಕ್ಷೇತ್ರವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ: ರೇಖೆಗಳು ಬಲವಾಗಿರುವಲ್ಲಿ ಪ್ರಕಾಶಮಾನವಾಗುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b"
@@ -1249,7 +1249,7 @@
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - In the block, this violet arrow shows the field rising along z.",
+                                       "text":  "ಬ್ಲಾಕ್‌ನಲ್ಲಿ, ಈ ನೇರಳೆ ಬಾಣವು Z ಉದ್ದಕ್ಕೂ ಕ್ಷೇತ್ರ ಏರುತ್ತಿರುವುದನ್ನು ತೋರಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field"
@@ -1269,7 +1269,7 @@
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - Each plane now precesses at its own frequency, so the colours twist along z.",
+                                       "text":  "ಪ್ರತಿ ಸಮತಲವು ತನ್ನದೇ ಆವರ್ತನದಲ್ಲಿ ಪರಿಭ್ರಮಿಸುವುದರಿಂದ ಬಣ್ಣಗಳು Z ಉದ್ದಕ್ಕೂ ತಿರುಚಿಕೊಳ್ಳುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1289,7 +1289,7 @@
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - When the current stops, every plane shares one frequency again, and the twist stays.",
+                                       "text":  "ವಿದ್ಯುತ್ ನಿಂತಾಗ, ಪ್ರತಿ ಸಮತಲವು ಮತ್ತೆ ಒಂದೇ ಆವರ್ತನವನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all"
@@ -1309,7 +1309,7 @@
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - With phases fanned out, the protons add up to almost nothing: the signal vanishes.",
+                                       "text":  "ಹಂತಗಳು ಹರಡಿಕೊಂಡಿರುವುದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ರದ್ದಾಗುತ್ತವೆ: ಸಿಗ್ನಲ್ ಕಣ್ಮರೆಯಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal"
@@ -1325,7 +1325,7 @@
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - Reversing the current unwinds the twist.",
+                                       "text":  "ಪ್ರವಾಹವನ್ನು ಹಿಮ್ಮುಖಗೊಳಿಸುವುದರಿಂದ ತಿರುಚು ಬಿಚ್ಚಿಕೊಳ್ಳುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1345,7 +1345,7 @@
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gz Gradient Kshetra - The colours line up again, and the signal returns: an echo.",
+                                       "text":  "ಬಣ್ಣಗಳು ಮತ್ತೆ ಸಾಲಾಗಿ ನಿಲ್ಲುತ್ತವೆ ಮತ್ತು ಸಿಗ್ನಲ್ ಮರಳುತ್ತದೆ: ಇದು ಎಕೋ (Echo).",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal",
@@ -1363,13 +1363,13 @@
                   },
                   {
                       "step":  6,
-                      "title":  "[KN - Kannada] Slice (Slice Aayke mathu Pulse)",
+                      "title":  "ಸ್ಲೈಸ್ ಆಯ್ಕೆ (Slice Selection)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "6.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Mattondu viraamada nantara, Z coils matte pravahavannu oyuttade.",
+                                       "text":  "ಮತ್ತೊಂದು ವಿರಾಮದ ನಂತರ, Z ಸುರುಳಿಗಳು ಮತ್ತೆ ಪ್ರವಾಹವನ್ನು ಒಯ್ಯುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1385,7 +1385,7 @@
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Prathi plane nalliro frequency bore uddakku hecchuttade.",
+                                       "text":  "ಪ್ರತಿ ಸಮತಲದ ಆವರ್ತನವು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಸ್ಥಿರವಾಗಿ ಏರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b",
@@ -1402,8 +1402,8 @@
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Z gradient active aagiddaga, ee pulse center frequency madhya plane annu target maaduttade.",
-                                       "generic":  "With the z gradient active, this pulse's centre frequency targets one plane.",
+                                       "text":  "Z ಗ್ರೇಡಿಯಂಟ್ ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಈ ನಾಡಿಯು ಮಧ್ಯದ ಸಮತಲವನ್ನು ಗುರಿಯಾಗಿಸುತ್ತದೆ.",
+                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1423,7 +1423,7 @@
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - Its field reaches the whole volume at once.",
+                                       "text":  "ಅದರ ಕ್ಷೇತ್ರವು ಇಡೀ ಪರಿಮಾಣವನ್ನು ಏಕಕಾಲದಲ್ಲಿ ತಲುಪುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "field.b1"
@@ -1443,7 +1443,7 @@
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - Only protons in a 1500-hertz band stay in step, so only their tipping adds up.",
+                                       "text":  "1500 ಹರ್ಟ್ಜ್ ಬ್ಯಾಂಡ್‌ನಲ್ಲಿರುವ ಪ್ರೋಟಾನ್‌ಗಳು ಮಾತ್ರ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ ಮತ್ತು ತಿರುಗುತ್ತವೆ.",
                                        "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
                                        "refs":  [
                                                     "spins.band"
@@ -1463,7 +1463,7 @@
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - Elsewhere the field slips past the protons, and its pushes cancel: they stay dim.",
+                                       "text":  "ಇತರ ಭಾಗಗಳಲ್ಲಿ ತಳ್ಳುವಿಕೆಗಳು ರದ್ದಾಗುತ್ತವೆ: ಅವು ಮಸುಕಾಗಿಯೇ ಉಳಿಯುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.off"
@@ -1483,7 +1483,7 @@
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - The tipped protons form a slab 5 millimetres thick.",
+                                       "text":  "ತಿರುಗಿದ ಪ್ರೋಟಾನ್‌ಗಳು 5 ಮಿಮೀ ದಪ್ಪದ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ರೂಪಿಸುತ್ತವೆ.",
                                        "generic":  "The tipped protons form one slab.",
                                        "refs":  [
                                                     "spins.band",
@@ -1500,7 +1500,7 @@
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - Its thickness is the pulse\u0027s bandwidth divided by how fast frequency changes along z.",
+                                       "text":  "ಅದರ ದಪ್ಪವು ಪಲ್ಸ್‌ನ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಮತ್ತು Z ಉದ್ದಕ್ಕೂ ಆವರ್ತನ ಬದಲಾವಣೆಯ ದರವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1516,7 +1516,7 @@
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - Through the slab\u0027s thickness, their colours have drifted apart.",
+                                       "text":  "ಸ್ಲ್ಯಾಬ್‌ನ ದಪ್ಪದಾದ್ಯಂತ ಅವುಗಳ ಬಣ್ಣಗಳು ಚದುರಿಹೋಗಿವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1532,7 +1532,7 @@
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Slice Aayke mathu Pulse - A reversed z pulse, half as long, brings them back in line.",
+                                       "text":  "ಅರ್ಧದಷ್ಟು ಉದ್ದದ ಹಿಮ್ಮುಖ Z ನಾಡಿಯು ಅವುಗಳನ್ನು ಮತ್ತೆ ಸಾಲಿಗೆ ತರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gz"
@@ -1553,13 +1553,13 @@
                   },
                   {
                       "step":  7,
-                      "title":  "[KN - Kannada] Readout (Gx Readout mathu Echo)",
+                      "title":  "ಆವರ್ತನ ರೀಡೌಟ್ ಮತ್ತು ಎಕೋ (Readout)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "7.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ivu X gradient coils, cyan bannadalli.",
+                                       "text":  "ಇವು ಸಯಾನ್ ಬಣ್ಣದ X ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1579,7 +1579,7 @@
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ondu sanna reversed pulse modalige slab colours annu X uddakku wind maaduttade.",
+                                       "text":  "ಸಣ್ಣ ಹಿಮ್ಮುಖ ನಾಡಿಯು ಮೊದಲು ಸ್ಲ್ಯಾಬ್‌ನ ಬಣ್ಣಗಳನ್ನು X ಉದ್ದಕ್ಕೂ ತಿರುಚುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1600,7 +1600,7 @@
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Aaga pravaha flip aaguttade, mathu receiver sampling prarambhisuttade.",
+                                       "text":  "ನಂತರ ಪ್ರವಾಹವು ತಿರುಗುತ್ತದೆ ಮತ್ತು ರಿಸೀವರ್ ಮಾದರಿ ಸಂಗ್ರಹಿಸಲು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1620,7 +1620,7 @@
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - The field now rises along x, as the cyan arrow shows.",
+                                       "text":  "ಸಯಾನ್ ಬಾಣ ತೋರಿಸುವಂತೆ ಕ್ಷೇತ್ರವು X ಉದ್ದಕ್ಕೂ ಏರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field",
@@ -1641,7 +1641,7 @@
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - So protons at each x precess at their own rate, unwinding the twist.",
+                                       "text":  "ಆದ್ದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ತಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಪರಿಭ್ರಮಿಸಿ ತಿರುಚನ್ನು ಬಿಚ್ಚುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1661,7 +1661,7 @@
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - Halfway, the twist is undone: one colour again, and the signal peaks.",
+                                       "text":  "ಅರ್ಧದಾರಿಯಲ್ಲಿ ತಿರುಚು ಸಂಪೂರ್ಣವಾಗಿ ರದ್ದಾಗುತ್ತದೆ ಮತ್ತು ಸಿಗ್ನಲ್ ಗರಿಷ್ಠ ಮಟ್ಟವನ್ನು ತಲುಪುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "signal.trace",
@@ -1682,7 +1682,7 @@
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - Every sample is the sum over the whole slab at that instant.",
+                                       "text":  "ಪ್ರತಿ ಮಾದರಿಯು ಆ ಕ್ಷಣದಲ್ಲಿ ಇಡೀ ಸ್ಲ್ಯಾಬ್‌ನ ಮೊತ್ತವಾಗಿದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1703,7 +1703,7 @@
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - Protons sharing an x but not a y turn alike, so this readout cannot separate them.",
+                                       "text":  "X ಹಂಚಿಕೊಳ್ಳುವ ಆದರೆ Y ಹಂಚಿಕೊಳ್ಳದ ಪ್ರೋಟಾನ್‌ಗಳು ಒಂದೇ ರೀತಿ ತಿರುಗುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.col"
@@ -1723,7 +1723,7 @@
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - These samples fill one row of a table of measurements, called k-space.",
+                                       "text":  "ಈ ಮಾದರಿಗಳು K-ಸ್ಪೇಸ್ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಕೋಷ್ಟಕದ ಒಂದು ಸಾಲನ್ನು ತುಂಬುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1739,7 +1739,7 @@
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gx Readout mathu Echo - Along the row, kx counts the turns of x twist at each sample.",
+                                       "text":  "ಸಾಲಿನುದ್ದಕ್ಕೂ kx ಪ್ರತಿ ಮಾದರಿಯಲ್ಲಿ X ತಿರುಚಿನ ತಿರುವುಗಳನ್ನು ಎಣಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1756,13 +1756,13 @@
                   },
                   {
                       "step":  8,
-                      "title":  "[KN - Kannada] Phase (Gy Phase Encoding Grid)",
+                      "title":  "ಫೇಸ್ ಎನ್‌ಕೋಡಿಂಗ್ ಗ್ರಿಡ್ (Phase Encoding)",
                       "strobe":  "",
                       "cues":  [
                                    {
                                        "id":  "8.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Viraamada nantara, ade slab matte excite aaguttade.",
+                                       "text":  "ವಿರಾಮದ ನಂತರ ಅದೇ ಸ್ಲ್ಯಾಬ್ ಮತ್ತೆ ಪ್ರಚೋದಿಸಲ್ಪಡುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1778,7 +1778,7 @@
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Ee bari Y gradient coils, orange nalli, modalu pulse oyuttade.",
+                                       "text":  "ಈ ಬಾರಿ ಕಿತ್ತಳೆ ಬಣ್ಣದ Y ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು ಮೊದಲು ನಾಡಿಯನ್ನು ಒಯ್ಯುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gy",
@@ -1799,7 +1799,7 @@
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Kshetra eega Y uddakku hecchuttade.",
+                                       "text":  "ಕ್ಷೇತ್ರವು ಈಗ Y ಉದ್ದಕ್ಕೂ ಏರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "cube.field",
@@ -1820,7 +1820,7 @@
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gy Phase Encoding Grid - Protons higher up precess faster, and the colours twist along y.",
+                                       "text":  "ಮೇಲಿನ ಪ್ರೋಟಾನ್‌ಗಳು ವೇಗವಾಗಿ ಪರಿಭ್ರಮಿಸುತ್ತವೆ ಮತ್ತು ಬಣ್ಣಗಳು Y ಉದ್ದಕ್ಕೂ ತಿರುಚಿಕೊಳ್ಳುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1840,7 +1840,7 @@
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gy Phase Encoding Grid - When the current stops, the twist stays.",
+                                       "text":  "ಪ್ರವಾಹ ನಿಂತಾಗ ತಿರುಚು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1856,7 +1856,7 @@
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gy Phase Encoding Grid - Its number of turns, ky, is set by the pulse\u0027s strength times its duration.",
+                                       "text":  "ಅದರ ತಿರುವುಗಳ ಸಂಖ್ಯೆ ky ನಾಡಿಯ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಅವಧಿಯಿಂದ ನಿರ್ಧರಿಸಲ್ಪಡುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gy",
@@ -1873,7 +1873,7 @@
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gy Phase Encoding Grid - The readout then runs as before.",
+                                       "text":  "ನಂತರ ರೀಡೌಟ್ ಮೊದಲಿನಂತೆ ನಡೆಯುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "coil.gx"
@@ -1893,7 +1893,7 @@
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gy Phase Encoding Grid - Each sample now adds up the slab\u0027s protons with the y twist included.",
+                                       "text":  "ಪ್ರತಿ ಮಾದರಿಯು Y ತಿರುಚನ್ನು ಒಳಗೊಂಡಂತೆ ಸ್ಲ್ಯಾಬ್‌ನ ಪ್ರೋಟಾನ್‌ಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band",
@@ -1914,7 +1914,7 @@
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Gy Phase Encoding Grid - These samples fill a different row of k-space.",
+                                       "text":  "ಈ ಮಾದರಿಗಳು K-ಸ್ಪೇಸ್‌ನ ಬೇರೆ ಸಾಲನ್ನು ತುಂಬುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace.row"
@@ -1935,13 +1935,13 @@
                   },
                   {
                       "step":  9,
-                      "title":  "[KN - Kannada] Image (K-Space mathu 2D Chitra)",
+                      "title":  "ಕೆ-ಸ್ಪೇಸ್ ಮತ್ತು ಚಿತ್ರ ಮರುನಿರ್ಮಾಣ (Image)",
                       "strobe":  "rows",
                       "cues":  [
                                    {
                                        "id":  "9.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Scanner idannu punaravartisuttade, prathi bari bere Y pulse jothe.",
+                                       "text":  "ಸ್ಕ್ಯಾನರ್ ಪ್ರತಿ ಬಾರಿಯೂ ವಿಭಿನ್ನ Y ನಾಡಿಯೊಂದಿಗೆ ಇದನ್ನು ಪುನರಾವರ್ತಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1957,7 +1957,7 @@
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Illi prathiyondhu repetition adara echo nalli maatra kaanuttade.",
+                                       "text":  "ಇಲ್ಲಿ ಪ್ರತಿ ಪುನರಾವರ್ತನೆಯನ್ನು ಅದರ ಎಕೋದಲ್ಲಿ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.band"
@@ -1973,7 +1973,7 @@
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Hecchina turns K-space madhyadinda doora iro rows annu thumbisuttave.",
+                                       "text":  "ಹೆಚ್ಚಿನ ತಿರುವುಗಳು K-ಸ್ಪೇಸ್‌ನ ಮಧ್ಯಭಾಗದಿಂದ ದೂರವಿರುವ ಸಾಲುಗಳನ್ನು ತುಂಬುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace"
@@ -1989,7 +1989,7 @@
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] K-Space mathu 2D Chitra - The image forms where the slab is, sharpening as rows arrive.",
+                                       "text":  "ಸಾಲುಗಳು ಬಂದಂತೆ ಸ್ಲ್ಯಾಬ್ ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಚಿತ್ರವು ತೀಕ್ಷ್ಣಗೊಳ್ಳುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image.slabs",
@@ -2006,7 +2006,7 @@
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] K-Space mathu 2D Chitra - For each point, the samples are added again with that point\u0027s twists undone.",
+                                       "text":  "ಪ್ರತಿ ಬಿಂದುವಿಗೆ ಆ ಬಿಂದುವಿನ ತಿರುಚನ್ನು ರದ್ದುಗೊಳಿಸಿ ಮಾದರಿಗಳನ್ನು ಮತ್ತೆ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2022,7 +2022,7 @@
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] K-Space mathu 2D Chitra - Only that point\u0027s own signal adds up; the rest cancels.",
+                                       "text":  "ಆ ಬಿಂದುವಿನ ಸ್ವಂತ ಸಂಕೇತ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತದೆ; ಉಳಿದದ್ದು ರದ್ದಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2038,7 +2038,7 @@
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] K-Space mathu 2D Chitra - Rows with few turns carry the most signal; outer rows add the fine detail.",
+                                       "text":  "ಕೆಲವೇ ತಿರುವುಗಳಿರುವ ಸಾಲುಗಳು ಹೆಚ್ಚಿನ ಸಿಗ್ನಲ್ ಒಯ್ಯುತ್ತವೆ; ಹೊರಗಿನ ಸಾಲುಗಳು ವಿವರಗಳನ್ನು ಸೇರಿಸುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "kspace"
@@ -2055,13 +2055,13 @@
                   },
                   {
                       "step":  10,
-                      "title":  "[KN - Kannada] Volume (Purna 3D Volume Scan)",
+                      "title":  "ಸಂಪೂರ್ಣ 3D ವಾಲ್ಯೂಮ್ ಸ್ಕ್ಯಾನ್ (Volume)",
                       "strobe":  "slices",
                       "cues":  [
                                    {
                                        "id":  "10.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] RF frequency badalisi bore uddakku matching plane annu chalisi.",
+                                       "text":  "RF ಆವರ್ತನವನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಹೊಂದಾಣಿಕೆಯ ಸಮತಲವು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಚಲಿಸುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "hand.glow",
@@ -2078,7 +2078,7 @@
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Prathi slab annu ade reethiyalli excite mathu measure maadalaaguttade.",
+                                       "text":  "ಪ್ರತಿ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ಅದೇ ರೀತಿಯಲ್ಲಿ ಪ್ರಚೋದಿಸಿ ಅಳೆಯಲಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image.slabs"
@@ -2094,7 +2094,7 @@
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Purna stack kaiyannu aavaristade, prathi slice measure aada nantarave serisalaaguttade.",
+                                       "text":  "ಸಂಪೂರ್ಣ ಸ್ಟ್ಯಾಕ್ ಕೈಯನ್ನು ಆವರಿಸುತ್ತದೆ ಮತ್ತು ಅಳತೆಯ ನಂತರ ಪ್ರತಿ ಸ್ಲೈಸ್ ಅನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "recon",
@@ -2111,7 +2111,7 @@
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Purna 3D Volume Scan - Its brightness comes from each tissue\u0027s protons and how fast they relax.",
+                                       "text":  "ಅದರ ಹೊಳಪು ಅಂಗಾಂಶದ ಪ್ರೋಟಾನ್‌ಗಳು ಮತ್ತು ಅವು ಎಷ್ಟು ವೇಗವಾಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯುತ್ತವೆ ಎಂಬುದರಿಂದ ಬರುತ್ತದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2127,7 +2127,7 @@
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Purna 3D Volume Scan - Cortical bone and tendon lose their signal within a millisecond, so they stay dark.",
+                                       "text":  "ಮೂಳೆ ಮತ್ತು ಸ್ನಾಯುರಜ್ಜುಗಳು ಸಿಗ್ನಲ್ ಅನ್ನು ತ್ವರಿತವಾಗಿ ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ, ಆದ್ದರಿಂದ ಕಪ್ಪಾಗಿ ಉಳಿಯುತ್ತವೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "image"
@@ -2143,7 +2143,7 @@
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Purna 3D Volume Scan - Every sample, row and image here came from the protons you watched.",
+                                       "text":  "ಇಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಮಾದರಿ, ಸಾಲು ಮತ್ತು ಚಿತ್ರವು ನೀವು ವೀಕ್ಷಿಸಿದ ಪ್ರೋಟಾನ್‌ಗಳಿಂದ ಬಂದಿದೆ.",
                                        "generic":  "",
                                        "refs":  [
                                                     "spins.all",

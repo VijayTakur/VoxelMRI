@@ -71,6 +71,8 @@ namespace SynthVox.VoxelMRI
         public Quaternion SharedRotation { get; private set; } = Quaternion.identity;
         /// <summary>Yaw of the shared rotation about the vertical, relative to the layout (degrees; kept for the stick and tests).</summary>
         public float SharedYaw { get; private set; }
+        public float SharedPitch { get; private set; }
+        public float SharedRoll { get; private set; }
         readonly Dictionary<Transform, Vector3> homeScale = new Dictionary<Transform, Vector3>();
         public Vector3 DashboardCentre => laidOut ? 0.5f * (Scanner.Root.position + Cube.Root.position) : Vector3.forward + Vector3.up * 1.5f;
         public IEnumerable<Transform> Items { get { yield return Scanner.Root; yield return Plots.Data; yield return Cube.Root; yield return Plots.Signal; yield return Plots.Sequence; yield return CloseUp.Root; yield return Strip.Root; } }
@@ -184,15 +186,68 @@ namespace SynthVox.VoxelMRI
             return layoutEye + dashboard * (d * new Vector3(Mathf.Cos(e) * Mathf.Sin(a), Mathf.Sin(e), Mathf.Cos(e) * Mathf.Cos(a)));
         }
 
-        void ApplyYaw() { Scanner.Root.rotation = SharedRotation; if (SyncTissue) Cube.Root.rotation = SharedRotation; }
+        void ApplyYaw()
+        {
+            if (Scanner != null && Scanner.Root != null) Scanner.Root.rotation = SharedRotation;
+            if (Cube != null && Cube.Root != null) Cube.Root.rotation = SharedRotation;
+        }
 
-        public void YawShared(float degrees) { SharedYaw += degrees; SharedRotation = Quaternion.AngleAxis(degrees, Vector3.up) * SharedRotation; ApplyYaw(); }
+        public void YawShared(float degrees)
+        {
+            SharedYaw += degrees;
+            SharedRotation = Quaternion.AngleAxis(degrees, Vector3.up) * SharedRotation;
+            ApplyYaw();
+            ShowRotationTelemetry();
+        }
+
+        public void RotateShared3Axis(float pitch, float yaw, float roll)
+        {
+            SharedPitch += pitch;
+            SharedYaw += yaw;
+            SharedRoll += roll;
+            var cam = HeadCamera != null ? HeadCamera.transform : null;
+            Vector3 right = cam != null ? cam.right : Vector3.right;
+            Vector3 up = Vector3.up;
+            Vector3 forward = cam != null ? cam.forward : Vector3.forward;
+
+            Quaternion delta = Quaternion.AngleAxis(pitch, right)
+                             * Quaternion.AngleAxis(yaw, up)
+                             * Quaternion.AngleAxis(roll, forward);
+
+            SharedRotation = delta * SharedRotation;
+            ApplyYaw();
+            ShowRotationTelemetry();
+        }
 
         /// <summary>Sets the shared rotation of the scanner and the block (each turns about its own centre).</summary>
         public void SetShared(Quaternion rotation) { SharedRotation = rotation; ApplyYaw(); }
 
         /// <summary>Turns the scanner and the block together by a world-space rotation.</summary>
-        public void RotateShared(Quaternion delta) { SharedRotation = delta * SharedRotation; ApplyYaw(); }
+        public void RotateShared(Quaternion delta)
+        {
+            SharedRotation = delta * SharedRotation;
+            ApplyYaw();
+            ShowRotationTelemetry();
+        }
+
+        public void ResetSharedRotation()
+        {
+            SharedPitch = 0;
+            SharedYaw = 0;
+            SharedRoll = 0;
+            SharedRotation = Frames.PhysicsRotation(dashboard, Look.PhysicsYaw);
+            ApplyYaw();
+            Strip?.ShowReadout("3-Axis Rotation Reset (0°, 0°, 0°)");
+        }
+
+        void ShowRotationTelemetry()
+        {
+            Vector3 euler = SharedRotation.eulerAngles;
+            float ep = (euler.x > 180) ? euler.x - 360 : euler.x;
+            float ey = (euler.y > 180) ? euler.y - 360 : euler.y;
+            float er = (euler.z > 180) ? euler.z - 360 : euler.z;
+            Strip?.ShowReadout($"3-Axis: Pitch(X) {ep:0}° | Yaw(Y) {ey:0}° | Roll(Z) {er:0}°");
+        }
 
         public void ScaleItem(Transform t, float factor)
         {

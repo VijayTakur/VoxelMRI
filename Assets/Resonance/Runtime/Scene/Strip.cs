@@ -33,6 +33,7 @@ namespace SynthVox.VoxelMRI
             font = Resources.Load<TMP_FontAsset>("AtlasSansSDF")
                 ?? Resources.Load<TMP_FontAsset>("Fonts & Materials/LiberationSans SDF")
                 ?? TMP_Settings.defaultFontAsset;
+            Labels.EnsureFallback(font);
             Root = new GameObject("Narration strip").transform; Root.SetParent(parent, false); Root.localScale = Vector3.one * Look.StripScale;
             // Opaque dark pill with a rim; every other strip element draws in front of it.
             var panelMat = Mats.Plate(Look.PANEL);

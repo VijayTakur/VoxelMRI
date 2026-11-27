@@ -12,7 +12,7 @@ namespace SynthVox.VoxelMRI
     /// </summary>
     public static class Labels
     {
-        static TMP_FontAsset font; static Material outlined; static readonly List<TextMeshPro> all = new List<TextMeshPro>(), facing = new List<TextMeshPro>();
+        static TMP_FontAsset font; static TMP_FontAsset fallbackFont; static Material outlined; static readonly List<TextMeshPro> all = new List<TextMeshPro>(), facing = new List<TextMeshPro>();
         public static IReadOnlyList<TextMeshPro> All => all;
 
         /// <summary>The font and the shared outlined material for scene text.</summary>
@@ -20,7 +20,51 @@ namespace SynthVox.VoxelMRI
         public static Material Outlined { get { Init(); return outlined; } }
 
         /// <summary>Call once per Play-mode session (e.g. from App.Initialize) to clear stale cached objects.</summary>
-        public static void Reset() { font = null; outlined = null; all.Clear(); facing.Clear(); }
+        public static void Reset() { font = null; fallbackFont = null; outlined = null; all.Clear(); facing.Clear(); }
+
+        public static void EnsureFallback(TMP_FontAsset targetFont)
+        {
+            if (targetFont == null) return;
+            if (fallbackFont == null || fallbackFont.Equals(null))
+            {
+                try
+                {
+                    fallbackFont = TMP_FontAsset.CreateFontAsset("Nirmala UI", "Regular", 90);
+                    if (fallbackFont == null)
+                    {
+                        string nirmalaPath = System.IO.Path.Combine(System.Environment.GetFolderPath(System.Environment.SpecialFolder.Fonts), "Nirmala.ttc");
+                        if (System.IO.File.Exists(nirmalaPath))
+                        {
+                            fallbackFont = TMP_FontAsset.CreateFontAsset(nirmalaPath, 0, 90, 9, UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA, 1024, 1024);
+                        }
+                    }
+                    if (fallbackFont == null)
+                    {
+                        Font osFont = Font.CreateDynamicFontFromOSFont(new[] { "Nirmala UI", "Segoe UI", "Arial" }, 36);
+                        if (osFont != null) fallbackFont = TMP_FontAsset.CreateFontAsset(osFont);
+                    }
+                    if (fallbackFont != null)
+                    {
+                        fallbackFont.name = "Indic_Dynamic_Fallback";
+                    }
+                }
+                catch (System.Exception ex)
+                {
+                    Debug.LogWarning("[Labels] Dynamic fallback font init: " + ex.Message);
+                }
+            }
+
+            if (fallbackFont != null)
+            {
+                if (targetFont.fallbackFontAssetTable == null)
+                    targetFont.fallbackFontAssetTable = new List<TMP_FontAsset>();
+                if (!targetFont.fallbackFontAssetTable.Contains(fallbackFont))
+                    targetFont.fallbackFontAssetTable.Add(fallbackFont);
+
+                if (TMP_Settings.fallbackFontAssets != null && !TMP_Settings.fallbackFontAssets.Contains(fallbackFont))
+                    TMP_Settings.fallbackFontAssets.Add(fallbackFont);
+            }
+        }
 
         static void Init()
         {
@@ -35,6 +79,7 @@ namespace SynthVox.VoxelMRI
                     ?? Resources.Load<TMP_FontAsset>("Fonts & Materials/LiberationSans SDF")
                     ?? TMP_Settings.defaultFontAsset;
             }
+            EnsureFallback(font);
             if (font != null && font.material != null)
             {
                 outlined = new Material(font.material) { name = "Scene label (outlined)" };

@@ -184,10 +184,11 @@ namespace SynthVox.VoxelMRI
                         if (Linked(s.HeldKind))
                         {
                             if (Mathf.Abs(stick.x) > 0.15f) s.GrabShared = Quaternion.AngleAxis(stick.x * 60 * Time.deltaTime, Vector3.up) * s.GrabShared;
+                            if (Mathf.Abs(stick.y) > 0.15f && trigger > 0.4f) s.GrabShared = Quaternion.AngleAxis(-stick.y * 60 * Time.deltaTime, aim.right) * s.GrabShared;
+                            else if (Mathf.Abs(stick.y) > 0.15f) App.ScaleItem(s.Held, Mathf.Exp(stick.y * Time.deltaTime * 0.6f));
                             App.SetShared(aim.rotation * Quaternion.Inverse(s.GrabAim) * s.GrabShared);
                         }
                         else if (s.HeldKind != "strip") s.Held.rotation = aim.rotation * s.Rotation; // the strip keeps facing the eye
-                        if (Mathf.Abs(stick.y) > 0.15f) App.ScaleItem(s.Held, Mathf.Exp(stick.y * Time.deltaTime * 0.6f));
                     }
                 }
                 // Buttons: no pointing needed.
@@ -283,37 +284,96 @@ namespace SynthVox.VoxelMRI
                 var p = ray.GetPoint(desktopDistance) + desktopOffset;
                 if (desktopKind == "region") App.DragRegion(p); else desktopHeld.position = p;
             }
+            // ── Scroll Wheel: Camera Zoom or Shift+Scroll 3D Roll ──
             float scroll = mouse.scroll.ReadValue().y;
             if (Mathf.Abs(scroll) > 0.01f)
             {
-                var cam = App.HeadCamera.transform; cam.position += cam.forward * Mathf.Clamp(scroll * 0.0008f, -0.2f, 0.2f);
+                if (key.shiftKey.isPressed)
+                {
+                    App.RotateShared3Axis(0, 0, scroll * 0.08f);
+                }
+                else
+                {
+                    var cam = App.HeadCamera.transform;
+                    cam.position += cam.forward * Mathf.Clamp(scroll * 0.0008f, -0.2f, 0.2f);
+                }
             }
-            // Right-drag on an item turns it freely (horizontal: about the view's up, vertical: about the view's right);
-            // right-drag elsewhere orbits the view about the dashboard.
+
+            // ── 3-Axis Mouse Drag ──
+            // Middle-drag OR Right-drag on item (or with Alt/Ctrl) rotates MRI model in all 3 axes freely!
+            bool middleDrag = mouse.middleButton.isPressed;
+            bool rightDrag = mouse.rightButton.isPressed;
+            Vector2 d = pos - lastMouse;
+
             if (mouse.rightButton.wasPressedThisFrame)
             {
                 var grab = target ? target.GetComponentInParent<Grabbable>() : null;
-                desktopTurning = grab && grab.Kind != "region" && grab.Kind != "strip" ? grab.transform : null; desktopTurnKind = grab ? grab.Kind : null;
+                desktopTurning = grab && grab.Kind != "region" && grab.Kind != "strip" ? grab.transform : null;
+                desktopTurnKind = grab ? grab.Kind : null;
             }
-            if (!mouse.rightButton.isPressed) desktopTurning = null;
-            if (mouse.rightButton.isPressed)
+            if (!mouse.rightButton.isPressed && !middleDrag) desktopTurning = null;
+
+            if (middleDrag || rightDrag)
             {
-                Vector2 d = pos - lastMouse; var cam = App.HeadCamera.transform;
-                if (desktopTurning) Turn(desktopTurning, desktopTurnKind, Quaternion.AngleAxis(-d.x * 0.35f, cam.up) * Quaternion.AngleAxis(d.y * 0.35f, cam.right));
-                else { var pivot = App.DashboardCentre; cam.RotateAround(pivot, Vector3.up, d.x * 0.15f); cam.RotateAround(pivot, cam.right, -d.y * 0.12f); cam.LookAt(pivot); }
+                var cam = App.HeadCamera.transform;
+                bool forceModel = middleDrag || key.altKey.isPressed || key.ctrlKey.isPressed || desktopTurning != null;
+                if (forceModel)
+                {
+                    if (key.shiftKey.isPressed)
+                    {
+                        // Shift + Drag: Roll (Z-axis)
+                        App.RotateShared3Axis(0, 0, -d.x * 0.45f);
+                    }
+                    else
+                    {
+                        // Pitch (X-axis) and Yaw (Y-axis)
+                        App.RotateShared3Axis(-d.y * 0.35f, -d.x * 0.35f, 0);
+                    }
+                }
+                else
+                {
+                    // Right-drag in empty space without modifiers orbits camera view
+                    var pivot = App.DashboardCentre;
+                    cam.RotateAround(pivot, Vector3.up, d.x * 0.15f);
+                    cam.RotateAround(pivot, cam.right, -d.y * 0.12f);
+                    cam.LookAt(pivot);
+                }
             }
-            // Q/E roll the item under the mouse (or held) about the line of sight: the third axis.
-            var rollTarget = desktopHeld ? desktopHeld : desktopTurning ? desktopTurning : target ? target.GetComponentInParent<Grabbable>()?.transform : null;
-            string rollKind = rollTarget ? rollTarget.GetComponent<Grabbable>()?.Kind : null;
-            if (rollTarget && rollKind != "region" && rollKind != "strip")
+
+            // ── Dedicated Keyboard 3-Axis Rotation (Always Active for Model) ──
+            float dt = Time.deltaTime;
+            float rotSpeed = 65f * dt;
+
+            // Pitch (X-axis: Tilt forward / backward)
+            float pitchInput = 0;
+            if (key.iKey.isPressed || (key.shiftKey.isPressed && key.upArrowKey.isPressed) || key.numpad8Key.isPressed) pitchInput -= rotSpeed;
+            if (key.kKey.isPressed || (key.shiftKey.isPressed && key.downArrowKey.isPressed) || key.numpad2Key.isPressed) pitchInput += rotSpeed;
+
+            // Yaw (Y-axis: Turn left / right)
+            float yawInput = 0;
+            if (key.jKey.isPressed || (key.shiftKey.isPressed && key.leftArrowKey.isPressed) || key.numpad4Key.isPressed) yawInput += rotSpeed;
+            if (key.lKey.isPressed || (key.shiftKey.isPressed && key.rightArrowKey.isPressed) || key.numpad6Key.isPressed) yawInput -= rotSpeed;
+
+            // Roll (Z-axis: Tilt counter-clockwise / clockwise)
+            float rollInput = 0;
+            if (key.uKey.isPressed || key.qKey.isPressed || key.numpad7Key.isPressed) rollInput -= rotSpeed;
+            if (key.oKey.isPressed || key.eKey.isPressed || key.numpad9Key.isPressed) rollInput += rotSpeed;
+
+            if (pitchInput != 0 || yawInput != 0 || rollInput != 0)
             {
-                float roll = (key.qKey.isPressed ? 1 : 0) - (key.eKey.isPressed ? 1 : 0);
-                if (roll != 0) Turn(rollTarget, rollKind, Quaternion.AngleAxis(roll * 60 * Time.deltaTime, App.HeadCamera.transform.forward));
+                App.RotateShared3Axis(pitchInput, yawInput, rollInput);
             }
+
+            // Reset 3D Rotation to Default (Numpad 5 or Home key)
+            if (key.numpad5Key.wasPressedThisFrame || key.homeKey.wasPressedThisFrame)
+            {
+                App.ResetSharedRotation();
+            }
+
             lastMouse = pos;
             if (key.spaceKey.wasPressedThisFrame || key.xKey.wasPressedThisFrame) App.TogglePlay();
-            if (key.rightArrowKey.wasPressedThisFrame || key.pageDownKey.wasPressedThisFrame || key.aKey.wasPressedThisFrame) App.Next();
-            if (key.leftArrowKey.wasPressedThisFrame || key.pageUpKey.wasPressedThisFrame || key.bKey.wasPressedThisFrame) App.Previous();
+            if ((key.rightArrowKey.wasPressedThisFrame && !key.shiftKey.isPressed) || key.pageDownKey.wasPressedThisFrame || key.aKey.wasPressedThisFrame) App.Next();
+            if ((key.leftArrowKey.wasPressedThisFrame && !key.shiftKey.isPressed) || key.pageUpKey.wasPressedThisFrame || key.bKey.wasPressedThisFrame) App.Previous();
             if(key.commaKey.wasPressedThisFrame)App.MoveSection(-1);
             if(key.periodKey.wasPressedThisFrame)App.MoveSection(1);
             if(key.sKey.wasPressedThisFrame)App.Action("speed");
