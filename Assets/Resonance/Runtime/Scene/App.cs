@@ -30,7 +30,9 @@ namespace SynthVox.VoxelMRI
         public readonly FrameCost Cost = new FrameCost();
         public Lesson Lesson { get; private set; }
         public Protocol Protocol { get; private set; } = new Protocol();
-        public HandSpecimen Specimen { get; private set; }
+        public ISpecimen Specimen { get; private set; }
+        public OrganType CurrentOrgan { get; private set; } = OrganType.Hand;
+        HandLabels handLabels;
         public Transform World { get; private set; }
         public bool Ready { get; private set; }
         public bool Desktop => Application.platform != RuntimePlatform.Android && !XRSettings.isDeviceActive;
@@ -103,7 +105,7 @@ namespace SynthVox.VoxelMRI
 #endif
             Mats.Init();
             var tables = FieldTables.Load(Resources.Load<TextAsset>("Resonance/FieldTables").bytes);
-            var labels = HandLabels.Load(Resources.Load<TextAsset>("Anatomy/HandLabels").bytes);
+            handLabels = HandLabels.Load(Resources.Load<TextAsset>("Anatomy/HandLabels").bytes); var labels = handLabels;
             var manifest = Resources.Load<TextAsset>("Anatomy/AnatomyManifest");
             foreach (var part in manifest.text.Split('"'))
                 if (part.EndsWith(".obj") && (part.StartsWith("Bone_") || part.StartsWith("Muscle_") || part == "Skin.obj")) AnatomyNames.Add(part.Substring(0, part.Length - 4));
@@ -357,7 +359,10 @@ namespace SynthVox.VoxelMRI
                 case "speed": SetPlaybackRate(PlaybackRate == 1 ? 2 : PlaybackRate == 2 ? 4 : 1); break;
                 case "repository": Pause(); Application.OpenURL(RepositoryUrl); break;
                 case "voice":
-                    CycleVoiceLanguage();
+                    Strip?.ToggleVoiceMenu();
+                    break;
+                case "organ":
+                    Strip?.ToggleOrganMenu();
                     break;
                 case "mode": Environment?.Toggle(); break;
                 case "credits": Strip.ToggleCredits(); break;
@@ -366,17 +371,27 @@ namespace SynthVox.VoxelMRI
                 case "subtitles": Subtitles = !Subtitles; break;
                 case "lang":
                 case "language":
-                    var nextLang = SynthVox.VoxelMRI.Core.LocalizationManager.Instance.CycleLanguage();
-                    string targetVoice = nextLang switch
-                    {
-                        SynthVox.VoxelMRI.Core.AppLanguage.Kannada => "kn_kannada",
-                        SynthVox.VoxelMRI.Core.AppLanguage.Hindi   => "hi_hindi",
-                        SynthVox.VoxelMRI.Core.AppLanguage.Tamil   => "ta_tamil",
-                        SynthVox.VoxelMRI.Core.AppLanguage.Telugu  => "te_telugu",
-                        _                                          => "en_english"
-                    };
-                    SetVoiceLanguage(targetVoice);
+                    Strip?.ToggleSubtitleMenu();
                     break;
+                // ---- Voice language picker selections ----
+                case "voice_en": SetVoiceLanguage("en_english"); Strip?.CloseAllMenus(); break;
+                case "voice_kn": SetVoiceLanguage("kn_kannada"); Strip?.CloseAllMenus(); break;
+                case "voice_hi": SetVoiceLanguage("hi_hindi");   Strip?.CloseAllMenus(); break;
+                case "voice_ta": SetVoiceLanguage("ta_tamil");   Strip?.CloseAllMenus(); break;
+                case "voice_te": SetVoiceLanguage("te_telugu");  Strip?.CloseAllMenus(); break;
+                // ---- Subtitle language picker selections ----
+                case "sub_en": SetSubtitleLanguage(Core.AppLanguage.English);  break;
+                case "sub_kn": SetSubtitleLanguage(Core.AppLanguage.Kannada);  break;
+                case "sub_hi": SetSubtitleLanguage(Core.AppLanguage.Hindi);    break;
+                case "sub_ta": SetSubtitleLanguage(Core.AppLanguage.Tamil);    break;
+                case "sub_te": SetSubtitleLanguage(Core.AppLanguage.Telugu);   break;
+                // ---- Organ / specimen picker selections ----
+                case "organ_hand":    SetOrgan(OrganType.Hand);    break;
+                case "organ_brain":   SetOrgan(OrganType.Brain);   break;
+                case "organ_heart":   SetOrgan(OrganType.Heart);   break;
+                case "organ_knee":    SetOrgan(OrganType.Knee);    break;
+                case "organ_abdomen": SetOrgan(OrganType.Abdomen); break;
+                case "organ_phantom": SetOrgan(OrganType.Phantom); break;
             }
         }
 
@@ -410,6 +425,54 @@ namespace SynthVox.VoxelMRI
             Strip?.UpdateLanguage(Core.LocalizationManager.Instance.CurrentCode);
             Strip?.ShowReadout("Voice: " + Core.LocalizationManager.Instance.CurrentName);
         }
+
+        /// <summary>Switch the subtitle / UI language independently from the narration voice.</summary>
+        public void SetSubtitleLanguage(Core.AppLanguage lang)
+        {
+            Core.LocalizationManager.Instance.SetLanguage(lang);
+            Strip?.UpdateLanguage(Core.LocalizationManager.Instance.CurrentCode);
+            Strip?.ShowReadout("Subtitles: " + Core.LocalizationManager.Instance.CurrentName);
+            Strip?.CloseAllMenus();
+        }
+
+        /// <summary>Swap the MRI specimen geometry and trigger a Bloch-equation rebuild for the chosen organ.</summary>
+        public void SetOrgan(OrganType type)
+        {
+            CurrentOrgan = type;
+            Specimen = type switch
+            {
+                OrganType.Brain   => (ISpecimen)new BrainSpecimen(),
+                OrganType.Heart   => new HeartSpecimen(),
+                OrganType.Knee    => new KneeSpecimen(),
+                OrganType.Abdomen => new AbdomenSpecimen(),
+                OrganType.Phantom => new PhantomSpecimen(),
+                _                 => new HandSpecimen(handLabels, Simulation.DefaultPose(handLabels))
+            };
+            RequestRebuild();
+            Strip?.ShowReadout("Specimen: " + GetOrganDisplayName(type));
+            Strip?.UpdateOrganLabel(GetOrganShortCode(type));
+            Strip?.CloseAllMenus();
+        }
+
+        static string GetOrganDisplayName(OrganType t) => t switch
+        {
+            OrganType.Brain   => "Brain (Neuro)",
+            OrganType.Heart   => "Heart & Torso",
+            OrganType.Knee    => "Knee Joint",
+            OrganType.Abdomen => "Abdomen",
+            OrganType.Phantom => "ACR Phantom",
+            _                 => "Hand & Wrist"
+        };
+
+        static string GetOrganShortCode(OrganType t) => t switch
+        {
+            OrganType.Brain   => "BRAN",
+            OrganType.Heart   => "HERT",
+            OrganType.Knee    => "KNEE",
+            OrganType.Abdomen => "ABD",
+            OrganType.Phantom => "PHT",
+            _                 => "HAND"
+        };
 
         /// <summary>Seek used by validation and navigation: step and lesson time, applied immediately.</summary>
         public void Seek(int step, double tau, bool playing)
