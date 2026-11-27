@@ -40,7 +40,7 @@ namespace SynthVox.VoxelMRI
                     }
                     if (fallbackFont == null)
                     {
-                        Font osFont = Font.CreateDynamicFontFromOSFont(new[] { "Nirmala UI", "Segoe UI", "Arial" }, 36);
+                        UnityEngine.Font osFont = UnityEngine.Font.CreateDynamicFontFromOSFont(new[] { "Nirmala UI", "Segoe UI", "Arial" }, 36);
                         if (osFont != null) fallbackFont = TMP_FontAsset.CreateFontAsset(osFont);
                     }
                     if (fallbackFont != null)

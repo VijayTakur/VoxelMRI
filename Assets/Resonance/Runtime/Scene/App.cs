@@ -321,7 +321,7 @@ namespace SynthVox.VoxelMRI
         public void Pause() { if (Playing) { Playing = false; narration.Pause(); } }
 
         public bool SyncTissue = false, ShowTissue = false, PhaseColour = false, EnsembleMoments = true, ShowFields = true;
-        public SpatialTools Spatial;
+        [System.NonSerialized] public SpatialTools Spatial;
         readonly List<Transform> teachingHidden = new List<Transform>(); bool teachingFocused; Vector3 beforeTeachingPosition,beforeTeachingScale; Quaternion beforeTeachingRotation;
         void FocusTeaching()
         {
