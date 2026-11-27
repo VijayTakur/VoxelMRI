@@ -11,7 +11,7 @@
                                        "id":  "1.1",
                                        "demo":  "",
                                        "text":  "यह एक एमआरआई स्कैनर है: यह शक्तिशाली चुंबक और रेडियो तरंगों से शरीर के आंतरिक अंगों का चित्र बनाता है।",
-                                       "generic":  "",
+                                       "generic":  "यह एक एमआरआई स्कैनर है: यह शक्तिशाली चुंबक और रेडियो तरंगों से शरीर के आंतरिक अंगों का चित्र बनाता है।",
                                        "refs":  [
                                                     "scanner"
                                                 ],
@@ -19,15 +19,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.6,
                                        "clip":  "Narration/hi_hindi/c01_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_01"
                                    },
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
                                        "text":  "ये चांदी की वाइंडिंग्स 133 एम्पीयर धारा के साथ मुख्य 1 टेस्ला चुंबकीय क्षेत्र बनाती हैं।",
-                                       "generic":  "These silver windings form the main magnet, carrying a steady current.",
+                                       "generic":  "ये चांदी की वाइंडिंग्स 133 एम्पीयर धारा के साथ मुख्य 1 टेस्ला चुंबकीय क्षेत्र बनाती हैं।",
                                        "refs":  [
                                                     "coil.b0"
                                                 ],
@@ -35,15 +35,15 @@
 
                                                },
                                        "dur":  7.05,
-                                       "durGeneric":  4.725,
+                                       "durGeneric":  7.05,
                                        "clip":  "Narration/hi_hindi/c01_02",
-                                       "clipGeneric":  "Narration/am_michael/c01_02g"
+                                       "clipGeneric":  "Narration/hi_hindi/c01_02"
                                    },
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
                                        "text":  "उनका क्षेत्र, B0, बोर के साथ एक टेस्ला पर चलता है; ये रेखाएं इसे दर्शाती हैं।",
-                                       "generic":  "Their field, B0, runs along the bore; these lines trace it.",
+                                       "generic":  "उनका क्षेत्र, B0, बोर के साथ एक टेस्ला पर चलता है; ये रेखाएं इसे दर्शाती हैं।",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -51,15 +51,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  4.125,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/hi_hindi/c01_03",
-                                       "clipGeneric":  "Narration/am_michael/c01_03g"
+                                       "clipGeneric":  "Narration/hi_hindi/c01_03"
                                    },
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
                                        "text":  "ये तीर दिशाएं दर्शाते हैं: बैंगनी Z बोर और चुंबकीय क्षेत्र के साथ चलता है।",
-                                       "generic":  "",
+                                       "generic":  "ये तीर दिशाएं दर्शाते हैं: बैंगनी Z बोर और चुंबकीय क्षेत्र के साथ चलता है।",
                                        "refs":  [
                                                     "axis.z"
                                                 ],
@@ -67,15 +67,15 @@
 
                                                },
                                        "dur":  5.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.8,
                                        "clip":  "Narration/hi_hindi/c01_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_04"
                                    },
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
                                        "text":  "नारंगी Y ऊपर की ओर इंगित करता है; सियान X बोर के आर-पार इंगित करता है।",
-                                       "generic":  "",
+                                       "generic":  "नारंगी Y ऊपर की ओर इंगित करता है; सियान X बोर के आर-पार इंगित करता है।",
                                        "refs":  [
                                                     "axis.y",
                                                     "axis.x"
@@ -84,15 +84,15 @@
 
                                                },
                                        "dur":  4.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.675,
                                        "clip":  "Narration/hi_hindi/c01_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_05"
                                    },
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
                                        "text":  "चुंबक के अंदर तीन ग्रेडिएंट कॉइल हैं; प्रत्येक एक दिशा में क्षेत्र को बदलती है।",
-                                       "generic":  "",
+                                       "generic":  "चुंबक के अंदर तीन ग्रेडिएंट कॉइल हैं; प्रत्येक एक दिशा में क्षेत्र को बदलती है।",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -100,15 +100,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/hi_hindi/c01_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_06"
                                    },
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
                                        "text":  "प्रत्येक का अपना रंग है: X कॉइल सियान, Y नारंगी, Z बैंगनी।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक का अपना रंग है: X कॉइल सियान, Y नारंगी, Z बैंगनी।",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -116,15 +116,15 @@
 
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/hi_hindi/c01_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_07"
                                    },
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
                                        "text":  "कोरल आरएफ कॉइल ट्रांसमिट करती है; छोटा गोल्ड लूप ऊतक के सिग्नल को प्राप्त करता है।",
-                                       "generic":  "",
+                                       "generic":  "कोरल आरएफ कॉइल ट्रांसमिट करती है; छोटा गोल्ड लूप ऊतक के सिग्नल को प्राप्त करता है।",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.rx"
@@ -133,15 +133,15 @@
 
                                                },
                                        "dur":  5.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.725,
                                        "clip":  "Narration/hi_hindi/c01_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_08"
                                    },
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
                                        "text":  "केबल रिसीव कॉइल के वोल्टेज को सैंपलिंग और फ़िल्टरिंग इलेक्ट्रॉनिक्स में ले जाती है।",
-                                       "generic":  "",
+                                       "generic":  "केबल रिसीव कॉइल के वोल्टेज को सैंपलिंग और फ़िल्टरिंग इलेक्ट्रॉनिक्स में ले जाती है।",
                                        "refs":  [
                                                     "coil.rx",
                                                     "rx"
@@ -150,15 +150,15 @@
 
                                                },
                                        "dur":  5.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.95,
                                        "clip":  "Narration/hi_hindi/c01_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_09"
                                    },
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
                                        "text":  "हाथ बोर में स्थित है; स्कैनर स्लाइस दर स्लाइस इसकी छवि बनाएगा।",
-                                       "generic":  "",
+                                       "generic":  "हाथ बोर में स्थित है; स्कैनर स्लाइस दर स्लाइस इसकी छवि बनाएगा।",
                                        "refs":  [
                                                     "hand"
                                                 ],
@@ -166,9 +166,9 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/hi_hindi/c01_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c01_10"
                                    }
                                ]
                   },
@@ -181,7 +181,7 @@
                                        "id":  "2.14",
                                        "demo":  "single",
                                        "text":  "एक हाइड्रोजन नाभिक से शुरू करें: इसका चक्रण (स्पिन) चुंबकीय क्षण प्रदान करता है।",
-                                       "generic":  "",
+                                       "generic":  "एक हाइड्रोजन नाभिक से शुरू करें: इसका चक्रण (स्पिन) चुंबकीय क्षण प्रदान करता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -189,15 +189,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/hi_hindi/c02_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_01"
                                    },
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
                                        "text":  "यह तीर स्पिन अवस्था को दर्शाता है; इसका अनुप्रस्थ घटक क्षेत्र के चारों ओर घूमता है।",
-                                       "generic":  "",
+                                       "generic":  "यह तीर स्पिन अवस्था को दर्शाता है; इसका अनुप्रस्थ घटक क्षेत्र के चारों ओर घूमता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -205,15 +205,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.125,
                                        "clip":  "Narration/hi_hindi/c02_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_02"
                                    },
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
                                        "text":  "स्थानीय चुंबकीय क्षेत्र लार्मोर आवृत्ति तय करता है; यहाँ हम गति को धीमा करते हैं।",
-                                       "generic":  "",
+                                       "generic":  "स्थानीय चुंबकीय क्षेत्र लार्मोर आवृत्ति तय करता है; यहाँ हम गति को धीमा करते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -221,15 +221,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.7,
                                        "clip":  "Narration/hi_hindi/c02_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_03"
                                    },
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
                                        "text":  "एक अनुनादी आरएफ क्षेत्र स्पिन को घुमाता है और चुंबकीय क्षण की दिशा बदलता है।",
-                                       "generic":  "",
+                                       "generic":  "एक अनुनादी आरएफ क्षेत्र स्पिन को घुमाता है और चुंबकीय क्षण की दिशा बदलता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -237,15 +237,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/hi_hindi/c02_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_04"
                                    },
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
                                        "text":  "अब इस 3D ग्रिड को हाइड्रोजन स्पिन के समान छोटे नमूनों से भरें।",
-                                       "generic":  "",
+                                       "generic":  "अब इस 3D ग्रिड को हाइड्रोजन स्पिन के समान छोटे नमूनों से भरें।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -253,15 +253,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/hi_hindi/c02_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_05"
                                    },
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
                                        "text":  "प्रत्येक नमूना समान क्षेत्र देखता है, इसलिए सभी क्षण एक साथ झुकते हैं।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक नमूना समान क्षेत्र देखता है, इसलिए सभी क्षण एक साथ झुकते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -269,15 +269,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/hi_hindi/c02_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_06"
                                    },
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
                                        "text":  "उत्तेजना के बाद, अनुदैर्ध्य चुंबकत्व आणविक अंतःक्रिया द्वारा पुनर्प्राप्त होता है।",
-                                       "generic":  "",
+                                       "generic":  "उत्तेजना के बाद, अनुदैर्ध्य चुंबकत्व आणविक अंतःक्रिया द्वारा पुनर्प्राप्त होता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -285,15 +285,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.9,
                                        "clip":  "Narration/hi_hindi/c02_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_07"
                                    },
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
                                        "text":  "T1 लगभग 63 प्रतिशत अनुदैर्ध्य चुंबकत्व को पुनर्प्राप्त करने का समय है।",
-                                       "generic":  "",
+                                       "generic":  "T1 लगभग 63 प्रतिशत अनुदैर्ध्य चुंबकत्व को पुनर्प्राप्त करने का समय है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -301,15 +301,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.95,
                                        "clip":  "Narration/hi_hindi/c02_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_08"
                                    },
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
                                        "text":  "अनुप्रस्थ सुसंगतता भी घटती है: T2 एक समय स्थिरांक के बाद लगभग 37 प्रतिशत छोड़ता है।",
-                                       "generic":  "",
+                                       "generic":  "अनुप्रस्थ सुसंगतता भी घटती है: T2 एक समय स्थिरांक के बाद लगभग 37 प्रतिशत छोड़ता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -317,15 +317,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.25,
                                        "clip":  "Narration/hi_hindi/c02_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_09"
                                    },
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
                                        "text":  "दो सामग्रियों में अलग-अलग विश्राम समय और स्थानीय आवृत्ति ऑफसेट होते हैं।",
-                                       "generic":  "",
+                                       "generic":  "दो सामग्रियों में अलग-अलग विश्राम समय और स्थानीय आवृत्ति ऑफसेट होते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -333,15 +333,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/hi_hindi/c02_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_10"
                                    },
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
                                        "text":  "आणविक गति और चुंबकीय अंतःक्रिया विश्राम को प्रभावित करती हैं।",
-                                       "generic":  "",
+                                       "generic":  "आणविक गति और चुंबकीय अंतःक्रिया विश्राम को प्रभावित करती हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -349,15 +349,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  9.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  9.4,
                                        "clip":  "Narration/hi_hindi/c02_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_11"
                                    },
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
                                        "text":  "विद्युत पारगम्यता आरएफ क्षेत्र के वितरण को प्रभावित करती है।",
-                                       "generic":  "",
+                                       "generic":  "विद्युत पारगम्यता आरएफ क्षेत्र के वितरण को प्रभावित करती है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -365,15 +365,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  8.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  8.2,
                                        "clip":  "Narration/hi_hindi/c02_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_12"
                                    },
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
                                        "text":  "आरएफ उत्तेजना के दौरान Gz अक्ष के साथ अनुनाद आवृत्ति में भिन्नता लाता है।",
-                                       "generic":  "",
+                                       "generic":  "आरएफ उत्तेजना के दौरान Gz अक्ष के साथ अनुनाद आवृत्ति में भिन्नता लाता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -381,15 +381,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.775,
                                        "clip":  "Narration/hi_hindi/c02_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_13"
                                    },
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
                                        "text":  "आरएफ आवृत्ति बैंड केवल एक स्लैब को उत्तेजित करता है; बाहरी क्षण अप्रभावित रहते हैं।",
-                                       "generic":  "",
+                                       "generic":  "आरएफ आवृत्ति बैंड केवल एक स्लैब को उत्तेजित करता है; बाहरी क्षण अप्रभावित रहते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -397,15 +397,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.0,
                                        "clip":  "Narration/hi_hindi/c02_14",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_14"
                                    },
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
                                        "text":  "रीडआउट के दौरान Gx उत्तेजित स्लाइस में X के साथ आवृत्ति को बदलता है।",
-                                       "generic":  "",
+                                       "generic":  "रीडआउट के दौरान Gx उत्तेजित स्लाइस में X के साथ आवृत्ति को बदलता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -413,15 +413,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/hi_hindi/c02_15",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_15"
                                    },
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
                                        "text":  "समान X वाले स्थान समान आवृत्ति पर योगदान देते हैं।",
-                                       "generic":  "",
+                                       "generic":  "समान X वाले स्थान समान आवृत्ति पर योगदान देते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -429,15 +429,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/hi_hindi/c02_16",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_16"
                                    },
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
                                        "text":  "एक संक्षिप्त Gy पल्स विभिन्न Y स्थानों पर अलग-अलग चरण संचित करती है।",
-                                       "generic":  "",
+                                       "generic":  "एक संक्षिप्त Gy पल्स विभिन्न Y स्थानों पर अलग-अलग चरण संचित करती है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -445,15 +445,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/hi_hindi/c02_17",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_17"
                                    },
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
                                        "text":  "जब Gy समाप्त होती है, आवृत्ति बदलाव रुकता है पर चरण अंतर बना रहता है।",
-                                       "generic":  "",
+                                       "generic":  "जब Gy समाप्त होती है, आवृत्ति बदलाव रुकता है पर चरण अंतर बना रहता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -461,15 +461,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.475,
                                        "clip":  "Narration/hi_hindi/c02_18",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_18"
                                    },
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
                                        "text":  "इन दो नमूनों को देखें: वे X साझा करते हैं लेकिन अलग Y स्थान पर हैं।",
-                                       "generic":  "",
+                                       "generic":  "इन दो नमूनों को देखें: वे X साझा करते हैं लेकिन अलग Y स्थान पर हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -477,15 +477,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.1,
                                        "clip":  "Narration/hi_hindi/c02_19",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_19"
                                    },
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
                                        "text":  "पहला माप दोनों को जोड़ता है: 0.8 और 0.3 मिलकर 1.1 बनता है।",
-                                       "generic":  "",
+                                       "generic":  "पहला माप दोनों को जोड़ता है: 0.8 और 0.3 मिलकर 1.1 बनता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -493,15 +493,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.525,
                                        "clip":  "Narration/hi_hindi/c02_20",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_20"
                                    },
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
                                        "text":  "दूसरा फेज एन्कोडिंग उनके सापेक्ष चरण को आधा मोड़ देता है; अब वे घटते हैं।",
-                                       "generic":  "",
+                                       "generic":  "दूसरा फेज एन्कोडिंग उनके सापेक्ष चरण को आधा मोड़ देता है; अब वे घटते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -509,15 +509,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.625,
                                        "clip":  "Narration/hi_hindi/c02_21",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_21"
                                    },
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
                                        "text":  "दोनों मापों को मिलाकर प्रत्येक योगदान को अलग-अलग प्राप्त किया जा सकता है।",
-                                       "generic":  "",
+                                       "generic":  "दोनों मापों को मिलाकर प्रत्येक योगदान को अलग-अलग प्राप्त किया जा सकता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -525,15 +525,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.7,
                                        "clip":  "Narration/hi_hindi/c02_22",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_22"
                                    },
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
                                        "text":  "प्रत्येक K-स्पेस नमूना पूरी स्लाइस को जोड़ता है; पूरा सेट छवि पुनर्निर्मित करता है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक K-स्पेस नमूना पूरी स्लाइस को जोड़ता है; पूरा सेट छवि पुनर्निर्मित करता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -541,15 +541,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/hi_hindi/c02_23",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_23"
                                    },
                                    {
                                        "id":  "2.1",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This small white box marks a block of the hand, five by five by ten millimetres.",
-                                       "generic":  "",
+                                       "text":  "यह छोटा सफेद बॉक्स हाथ के एक हिस्से को चिह्नित करता है, 5 x 5 x 10 मिमी।",
+                                       "generic":  "यह छोटा सफेद बॉक्स हाथ के एक हिस्से को चिह्नित करता है, 5 x 5 x 10 मिमी।",
                                        "refs":  [
                                                     "region"
                                                 ],
@@ -557,15 +557,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/hi_hindi/c02_24",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_24"
                                    },
                                    {
                                        "id":  "2.2",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Here that hand sample fills the grid; Sync can match its orientation to the scanner.",
-                                       "generic":  "",
+                                       "text":  "यहाँ हाथ का नमूना ग्रिड को भरता है; Sync द्वारा स्कैनर के साथ मिलाया जा सकता है।",
+                                       "generic":  "यहाँ हाथ का नमूना ग्रिड को भरता है; Sync द्वारा स्कैनर के साथ मिलाया जा सकता है।",
                                        "refs":  [
                                                     "cube"
                                                 ],
@@ -573,15 +573,15 @@
 
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/hi_hindi/c02_25",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_25"
                                    },
                                    {
                                        "id":  "2.3",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Use Sync to match the hand\u0027s orientation, or unlock it and turn the tissue independently.",
-                                       "generic":  "",
+                                       "text":  "हाथ के संरेखण को मिलाने के लिए Sync का उपयोग करें, या ऊतक को स्वतंत्र रूप से घुमाएं।",
+                                       "generic":  "हाथ के संरेखण को मिलाने के लिए Sync का उपयोग करें, या ऊतक को स्वतंत्र रूप से घुमाएं।",
                                        "refs":  [
                                                     "cube",
                                                     "scanner"
@@ -590,15 +590,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/hi_hindi/c02_26",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_26"
                                    },
                                    {
                                        "id":  "2.4",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This three-dimensional grid has six by six by eight sampled tissue moments.",
-                                       "generic":  "",
+                                       "text":  "इस 3D ग्रिड में 6 x 6 x 8 नमूना ऊतक क्षण हैं।",
+                                       "generic":  "इस 3D ग्रिड में 6 x 6 x 8 नमूना ऊतक क्षण हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -606,15 +606,15 @@
 
                                                },
                                        "dur":  5.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.275,
                                        "clip":  "Narration/hi_hindi/c02_27",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_27"
                                    },
                                    {
                                        "id":  "2.5",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Each arrow initially shows the net magnetization of a small tissue sample.",
-                                       "generic":  "",
+                                       "text":  "प्रत्येक तीर शुरुआत में एक छोटे ऊतक नमूने का कुल चुंबकत्व दिखाता है।",
+                                       "generic":  "प्रत्येक तीर शुरुआत में एक छोटे ऊतक नमूने का कुल चुंबकत्व दिखाता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -622,15 +622,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/hi_hindi/c02_28",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_28"
                                    },
                                    {
                                        "id":  "2.6",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The M control switches between net magnetization and an illustrative microscopic moment.",
-                                       "generic":  "",
+                                       "text":  "M नियंत्रण कुल चुंबकत्व और सूक्ष्म क्षण के बीच स्विच करता है।",
+                                       "generic":  "M नियंत्रण कुल चुंबकत्व और सूक्ष्म क्षण के बीच स्विच करता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -638,15 +638,15 @@
 
                                                },
                                        "dur":  6.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.225,
                                        "clip":  "Narration/hi_hindi/c02_29",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_29"
                                    },
                                    {
                                        "id":  "2.7",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The Phase control colours the moments by their transverse phase.",
-                                       "generic":  "",
+                                       "text":  "Phase नियंत्रण क्षणों को उनके अनुप्रस्थ चरण के आधार पर रंग प्रदान करता है।",
+                                       "generic":  "Phase नियंत्रण क्षणों को उनके अनुप्रस्थ चरण के आधार पर रंग प्रदान करता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -654,15 +654,15 @@
 
                                                },
                                        "dur":  4.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.15,
                                        "clip":  "Narration/hi_hindi/c02_30",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_30"
                                    },
                                    {
                                        "id":  "2.8",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The arrows change direction and length as the sample\u0027s magnetization changes.",
-                                       "generic":  "",
+                                       "text":  "नमूने का चुंबकत्व बदलने पर तीर दिशा और लंबाई बदलते हैं।",
+                                       "generic":  "नमूने का चुंबकत्व बदलने पर तीर दिशा और लंबाई बदलते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -670,15 +670,15 @@
 
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/hi_hindi/c02_31",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_31"
                                    },
                                    {
                                        "id":  "2.9",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Select a moment to follow that sample in the enlarged views.",
-                                       "generic":  "",
+                                       "text":  "विस्तृत दृश्य में उस नमूने का पालन करने के लिए एक क्षण का चयन करें।",
+                                       "generic":  "विस्तृत दृश्य में उस नमूने का पालन करने के लिए एक क्षण का चयन करें।",
                                        "refs":  [
                                                     "closeup"
                                                 ],
@@ -686,15 +686,15 @@
 
                                                },
                                        "dur":  4.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.025,
                                        "clip":  "Narration/hi_hindi/c02_32",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_32"
                                    },
                                    {
                                        "id":  "2.10",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This circle carries the colours: each colour is one direction across the field.",
-                                       "generic":  "",
+                                       "text":  "यह वृत्त रंग दिखाता है: प्रत्येक रंग क्षेत्र के आर-पार एक दिशा है।",
+                                       "generic":  "यह वृत्त रंग दिखाता है: प्रत्येक रंग क्षेत्र के आर-पार एक दिशा है।",
                                        "refs":  [
                                                     "closeup.rot"
                                                 ],
@@ -702,15 +702,15 @@
 
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/hi_hindi/c02_33",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_33"
                                    },
                                    {
                                        "id":  "2.11",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This plot will show each coil\u0027s current against time: the pulse sequence.",
-                                       "generic":  "",
+                                       "text":  "यह प्लॉट समय के साथ प्रत्येक कॉइल की धारा दिखाता है: पल्स अनुक्रम।",
+                                       "generic":  "यह प्लॉट समय के साथ प्रत्येक कॉइल की धारा दिखाता है: पल्स अनुक्रम।",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -718,15 +718,15 @@
 
                                                },
                                        "dur":  4.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.6,
                                        "clip":  "Narration/hi_hindi/c02_34",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_34"
                                    },
                                    {
                                        "id":  "2.12",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This plot will show the signal measured by the receive loop.",
-                                       "generic":  "",
+                                       "text":  "यह प्लॉट रिसीव लूप द्वारा मापे गए सिग्नल को दिखाता है।",
+                                       "generic":  "यह प्लॉट रिसीव लूप द्वारा मापे गए सिग्नल को दिखाता है।",
                                        "refs":  [
                                                     "signal.trace",
                                                     "coil.rx"
@@ -735,15 +735,15 @@
 
                                                },
                                        "dur":  3.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.975,
                                        "clip":  "Narration/hi_hindi/c02_35",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_35"
                                    },
                                    {
                                        "id":  "2.13",
                                        "demo":  "",
-                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - And here the measurements will collect and become an image.",
-                                       "generic":  "",
+                                       "text":  "और यहाँ माप एकत्रित होकर एक छवि में बदल जाते हैं।",
+                                       "generic":  "और यहाँ माप एकत्रित होकर एक छवि में बदल जाते हैं।",
                                        "refs":  [
                                                     "kspace",
                                                     "image"
@@ -752,9 +752,9 @@
 
                                                },
                                        "dur":  3.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.65,
                                        "clip":  "Narration/hi_hindi/c02_36",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c02_36"
                                    }
                                ]
                   },
@@ -767,7 +767,7 @@
                                        "id":  "3.1",
                                        "demo":  "",
                                        "text":  "इस क्षेत्र में, प्रोटॉन 42.6 मेगाहर्ट्ज पर घूमते हैं: यह लार्मोर आवृत्ति है।",
-                                       "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
+                                       "generic":  "इस क्षेत्र में, प्रोटॉन 42.6 मेगाहर्ट्ज पर घूमते हैं: यह लार्मोर आवृत्ति है।",
                                        "refs":  [
                                                     "closeup.lab",
                                                     "spins.all"
@@ -780,15 +780,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.275,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/hi_hindi/c03_01",
-                                       "clipGeneric":  "Narration/am_michael/c03_01g"
+                                       "clipGeneric":  "Narration/hi_hindi/c03_01"
                                    },
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
                                        "text":  "यहाँ उनका घूमना धीमा दिखाया गया है, हर दो सेकंड में एक चक्कर।",
-                                       "generic":  "",
+                                       "generic":  "यहाँ उनका घूमना धीमा दिखाया गया है, हर दो सेकंड में एक चक्कर।",
                                        "refs":  [
                                                     "closeup.lab"
                                                 ],
@@ -796,15 +796,15 @@
 
                                                },
                                        "dur":  4.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.55,
                                        "clip":  "Narration/hi_hindi/c03_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c03_02"
                                    },
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
                                        "text":  "अब आरएफ कॉइल उसी आवृत्ति पर घूमने वाला कमजोर B1 क्षेत्र बनाती है।",
-                                       "generic":  "",
+                                       "generic":  "अब आरएफ कॉइल उसी आवृत्ति पर घूमने वाला कमजोर B1 क्षेत्र बनाती है।",
                                        "refs":  [
                                                     "field.b1",
                                                     "coil.rf"
@@ -817,15 +817,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/hi_hindi/c03_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c03_03"
                                    },
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
                                        "text":  "ये कोरल तीर पूरी कॉइल में फैले B1 क्षेत्र को दर्शाते हैं।",
-                                       "generic":  "",
+                                       "generic":  "ये कोरल तीर पूरी कॉइल में फैले B1 क्षेत्र को दर्शाते हैं।",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -837,15 +837,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  3.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.525,
                                        "clip":  "Narration/hi_hindi/c03_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c03_04"
                                    },
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
                                        "text":  "दूसरा दृश्य उस क्षेत्र के साथ घूमता है, और समय 10,000 गुना धीमा चलता है।",
-                                       "generic":  "",
+                                       "generic":  "दूसरा दृश्य उस क्षेत्र के साथ घूमता है, और समय 10,000 गुना धीमा चलता है।",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -854,15 +854,15 @@
 
                                                },
                                        "dur":  5.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.25,
                                        "clip":  "Narration/hi_hindi/c03_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c03_05"
                                    },
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
                                        "text":  "अनुनाद के पास, घूमता हुआ क्षेत्र ऊतक के कुल चुंबकत्व को लगातार झुकाता है।",
-                                       "generic":  "",
+                                       "generic":  "अनुनाद के पास, घूमता हुआ क्षेत्र ऊतक के कुल चुंबकत्व को लगातार झुकाता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -874,15 +874,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/hi_hindi/c03_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c03_06"
                                    },
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
                                        "text":  "झुकाव बढ़ता जाता है, भले ही यह क्षेत्र मुख्य चुंबक से 85,000 गुना कमजोर हो।",
-                                       "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
+                                       "generic":  "झुकाव बढ़ता जाता है, भले ही यह क्षेत्र मुख्य चुंबक से 85,000 गुना कमजोर हो।",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -895,15 +895,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  4.4,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/hi_hindi/c03_07",
-                                       "clipGeneric":  "Narration/am_michael/c03_07g"
+                                       "clipGeneric":  "Narration/hi_hindi/c03_07"
                                    },
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
                                        "text":  "उत्तेजित ऊतक में समान चरणों के साथ अनुप्रस्थ चुंबकत्व अब मजबूत है।",
-                                       "generic":  "",
+                                       "generic":  "उत्तेजित ऊतक में समान चरणों के साथ अनुप्रस्थ चुंबकत्व अब मजबूत है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -915,9 +915,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/hi_hindi/c03_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c03_08"
                                    }
                                ]
                   },
@@ -930,7 +930,7 @@
                                        "id":  "4.1",
                                        "demo":  "",
                                        "text":  "स्कैनर में, झुके हुए प्रोटॉन प्रति सेकंड 42.6 मिलियन बार घूमते हैं।",
-                                       "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
+                                       "generic":  "स्कैनर में, झुके हुए प्रोटॉन प्रति सेकंड 42.6 मिलियन बार घूमते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -942,15 +942,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  4.675,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/hi_hindi/c04_01",
-                                       "clipGeneric":  "Narration/am_michael/c04_01g"
+                                       "clipGeneric":  "Narration/hi_hindi/c04_01"
                                    },
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
                                        "text":  "बदलता हुआ चुंबकीय प्रवाह रिसीव लूप में वोल्टेज प्रेरित करता है।",
-                                       "generic":  "",
+                                       "generic":  "बदलता हुआ चुंबकीय प्रवाह रिसीव लूप में वोल्टेज प्रेरित करता है।",
                                        "refs":  [
                                                     "coil.rx"
                                                 ],
@@ -962,15 +962,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  4.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.65,
                                        "clip":  "Narration/hi_hindi/c04_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_02"
                                    },
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
                                        "text":  "रिसीवर उस वोल्टेज को प्रति सेकंड 122.88 मिलियन बार सीधे सैंपल करता है।",
-                                       "generic":  "",
+                                       "generic":  "रिसीवर उस वोल्टेज को प्रति सेकंड 122.88 मिलियन बार सीधे सैंपल करता है।",
                                        "refs":  [
                                                     "rx.adc"
                                                 ],
@@ -982,15 +982,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.85,
                                        "clip":  "Narration/hi_hindi/c04_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_03"
                                    },
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
                                        "text":  "यह प्रत्येक सैंपल को आरएफ आवृत्ति पर कोसाइन और साइन से गुणा करता है।",
-                                       "generic":  "",
+                                       "generic":  "यह प्रत्येक सैंपल को आरएफ आवृत्ति पर कोसाइन और साइन से गुणा करता है।",
                                        "refs":  [
                                                     "rx.mix"
                                                 ],
@@ -998,15 +998,15 @@
 
                                                },
                                        "dur":  5.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.3,
                                        "clip":  "Narration/hi_hindi/c04_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_04"
                                    },
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
                                        "text":  "फ़िल्टर धीमे हिस्से को रखते हैं: प्रति सेकंड 32 हजार संख्या जोड़े।",
-                                       "generic":  "",
+                                       "generic":  "फ़िल्टर धीमे हिस्से को रखते हैं: प्रति सेकंड 32 हजार संख्या जोड़े।",
                                        "refs":  [
                                                     "rx.filter"
                                                 ],
@@ -1014,15 +1014,15 @@
 
                                                },
                                        "dur":  4.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.9,
                                        "clip":  "Narration/hi_hindi/c04_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_05"
                                    },
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
                                        "text":  "प्रत्येक जोड़ी I और Q तीर है: कॉइल द्वारा देखा गया झुका हुआ चुंबकत्व।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक जोड़ी I और Q तीर है: कॉइल द्वारा देखा गया झुका हुआ चुंबकत्व।",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1030,15 +1030,15 @@
 
                                                },
                                        "dur":  5.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.5,
                                        "clip":  "Narration/hi_hindi/c04_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_06"
                                    },
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
                                        "text":  "इसका रंग इसका चरण है, बिल्कुल प्रोटॉन के समान रंग।",
-                                       "generic":  "",
+                                       "generic":  "इसका रंग इसका चरण है, बिल्कुल प्रोटॉन के समान रंग।",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1046,15 +1046,15 @@
 
                                                },
                                        "dur":  4.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.3,
                                        "clip":  "Narration/hi_hindi/c04_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_07"
                                    },
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
                                        "text":  "अब समय सौ गुना तेज चलता है।",
-                                       "generic":  "",
+                                       "generic":  "अब समय सौ गुना तेज चलता है।",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1066,15 +1066,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/hi_hindi/c04_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_08"
                                    },
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
                                        "text":  "प्रत्येक जोड़ी सिग्नल प्लॉट में समय के साथ खींची गई रेखा से जुड़ती है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक जोड़ी सिग्नल प्लॉट में समय के साथ खींची गई रेखा से जुड़ती है।",
                                        "refs":  [
                                                     "signal.trace"
                                                 ],
@@ -1086,15 +1086,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/hi_hindi/c04_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_09"
                                    },
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
                                        "text":  "सिग्नल घटता है: हाथ में चुंबकीय क्षेत्र थोड़ा भिन्न होने से प्रोटॉन बिखरते हैं।",
-                                       "generic":  "",
+                                       "generic":  "सिग्नल घटता है: हाथ में चुंबकीय क्षेत्र थोड़ा भिन्न होने से प्रोटॉन बिखरते हैं।",
                                        "refs":  [
                                                     "signal.trace",
                                                     "hand.glow"
@@ -1107,15 +1107,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.35,
                                        "clip":  "Narration/hi_hindi/c04_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_10"
                                    },
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
                                        "text":  "प्रत्येक प्रोटॉन का अनुप्रस्थ घटक मंद पड़ता है और अनुदैर्ध्य फिर से बढ़ता है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक प्रोटॉन का अनुप्रस्थ घटक मंद पड़ता है और अनुदैर्ध्य फिर से बढ़ता है।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1127,15 +1127,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.8,
                                        "clip":  "Narration/hi_hindi/c04_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_11"
                                    },
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
                                        "text":  "मांसपेशियों का अनुप्रस्थ भाग कुछ ही मिलीसेकंड में गायब हो जाता है।",
-                                       "generic":  "",
+                                       "generic":  "मांसपेशियों का अनुप्रस्थ भाग कुछ ही मिलीसेकंड में गायब हो जाता है।",
                                        "refs":  [
                                                     "spins.kind:muscle"
                                                 ],
@@ -1147,15 +1147,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/hi_hindi/c04_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_12"
                                    },
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
                                        "text":  "वसा का सिग्नल अधिक धीरे-धीरे गायब होता है और उनका रंग थोड़ा बदलता है।",
-                                       "generic":  "",
+                                       "generic":  "वसा का सिग्नल अधिक धीरे-धीरे गायब होता है और उनका रंग थोड़ा बदलता है।",
                                        "refs":  [
                                                     "spins.kind:fat"
                                                 ],
@@ -1167,9 +1167,9 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/hi_hindi/c04_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c04_13"
                                    }
                                ]
                   },
@@ -1182,7 +1182,7 @@
                                        "id":  "5.1",
                                        "demo":  "",
                                        "text":  "विराम के बाद, प्रोटॉन फिर से संरेखित होते हैं और फिर झुकाए जाते हैं।",
-                                       "generic":  "",
+                                       "generic":  "विराम के बाद, प्रोटॉन फिर से संरेखित होते हैं और फिर झुकाए जाते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1190,15 +1190,15 @@
                                                    "cut":  "hard2.rf.end"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/hi_hindi/c05_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_01"
                                    },
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
                                        "text":  "ये बैंगनी रंग की Z ग्रेडिएंट कॉइल हैं।",
-                                       "generic":  "",
+                                       "generic":  "ये बैंगनी रंग की Z ग्रेडिएंट कॉइल हैं।",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1206,15 +1206,15 @@
 
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/hi_hindi/c05_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_02"
                                    },
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
                                        "text":  "उनकी धारा पल्स अनुक्रम की Gz पंक्ति में दिखाई देती है।",
-                                       "generic":  "",
+                                       "generic":  "उनकी धारा पल्स अनुक्रम की Gz पंक्ति में दिखाई देती है।",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -1222,15 +1222,15 @@
 
                                                },
                                        "dur":  4.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.05,
                                        "clip":  "Narration/hi_hindi/c05_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_03"
                                    },
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
                                        "text":  "यह बोर के साथ क्षेत्र को बढ़ाती है: जहाँ क्षेत्र मजबूत है वहाँ रेखाएँ चमकती हैं।",
-                                       "generic":  "",
+                                       "generic":  "यह बोर के साथ क्षेत्र को बढ़ाती है: जहाँ क्षेत्र मजबूत है वहाँ रेखाएँ चमकती हैं।",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -1242,15 +1242,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.05,
                                        "clip":  "Narration/hi_hindi/c05_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_04"
                                    },
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
                                        "text":  "ब्लॉक में, यह बैंगनी तीर Z के साथ बढ़ते क्षेत्र को दिखाता है।",
-                                       "generic":  "",
+                                       "generic":  "ब्लॉक में, यह बैंगनी तीर Z के साथ बढ़ते क्षेत्र को दिखाता है।",
                                        "refs":  [
                                                     "cube.field"
                                                 ],
@@ -1262,15 +1262,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/hi_hindi/c05_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_05"
                                    },
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
                                        "text":  "प्रत्येक तल अपनी आवृत्ति पर घूमता है, जिससे रंग Z के साथ मुड़ते हैं।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक तल अपनी आवृत्ति पर घूमता है, जिससे रंग Z के साथ मुड़ते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1282,15 +1282,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/hi_hindi/c05_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_06"
                                    },
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
                                        "text":  "जब धारा बंद होती है, सभी तल फिर से एक समान आवृत्ति साझा करते हैं।",
-                                       "generic":  "",
+                                       "generic":  "जब धारा बंद होती है, सभी तल फिर से एक समान आवृत्ति साझा करते हैं।",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1302,15 +1302,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.625,
                                        "clip":  "Narration/hi_hindi/c05_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_07"
                                    },
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
                                        "text":  "चरण बिखर जाने से प्रोटॉन एक-दूसरे को रद्द करते हैं: सिग्नल लुप्त हो जाता है।",
-                                       "generic":  "",
+                                       "generic":  "चरण बिखर जाने से प्रोटॉन एक-दूसरे को रद्द करते हैं: सिग्नल लुप्त हो जाता है।",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1318,15 +1318,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/hi_hindi/c05_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_08"
                                    },
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
                                        "text":  "धारा को उलटने से घुमाव खुल जाता है।",
-                                       "generic":  "",
+                                       "generic":  "धारा को उलटने से घुमाव खुल जाता है।",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1338,15 +1338,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/hi_hindi/c05_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_09"
                                    },
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
                                        "text":  "रंग फिर से पंक्तिबद्ध होते हैं और सिग्नल वापस आता है: इसे इको कहते हैं।",
-                                       "generic":  "",
+                                       "generic":  "रंग फिर से पंक्तिबद्ध होते हैं और सिग्नल वापस आता है: इसे इको कहते हैं।",
                                        "refs":  [
                                                     "signal",
                                                     "spins.all"
@@ -1355,9 +1355,9 @@
 
                                                },
                                        "dur":  4.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.175,
                                        "clip":  "Narration/hi_hindi/c05_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c05_10"
                                    }
                                ]
                   },
@@ -1370,7 +1370,7 @@
                                        "id":  "6.1",
                                        "demo":  "",
                                        "text":  "एक और विराम के बाद, Z कॉइल फिर से धारा ले जाती हैं।",
-                                       "generic":  "",
+                                       "generic":  "एक और विराम के बाद, Z कॉइल फिर से धारा ले जाती हैं।",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1378,15 +1378,15 @@
                                                    "cut":  "s0.r0.ssup.end"
                                                },
                                        "dur":  3.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.9,
                                        "clip":  "Narration/hi_hindi/c06_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_01"
                                    },
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
                                        "text":  "प्रत्येक तल की आवृत्ति अब बोर के साथ लगातार बढ़ती है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक तल की आवृत्ति अब बोर के साथ लगातार बढ़ती है।",
                                        "refs":  [
                                                     "field.b",
                                                     "cube.field"
@@ -1395,15 +1395,15 @@
 
                                                },
                                        "dur":  4.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.125,
                                        "clip":  "Narration/hi_hindi/c06_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_02"
                                    },
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
                                        "text":  "Z ग्रेडिएंट सक्रिय होने पर यह पल्स बीच के तल को लक्षित करती है।",
-                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
+                                       "generic":  "Z ग्रेडिएंट सक्रिय होने पर यह पल्स बीच के तल को लक्षित करती है।",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1416,15 +1416,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  5.4,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/hi_hindi/c06_03",
-                                       "clipGeneric":  "Narration/am_michael/c06_03g"
+                                       "clipGeneric":  "Narration/hi_hindi/c06_03"
                                    },
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
                                        "text":  "इसका क्षेत्र पूरे आयतन में एक साथ पहुँचता है।",
-                                       "generic":  "",
+                                       "generic":  "इसका क्षेत्र पूरे आयतन में एक साथ पहुँचता है।",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -1436,15 +1436,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.1,
                                        "clip":  "Narration/hi_hindi/c06_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_04"
                                    },
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
                                        "text":  "केवल 1500 हर्ट्ज बैंड के प्रोटॉन तालमेल में रहते हैं और झुकते हैं।",
-                                       "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
+                                       "generic":  "केवल 1500 हर्ट्ज बैंड के प्रोटॉन तालमेल में रहते हैं और झुकते हैं।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1456,15 +1456,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.9,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/hi_hindi/c06_05",
-                                       "clipGeneric":  "Narration/am_michael/c06_05g"
+                                       "clipGeneric":  "Narration/hi_hindi/c06_05"
                                    },
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
                                        "text":  "अन्य स्थानों पर धक्का रद्द हो जाता है: वे मंद ही रहते हैं।",
-                                       "generic":  "",
+                                       "generic":  "अन्य स्थानों पर धक्का रद्द हो जाता है: वे मंद ही रहते हैं।",
                                        "refs":  [
                                                     "spins.off"
                                                 ],
@@ -1476,15 +1476,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/hi_hindi/c06_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_06"
                                    },
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
                                        "text":  "झुके हुए प्रोटॉन 5 मिमी मोटी स्लैब बनाते हैं।",
-                                       "generic":  "The tipped protons form one slab.",
+                                       "generic":  "झुके हुए प्रोटॉन 5 मिमी मोटी स्लैब बनाते हैं।",
                                        "refs":  [
                                                     "spins.band",
                                                     "hand.glow"
@@ -1493,15 +1493,15 @@
 
                                                },
                                        "dur":  3.775,
-                                       "durGeneric":  2.65,
+                                       "durGeneric":  3.775,
                                        "clip":  "Narration/hi_hindi/c06_07",
-                                       "clipGeneric":  "Narration/am_michael/c06_07g"
+                                       "clipGeneric":  "Narration/hi_hindi/c06_07"
                                    },
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
                                        "text":  "मोटाई पल्स की बैंडविड्थ और आवृत्ति ढाल की दर पर निर्भर करती है।",
-                                       "generic":  "",
+                                       "generic":  "मोटाई पल्स की बैंडविड्थ और आवृत्ति ढाल की दर पर निर्भर करती है।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1509,15 +1509,15 @@
 
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/hi_hindi/c06_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_08"
                                    },
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
                                        "text":  "स्लैब की मोटाई में उनके रंग अलग-अलग हो गए हैं।",
-                                       "generic":  "",
+                                       "generic":  "स्लैब की मोटाई में उनके रंग अलग-अलग हो गए हैं।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1525,15 +1525,15 @@
 
                                                },
                                        "dur":  3.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.95,
                                        "clip":  "Narration/hi_hindi/c06_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_09"
                                    },
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
                                        "text":  "आधी अवधि की उल्टी Z पल्स उन्हें वापस एक रेखा में लाती है।",
-                                       "generic":  "",
+                                       "generic":  "आधी अवधि की उल्टी Z पल्स उन्हें वापस एक रेखा में लाती है।",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1545,9 +1545,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.35,
                                        "clip":  "Narration/hi_hindi/c06_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c06_10"
                                    }
                                ]
                   },
@@ -1560,7 +1560,7 @@
                                        "id":  "7.1",
                                        "demo":  "",
                                        "text":  "ये सियान रंग की X ग्रेडिएंट कॉइल हैं।",
-                                       "generic":  "",
+                                       "generic":  "ये सियान रंग की X ग्रेडिएंट कॉइल हैं।",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1572,15 +1572,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/hi_hindi/c07_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_01"
                                    },
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
                                        "text":  "एक छोटी उल्टी पल्स पहले स्लैब के रंगों को X के साथ घुमाती है।",
-                                       "generic":  "",
+                                       "generic":  "एक छोटी उल्टी पल्स पहले स्लैब के रंगों को X के साथ घुमाती है।",
                                        "refs":  [
                                                     "spins.band",
                                                     "cube.field"
@@ -1593,15 +1593,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.25,
                                        "clip":  "Narration/hi_hindi/c07_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_02"
                                    },
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
                                        "text":  "फिर धारा पलटती है, और रिसीवर सैंपलिंग शुरू करता है।",
-                                       "generic":  "",
+                                       "generic":  "फिर धारा पलटती है, और रिसीवर सैंपलिंग शुरू करता है।",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1613,15 +1613,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/hi_hindi/c07_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_03"
                                    },
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
                                        "text":  "सियान तीर के अनुसार क्षेत्र अब X के साथ बढ़ता है।",
-                                       "generic":  "",
+                                       "generic":  "सियान तीर के अनुसार क्षेत्र अब X के साथ बढ़ता है।",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1634,15 +1634,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/hi_hindi/c07_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_04"
                                    },
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
                                        "text":  "प्रत्येक X पर प्रोटॉन अपनी गति से घूमकर घुमाव को खोलते हैं।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक X पर प्रोटॉन अपनी गति से घूमकर घुमाव को खोलते हैं।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1654,15 +1654,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/hi_hindi/c07_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_05"
                                    },
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
                                        "text":  "आधे रास्ते में घुमाव पूरी तरह समाप्त होता है और सिग्नल चरम पर पहुँचता है।",
-                                       "generic":  "",
+                                       "generic":  "आधे रास्ते में घुमाव पूरी तरह समाप्त होता है और सिग्नल चरम पर पहुँचता है।",
                                        "refs":  [
                                                     "signal.trace",
                                                     "spins.band"
@@ -1675,15 +1675,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/hi_hindi/c07_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_06"
                                    },
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
                                        "text":  "प्रत्येक सैंपल उस क्षण पूरी स्लैब का कुल योग होता है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक सैंपल उस क्षण पूरी स्लैब का कुल योग होता है।",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1696,15 +1696,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.225,
                                        "clip":  "Narration/hi_hindi/c07_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_07"
                                    },
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
                                        "text":  "समान X वाले प्रोटॉन एक जैसे घूमते हैं, इसलिए यह रीडआउट उन्हें अलग नहीं कर सकता।",
-                                       "generic":  "",
+                                       "generic":  "समान X वाले प्रोटॉन एक जैसे घूमते हैं, इसलिए यह रीडआउट उन्हें अलग नहीं कर सकता।",
                                        "refs":  [
                                                     "spins.col"
                                                 ],
@@ -1716,15 +1716,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/hi_hindi/c07_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_08"
                                    },
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
                                        "text":  "ये सैंपल K-स्पेस नामक तालिका की एक पंक्ति को भरते हैं।",
-                                       "generic":  "",
+                                       "generic":  "ये सैंपल K-स्पेस नामक तालिका की एक पंक्ति को भरते हैं।",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1732,15 +1732,15 @@
 
                                                },
                                        "dur":  4.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.725,
                                        "clip":  "Narration/hi_hindi/c07_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_09"
                                    },
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
                                        "text":  "kx प्रत्येक सैंपल पर X घुमाव के चक्करों की गणना करता है।",
-                                       "generic":  "",
+                                       "generic":  "kx प्रत्येक सैंपल पर X घुमाव के चक्करों की गणना करता है।",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1748,9 +1748,9 @@
 
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/hi_hindi/c07_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c07_10"
                                    }
                                ]
                   },
@@ -1763,7 +1763,7 @@
                                        "id":  "8.1",
                                        "demo":  "",
                                        "text":  "विराम के बाद, उसी स्लैब को फिर से उत्तेजित किया जाता है।",
-                                       "generic":  "",
+                                       "generic":  "विराम के बाद, उसी स्लैब को फिर से उत्तेजित किया जाता है।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1771,15 +1771,15 @@
                                                    "cut":  "s0.r1.reph.end"
                                                },
                                        "dur":  3.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.575,
                                        "clip":  "Narration/hi_hindi/c08_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_01"
                                    },
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
                                        "text":  "इस बार नारंगी Y ग्रेडिएंट कॉइल पहले पल्स ले जाती हैं।",
-                                       "generic":  "",
+                                       "generic":  "इस बार नारंगी Y ग्रेडिएंट कॉइल पहले पल्स ले जाती हैं।",
                                        "refs":  [
                                                     "coil.gy",
                                                     "sequence"
@@ -1792,15 +1792,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/hi_hindi/c08_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_02"
                                    },
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
                                        "text":  "क्षेत्र अब Y के साथ बढ़ता है।",
-                                       "generic":  "",
+                                       "generic":  "क्षेत्र अब Y के साथ बढ़ता है।",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1813,15 +1813,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.5,
                                        "clip":  "Narration/hi_hindi/c08_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_03"
                                    },
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
                                        "text":  "ऊपर के प्रोटॉन तेजी से घूमते हैं और रंग Y के साथ मुड़ते हैं।",
-                                       "generic":  "",
+                                       "generic":  "ऊपर के प्रोटॉन तेजी से घूमते हैं और रंग Y के साथ मुड़ते हैं।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1833,15 +1833,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/hi_hindi/c08_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_04"
                                    },
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
                                        "text":  "धारा बंद होने पर घुमाव बना रहता है।",
-                                       "generic":  "",
+                                       "generic":  "धारा बंद होने पर घुमाव बना रहता है।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1849,15 +1849,15 @@
 
                                                },
                                        "dur":  2.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.7,
                                        "clip":  "Narration/hi_hindi/c08_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_05"
                                    },
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
                                        "text":  "चक्करों की संख्या ky पल्स की शक्ति और अवधि से तय होती है।",
-                                       "generic":  "",
+                                       "generic":  "चक्करों की संख्या ky पल्स की शक्ति और अवधि से तय होती है।",
                                        "refs":  [
                                                     "coil.gy",
                                                     "kspace"
@@ -1866,15 +1866,15 @@
 
                                                },
                                        "dur":  5.075,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.075,
                                        "clip":  "Narration/hi_hindi/c08_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_06"
                                    },
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
                                        "text":  "फिर रीडआउट पहले की तरह चलता है।",
-                                       "generic":  "",
+                                       "generic":  "फिर रीडआउट पहले की तरह चलता है।",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1886,15 +1886,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.625,
                                        "clip":  "Narration/hi_hindi/c08_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_07"
                                    },
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
                                        "text":  "प्रत्येक सैंपल अब Y घुमाव के साथ स्लैब के प्रोटॉन को जोड़ता है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक सैंपल अब Y घुमाव के साथ स्लैब के प्रोटॉन को जोड़ता है।",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1907,15 +1907,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/hi_hindi/c08_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_08"
                                    },
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
                                        "text":  "ये सैंपल K-स्पेस की एक अलग पंक्ति को भरते हैं।",
-                                       "generic":  "",
+                                       "generic":  "ये सैंपल K-स्पेस की एक अलग पंक्ति को भरते हैं।",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1927,9 +1927,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.125,
                                        "clip":  "Narration/hi_hindi/c08_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c08_09"
                                    }
                                ]
                   },
@@ -1942,7 +1942,7 @@
                                        "id":  "9.1",
                                        "demo":  "",
                                        "text":  "स्कैनर हर बार एक अलग Y पल्स के साथ इसे दोहराता है।",
-                                       "generic":  "",
+                                       "generic":  "स्कैनर हर बार एक अलग Y पल्स के साथ इसे दोहराता है।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1950,15 +1950,15 @@
 
                                                },
                                        "dur":  4.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.2,
                                        "clip":  "Narration/hi_hindi/c09_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_01"
                                    },
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
                                        "text":  "यहाँ प्रत्येक पुनरावृत्ति केवल उसके इको पर दिखाई जाती है।",
-                                       "generic":  "",
+                                       "generic":  "यहाँ प्रत्येक पुनरावृत्ति केवल उसके इको पर दिखाई जाती है।",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1966,15 +1966,15 @@
 
                                                },
                                        "dur":  3.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.5,
                                        "clip":  "Narration/hi_hindi/c09_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_02"
                                    },
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
                                        "text":  "अधिक घुमाव K-स्पेस के केंद्र से दूर की पंक्तियों को भरते हैं।",
-                                       "generic":  "",
+                                       "generic":  "अधिक घुमाव K-स्पेस के केंद्र से दूर की पंक्तियों को भरते हैं।",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -1982,15 +1982,15 @@
 
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/hi_hindi/c09_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_03"
                                    },
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
                                        "text":  "जैसे-जैसे पंक्तियाँ आती हैं, स्लैब के स्थान पर छवि स्पष्ट होती जाती है।",
-                                       "generic":  "",
+                                       "generic":  "जैसे-जैसे पंक्तियाँ आती हैं, स्लैब के स्थान पर छवि स्पष्ट होती जाती है।",
                                        "refs":  [
                                                     "image.slabs",
                                                     "image"
@@ -1999,15 +1999,15 @@
 
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/hi_hindi/c09_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_04"
                                    },
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
                                        "text":  "प्रत्येक बिंदु के लिए घुमाव को पूर्ववत करके सैंपल फिर से जोड़े जाते हैं।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक बिंदु के लिए घुमाव को पूर्ववत करके सैंपल फिर से जोड़े जाते हैं।",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2015,15 +2015,15 @@
 
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/hi_hindi/c09_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_05"
                                    },
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
                                        "text":  "केवल उसी बिंदु का सिग्नल जुड़ता है; बाकी सब रद्द हो जाता है।",
-                                       "generic":  "",
+                                       "generic":  "केवल उसी बिंदु का सिग्नल जुड़ता है; बाकी सब रद्द हो जाता है।",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2031,15 +2031,15 @@
 
                                                },
                                        "dur":  4.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.1,
                                        "clip":  "Narration/hi_hindi/c09_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_06"
                                    },
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
                                        "text":  "कम घुमाव वाली पंक्तियाँ अधिकांश सिग्नल ले जाती हैं; बाहरी पंक्तियाँ विवरण जोड़ती हैं।",
-                                       "generic":  "",
+                                       "generic":  "कम घुमाव वाली पंक्तियाँ अधिकांश सिग्नल ले जाती हैं; बाहरी पंक्तियाँ विवरण जोड़ती हैं।",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -2047,9 +2047,9 @@
 
                                                },
                                        "dur":  5.375,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.375,
                                        "clip":  "Narration/hi_hindi/c09_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c09_07"
                                    }
                                ]
                   },
@@ -2062,7 +2062,7 @@
                                        "id":  "10.1",
                                        "demo":  "",
                                        "text":  "आरएफ आवृत्ति बदलने से मेल खाने वाला तल बोर के साथ आगे बढ़ता है।",
-                                       "generic":  "",
+                                       "generic":  "आरएफ आवृत्ति बदलने से मेल खाने वाला तल बोर के साथ आगे बढ़ता है।",
                                        "refs":  [
                                                     "hand.glow",
                                                     "image.slabs"
@@ -2071,15 +2071,15 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/hi_hindi/c10_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c10_01"
                                    },
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
                                        "text":  "प्रत्येक स्लैब को उसी तरह उत्तेजित और मापा जाता है।",
-                                       "generic":  "",
+                                       "generic":  "प्रत्येक स्लैब को उसी तरह उत्तेजित और मापा जाता है।",
                                        "refs":  [
                                                     "image.slabs"
                                                 ],
@@ -2087,15 +2087,15 @@
 
                                                },
                                        "dur":  3.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.6,
                                        "clip":  "Narration/hi_hindi/c10_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c10_02"
                                    },
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
                                        "text":  "पूरा स्टैक हाथ को कवर करता है, प्रत्येक स्लाइस माप के बाद जुड़ती है।",
-                                       "generic":  "",
+                                       "generic":  "पूरा स्टैक हाथ को कवर करता है, प्रत्येक स्लाइस माप के बाद जुड़ती है।",
                                        "refs":  [
                                                     "recon",
                                                     "image.slabs"
@@ -2104,15 +2104,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/hi_hindi/c10_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c10_03"
                                    },
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
                                        "text":  "इसकी चमक ऊतक के प्रोटॉन और उनके विश्राम की गति से आती है।",
-                                       "generic":  "",
+                                       "generic":  "इसकी चमक ऊतक के प्रोटॉन और उनके विश्राम की गति से आती है।",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2120,15 +2120,15 @@
 
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/hi_hindi/c10_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c10_04"
                                    },
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
                                        "text":  "हड्डी और कण्डरा एक मिलीसेकंड में सिग्नल खो देते हैं, इसलिए वे काले रहते हैं।",
-                                       "generic":  "",
+                                       "generic":  "हड्डी और कण्डरा एक मिलीसेकंड में सिग्नल खो देते हैं, इसलिए वे काले रहते हैं।",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2136,15 +2136,15 @@
 
                                                },
                                        "dur":  5.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.6,
                                        "clip":  "Narration/hi_hindi/c10_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c10_05"
                                    },
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
                                        "text":  "यहाँ का प्रत्येक नमूना, पंक्ति और छवि आपके द्वारा देखे गए प्रोटॉन से बनी है।",
-                                       "generic":  "",
+                                       "generic":  "यहाँ का प्रत्येक नमूना, पंक्ति और छवि आपके द्वारा देखे गए प्रोटॉन से बनी है।",
                                        "refs":  [
                                                     "spins.all",
                                                     "image"
@@ -2153,9 +2153,9 @@
 
                                                },
                                        "dur":  4.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.575,
                                        "clip":  "Narration/hi_hindi/c10_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/hi_hindi/c10_06"
                                    }
                                ]
                   }

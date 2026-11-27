@@ -45,6 +45,60 @@ namespace SynthVox.VoxelMRI
         readonly Side[] sides = { new Side(), new Side() };
         bool initialized, hadFocus, desktopScrubbing; readonly RaycastHit[] hits = new RaycastHit[32];
         Transform desktopHeld; string desktopKind; Vector3 desktopOffset; float desktopDistance; Vector2 lastMouse; Transform desktopTurning; string desktopTurnKind;
+        int selectedTargetIndex = 0; // 0=Scanner & Tissue, 1=Tissue Cube, 2=2D/3D Image, 3=Signal, 4=Sequence, 5=CloseUp
+        int selectedAxisIndex = 0;   // 0=All 3 Axes, 1=X(Pitch), 2=Y(Yaw), 3=Z(Roll)
+        Transform activeObject; string activeObjectKind;
+
+        static string ObjectFriendlyName(string kind)
+        {
+            return kind switch
+            {
+                "scanner" => "MRI Scanner & Tissue",
+                "cube" => "Tissue Specimen Cube",
+                "data" => "2D/3D Reconstructed Image",
+                "signal" => "Received Signal Waveform",
+                "sequence" => "Pulse Sequence Diagram",
+                "closeup" => "Proton Nutation Close-Up",
+                "strip" => "Narration Strip",
+                _ => "Selected Object"
+            };
+        }
+
+        Transform GetTargetByIndex(int index, out string kind)
+        {
+            switch (index)
+            {
+                case 1: kind = "cube"; return App.Cube?.Root;
+                case 2: kind = "data"; return App.Plots?.Data;
+                case 3: kind = "signal"; return App.Plots?.Signal;
+                case 4: kind = "sequence"; return App.Plots?.Sequence;
+                case 5: kind = "closeup"; return App.CloseUp?.Root;
+                default: kind = "scanner"; return App.Scanner?.Root;
+            }
+        }
+
+        void RotateTarget(Transform t, string kind, float pitch, float yaw, float roll)
+        {
+            var cam = App.HeadCamera.transform;
+            Quaternion delta = Quaternion.AngleAxis(pitch, cam.right)
+                             * Quaternion.AngleAxis(yaw, Vector3.up)
+                             * Quaternion.AngleAxis(roll, cam.forward);
+
+            if (t == null || Linked(kind))
+            {
+                App.RotateShared(delta);
+            }
+            else
+            {
+                t.rotation = delta * t.rotation;
+                Vector3 euler = t.rotation.eulerAngles;
+                float ep = (euler.x > 180) ? euler.x - 360 : euler.x;
+                float ey = (euler.y > 180) ? euler.y - 360 : euler.y;
+                float er = (euler.z > 180) ? euler.z - 360 : euler.z;
+                string name = ObjectFriendlyName(kind);
+                App.Strip?.ShowReadout($"[{name}] Pitch {ep:0}° | Yaw {ey:0}° | Roll {er:0}°");
+            }
+        }
 
         public static Transform FindControl(Transform root, int side, int key)
         {
@@ -274,7 +328,15 @@ namespace SynthVox.VoxelMRI
                 else
                 {
                     var grab = target.GetComponentInParent<Grabbable>();
-                    if (grab) { desktopHeld = grab.transform; desktopKind = grab.Kind; desktopDistance = Vector3.Distance(ray.origin, point); desktopOffset = desktopHeld.position - point; }
+                    if (grab)
+                    {
+                        desktopHeld = grab.transform; desktopKind = grab.Kind; desktopDistance = Vector3.Distance(ray.origin, point); desktopOffset = desktopHeld.position - point;
+                        if (grab.Kind != "region" && grab.Kind != "strip")
+                        {
+                            activeObject = grab.transform; activeObjectKind = grab.Kind;
+                            App.Strip?.ShowReadout($"Target: [{ObjectFriendlyName(activeObjectKind)}]");
+                        }
+                    }
                 }
             }
             if(desktopScrubbing) { if(mouse.leftButton.isPressed)App.DragScrub(ray); else { App.EndScrub(); desktopScrubbing=false; } }
@@ -284,13 +346,38 @@ namespace SynthVox.VoxelMRI
                 var p = ray.GetPoint(desktopDistance) + desktopOffset;
                 if (desktopKind == "region") App.DragRegion(p); else desktopHeld.position = p;
             }
+
+            // ── Tab: Cycle Rotation Target Object ──
+            if (key.tabKey.wasPressedThisFrame)
+            {
+                selectedTargetIndex = (selectedTargetIndex + 1) % 6;
+                activeObject = GetTargetByIndex(selectedTargetIndex, out activeObjectKind);
+                App.Strip?.ShowReadout($"Target: [{ObjectFriendlyName(activeObjectKind)}] (Tab to cycle)");
+            }
+
+            // ── T: Cycle Rotation Axis Mode ──
+            if (key.tKey.wasPressedThisFrame)
+            {
+                selectedAxisIndex = (selectedAxisIndex + 1) % 4;
+                string axisName = selectedAxisIndex switch
+                {
+                    1 => "Pitch (X-Axis: Tilt Up/Down)",
+                    2 => "Yaw (Y-Axis: Turn Left/Right)",
+                    3 => "Roll (Z-Axis: Tilt Sideways)",
+                    _ => "All 3-Axes (I/K=Pitch, J/L=Yaw, U/O=Roll)"
+                };
+                App.Strip?.ShowReadout($"Axis Mode: [{axisName}] (T to cycle)");
+            }
+
             // ── Scroll Wheel: Camera Zoom or Shift+Scroll 3D Roll ──
             float scroll = mouse.scroll.ReadValue().y;
             if (Mathf.Abs(scroll) > 0.01f)
             {
-                if (key.shiftKey.isPressed)
+                if (key.shiftKey.isPressed || selectedAxisIndex == 3)
                 {
-                    App.RotateShared3Axis(0, 0, scroll * 0.08f);
+                    Transform targetToRoll = desktopTurning != null ? desktopTurning : activeObject;
+                    string kindToRoll = desktopTurning != null ? desktopTurnKind : activeObjectKind;
+                    RotateTarget(targetToRoll, kindToRoll, 0, 0, scroll * 0.08f);
                 }
                 else
                 {
@@ -300,7 +387,7 @@ namespace SynthVox.VoxelMRI
             }
 
             // ── 3-Axis Mouse Drag ──
-            // Middle-drag OR Right-drag on item (or with Alt/Ctrl) rotates MRI model in all 3 axes freely!
+            // Middle-drag OR Right-drag on item (or with Alt/Ctrl) rotates active object in all 3 axes freely!
             bool middleDrag = mouse.middleButton.isPressed;
             bool rightDrag = mouse.rightButton.isPressed;
             Vector2 d = pos - lastMouse;
@@ -310,6 +397,10 @@ namespace SynthVox.VoxelMRI
                 var grab = target ? target.GetComponentInParent<Grabbable>() : null;
                 desktopTurning = grab && grab.Kind != "region" && grab.Kind != "strip" ? grab.transform : null;
                 desktopTurnKind = grab ? grab.Kind : null;
+                if (desktopTurning != null)
+                {
+                    activeObject = desktopTurning; activeObjectKind = desktopTurnKind;
+                }
             }
             if (!mouse.rightButton.isPressed && !middleDrag) desktopTurning = null;
 
@@ -319,15 +410,28 @@ namespace SynthVox.VoxelMRI
                 bool forceModel = middleDrag || key.altKey.isPressed || key.ctrlKey.isPressed || desktopTurning != null;
                 if (forceModel)
                 {
-                    if (key.shiftKey.isPressed)
+                    Transform targetToTurn = desktopTurning != null ? desktopTurning : activeObject;
+                    string kindToTurn = desktopTurning != null ? desktopTurnKind : activeObjectKind;
+
+                    if (key.shiftKey.isPressed || selectedAxisIndex == 3)
                     {
-                        // Shift + Drag: Roll (Z-axis)
-                        App.RotateShared3Axis(0, 0, -d.x * 0.45f);
+                        // Roll (Z-axis)
+                        RotateTarget(targetToTurn, kindToTurn, 0, 0, -d.x * 0.45f);
+                    }
+                    else if (selectedAxisIndex == 1)
+                    {
+                        // Only Pitch (X-axis)
+                        RotateTarget(targetToTurn, kindToTurn, -d.y * 0.35f, 0, 0);
+                    }
+                    else if (selectedAxisIndex == 2)
+                    {
+                        // Only Yaw (Y-axis)
+                        RotateTarget(targetToTurn, kindToTurn, 0, -d.x * 0.35f, 0);
                     }
                     else
                     {
-                        // Pitch (X-axis) and Yaw (Y-axis)
-                        App.RotateShared3Axis(-d.y * 0.35f, -d.x * 0.35f, 0);
+                        // Both Pitch and Yaw
+                        RotateTarget(targetToTurn, kindToTurn, -d.y * 0.35f, -d.x * 0.35f, 0);
                     }
                 }
                 else
@@ -340,34 +444,50 @@ namespace SynthVox.VoxelMRI
                 }
             }
 
-            // ── Dedicated Keyboard 3-Axis Rotation (Always Active for Model) ──
+            // ── Dedicated Keyboard 3-Axis Rotation for Active Object ──
             float dt = Time.deltaTime;
             float rotSpeed = 65f * dt;
 
             // Pitch (X-axis: Tilt forward / backward)
             float pitchInput = 0;
-            if (key.iKey.isPressed || (key.shiftKey.isPressed && key.upArrowKey.isPressed) || key.numpad8Key.isPressed) pitchInput -= rotSpeed;
-            if (key.kKey.isPressed || (key.shiftKey.isPressed && key.downArrowKey.isPressed) || key.numpad2Key.isPressed) pitchInput += rotSpeed;
+            if (key.iKey.isPressed || key.numpad8Key.isPressed || (selectedAxisIndex == 1 && key.upArrowKey.isPressed)) pitchInput -= rotSpeed;
+            if (key.kKey.isPressed || key.numpad2Key.isPressed || (selectedAxisIndex == 1 && key.downArrowKey.isPressed)) pitchInput += rotSpeed;
 
             // Yaw (Y-axis: Turn left / right)
             float yawInput = 0;
-            if (key.jKey.isPressed || (key.shiftKey.isPressed && key.leftArrowKey.isPressed) || key.numpad4Key.isPressed) yawInput += rotSpeed;
-            if (key.lKey.isPressed || (key.shiftKey.isPressed && key.rightArrowKey.isPressed) || key.numpad6Key.isPressed) yawInput -= rotSpeed;
+            if (key.jKey.isPressed || key.numpad4Key.isPressed || (selectedAxisIndex == 2 && key.leftArrowKey.isPressed)) yawInput += rotSpeed;
+            if (key.lKey.isPressed || key.numpad6Key.isPressed || (selectedAxisIndex == 2 && key.rightArrowKey.isPressed)) yawInput -= rotSpeed;
 
             // Roll (Z-axis: Tilt counter-clockwise / clockwise)
             float rollInput = 0;
-            if (key.uKey.isPressed || key.qKey.isPressed || key.numpad7Key.isPressed) rollInput -= rotSpeed;
-            if (key.oKey.isPressed || key.eKey.isPressed || key.numpad9Key.isPressed) rollInput += rotSpeed;
+            if (key.uKey.isPressed || key.qKey.isPressed || key.numpad7Key.isPressed || (selectedAxisIndex == 3 && key.leftArrowKey.isPressed)) rollInput -= rotSpeed;
+            if (key.oKey.isPressed || key.eKey.isPressed || key.numpad9Key.isPressed || (selectedAxisIndex == 3 && key.rightArrowKey.isPressed)) rollInput += rotSpeed;
+
+            if (key.shiftKey.isPressed)
+            {
+                if (key.upArrowKey.isPressed) pitchInput -= rotSpeed;
+                if (key.downArrowKey.isPressed) pitchInput += rotSpeed;
+                if (key.leftArrowKey.isPressed) yawInput += rotSpeed;
+                if (key.rightArrowKey.isPressed) yawInput -= rotSpeed;
+            }
 
             if (pitchInput != 0 || yawInput != 0 || rollInput != 0)
             {
-                App.RotateShared3Axis(pitchInput, yawInput, rollInput);
+                RotateTarget(activeObject, activeObjectKind, pitchInput, yawInput, rollInput);
             }
 
             // Reset 3D Rotation to Default (Numpad 5 or Home key)
             if (key.numpad5Key.wasPressedThisFrame || key.homeKey.wasPressedThisFrame)
             {
-                App.ResetSharedRotation();
+                if (activeObject == null || Linked(activeObjectKind))
+                {
+                    App.ResetSharedRotation();
+                }
+                else
+                {
+                    activeObject.rotation = Quaternion.identity;
+                    App.Strip?.ShowReadout($"[{ObjectFriendlyName(activeObjectKind)}] Rotation Reset (0°, 0°, 0°)");
+                }
             }
 
             lastMouse = pos;

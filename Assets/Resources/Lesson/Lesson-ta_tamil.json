@@ -11,7 +11,7 @@
                                        "id":  "1.1",
                                        "demo":  "",
                                        "text":  "இது ஒரு எம்ஆர்ஐ ஸ்கேனர்: இது காந்தப்புலம் மற்றும் ரேடியோ அலைகள் மூலம் உடலின் உட்புறத்தை படம்பிடிக்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "இது ஒரு எம்ஆர்ஐ ஸ்கேனர்: இது காந்தப்புலம் மற்றும் ரேடியோ அலைகள் மூலம் உடலின் உட்புறத்தை படம்பிடிக்கிறது.",
                                        "refs":  [
                                                     "scanner"
                                                 ],
@@ -19,15 +19,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.6,
                                        "clip":  "Narration/ta_tamil/c01_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_01"
                                    },
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
                                        "text":  "இந்த வெள்ளி சுருள்கள் 133 ஆம்பியர் மின்னோட்டத்துடன் முக்கிய 1 டெஸ்லா காந்தப்புலத்தை உருவாக்குகின்றன.",
-                                       "generic":  "These silver windings form the main magnet, carrying a steady current.",
+                                       "generic":  "இந்த வெள்ளி சுருள்கள் 133 ஆம்பியர் மின்னோட்டத்துடன் முக்கிய 1 டெஸ்லா காந்தப்புலத்தை உருவாக்குகின்றன.",
                                        "refs":  [
                                                     "coil.b0"
                                                 ],
@@ -35,15 +35,15 @@
 
                                                },
                                        "dur":  7.05,
-                                       "durGeneric":  4.725,
+                                       "durGeneric":  7.05,
                                        "clip":  "Narration/ta_tamil/c01_02",
-                                       "clipGeneric":  "Narration/am_michael/c01_02g"
+                                       "clipGeneric":  "Narration/ta_tamil/c01_02"
                                    },
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
                                        "text":  "அவற்றின் புலம், B0, ஒரு டெஸ்லாவில் துளை வழியாக செல்கிறது; இந்த கோடுகள் அதைக் காட்டுகின்றன.",
-                                       "generic":  "Their field, B0, runs along the bore; these lines trace it.",
+                                       "generic":  "அவற்றின் புலம், B0, ஒரு டெஸ்லாவில் துளை வழியாக செல்கிறது; இந்த கோடுகள் அதைக் காட்டுகின்றன.",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -51,15 +51,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  4.125,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/ta_tamil/c01_03",
-                                       "clipGeneric":  "Narration/am_michael/c01_03g"
+                                       "clipGeneric":  "Narration/ta_tamil/c01_03"
                                    },
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
                                        "text":  "இந்த அம்புகள் திசைகளைக் காட்டுகின்றன: ஊதா Z துளை மற்றும் புலத்துடன் இயங்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "இந்த அம்புகள் திசைகளைக் காட்டுகின்றன: ஊதா Z துளை மற்றும் புலத்துடன் இயங்குகிறது.",
                                        "refs":  [
                                                     "axis.z"
                                                 ],
@@ -67,15 +67,15 @@
 
                                                },
                                        "dur":  5.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.8,
                                        "clip":  "Narration/ta_tamil/c01_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_04"
                                    },
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
                                        "text":  "ஆரஞ்சு Y மேல்நோக்கி சுட்டுகிறது; சியான் X துளையின் குறுக்கே சுட்டுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஆரஞ்சு Y மேல்நோக்கி சுட்டுகிறது; சியான் X துளையின் குறுக்கே சுட்டுகிறது.",
                                        "refs":  [
                                                     "axis.y",
                                                     "axis.x"
@@ -84,15 +84,15 @@
 
                                                },
                                        "dur":  4.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.675,
                                        "clip":  "Narration/ta_tamil/c01_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_05"
                                    },
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
                                        "text":  "காந்தத்தின் உள்ளே மூன்று சரிவு சுருள்கள் உள்ளன; ஒவ்வொன்றும் ஒரு திசையில் புலத்தை மாற்றுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "காந்தத்தின் உள்ளே மூன்று சரிவு சுருள்கள் உள்ளன; ஒவ்வொன்றும் ஒரு திசையில் புலத்தை மாற்றுகிறது.",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -100,15 +100,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/ta_tamil/c01_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_06"
                                    },
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
-                                       "text":  "ஒவ்வொன்றும் அதன் திசையின் நிறத்தைக் கொண்டுள்ளது: X சுருள் சியான், Y ஆரஞ்சு, Z ஊதா.",
-                                       "generic":  "",
+                                       "text":  "ஒவ்வொருக்கும் அதன் திசையின் நிறம் உள்ளது: X சுருள் சியான், Y ஆரஞ்சு, Z ஊதா.",
+                                       "generic":  "ஒவ்வொருக்கும் அதன் திசையின் நிறம் உள்ளது: X சுருள் சியான், Y ஆரஞ்சு, Z ஊதா.",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -116,15 +116,15 @@
 
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/ta_tamil/c01_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_07"
                                    },
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
                                        "text":  "பவள RF சுருள் கடத்துகிறது; சிறிய தங்க வளையம் திசுக்களின் சமிக்ஞையைப் பெறுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "பவள RF சுருள் கடத்துகிறது; சிறிய தங்க வளையம் திசுக்களின் சமிக்ஞையைப் பெறுகிறது.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.rx"
@@ -133,15 +133,15 @@
 
                                                },
                                        "dur":  5.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.725,
                                        "clip":  "Narration/ta_tamil/c01_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_08"
                                    },
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
                                        "text":  "ஒரு கேபிள் ரிசீவ் சுருளின் மின்னழுத்தத்தை மாதிரி மற்றும் வடிகட்டுதல் மின்னணுவியலுக்கு கொண்டு செல்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு கேபிள் ரிசீவ் சுருளின் மின்னழுத்தத்தை மாதிரி மற்றும் வடிகட்டுதல் மின்னணுவியலுக்கு கொண்டு செல்கிறது.",
                                        "refs":  [
                                                     "coil.rx",
                                                     "rx"
@@ -150,15 +150,15 @@
 
                                                },
                                        "dur":  5.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.95,
                                        "clip":  "Narration/ta_tamil/c01_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_09"
                                    },
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
                                        "text":  "ஒரு கை துளையில் உள்ளது; ஸ்கேனர் அதை துண்டு துண்டாக படம்பிடிக்கும்.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு கை துளையில் உள்ளது; ஸ்கேனர் அதை துண்டு துண்டாக படம்பிடிக்கும்.",
                                        "refs":  [
                                                     "hand"
                                                 ],
@@ -166,9 +166,9 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/ta_tamil/c01_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c01_10"
                                    }
                                ]
                   },
@@ -181,7 +181,7 @@
                                        "id":  "2.14",
                                        "demo":  "single",
                                        "text":  "ஒரு ஹைட்ரஜன் அணுக்கருவுடன் தொடங்குங்கள்: அதன் சுழற்சி காந்த திருப்புத்திறனை அளிக்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு ஹைட்ரஜன் அணுக்கருவுடன் தொடங்குங்கள்: அதன் சுழற்சி காந்த திருப்புத்திறனை அளிக்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -189,15 +189,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/ta_tamil/c02_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_01"
                                    },
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
                                        "text":  "இந்த அம்பு சுழற்சி நிலையின் எதிர்பார்ப்பு மதிப்பைக் காட்டுகிறது; அதன் குறுக்கு கூறு புலத்தைச் சுற்றி சுழல்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "இந்த அம்பு சுழற்சி நிலையின் எதிர்பார்ப்பு மதிப்பைக் காட்டுகிறது; அதன் குறுக்கு கூறு புலத்தைச் சுற்றி சுழல்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -205,15 +205,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.125,
                                        "clip":  "Narration/ta_tamil/c02_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_02"
                                    },
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
                                        "text":  "உள்ளூர் காந்தப்புலம் லார்மோர் அதிர்வெண்ணை அமைக்கிறது; இங்கே நாம் அந்த சுழற்சியை மெதுவாக்குகிறோம்.",
-                                       "generic":  "",
+                                       "generic":  "உள்ளூர் காந்தப்புலம் லார்மோர் அதிர்வெண்ணை அமைக்கிறது; இங்கே நாம் அந்த சுழற்சியை மெதுவாக்குகிறோம்.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -221,15 +221,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.7,
                                        "clip":  "Narration/ta_tamil/c02_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_03"
                                    },
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
                                        "text":  "ஒரு ஒத்ததிர்வு RF புலம் சுழற்சி நிலையை சுழற்றி திருப்புத்திறனின் திசையை மாற்றுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு ஒத்ததிர்வு RF புலம் சுழற்சி நிலையை சுழற்றி திருப்புத்திறனின் திசையை மாற்றுகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -237,15 +237,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/ta_tamil/c02_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_04"
                                    },
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
                                        "text":  "இப்போது இந்த முப்பரிமாண கட்டத்தை ஹைட்ரஜன் சுழற்சிகளின் சிறிய மாதிரிகளால் நிரப்பவும்.",
-                                       "generic":  "",
+                                       "generic":  "இப்போது இந்த முப்பரிமாண கட்டத்தை ஹைட்ரஜன் சுழற்சிகளின் சிறிய மாதிரிகளால் நிரப்பவும்.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -253,15 +253,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/ta_tamil/c02_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_05"
                                    },
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
                                        "text":  "ஒவ்வொரு மாதிரியும் ஒரே மாதிரியான புலத்தையும் துடிப்பையும் காண்கிறது, எனவே அனைத்தும் ஒன்றாக சாய்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு மாதிரியும் ஒரே மாதிரியான புலத்தையும் துடிப்பையும் காண்கிறது, எனவே அனைத்தும் ஒன்றாக சாய்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -269,15 +269,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/ta_tamil/c02_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_06"
                                    },
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
                                        "text":  "தூண்டுதலுக்குப் பிறகு, மூலக்கூறு சூழலுடன் ஆற்றல் பரிமாற்றம் மூலம் நீளமான காந்தமாக்கல் மீட்கப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "தூண்டுதலுக்குப் பிறகு, மூலக்கூறு சூழலுடன் ஆற்றல் பரிமாற்றம் மூலம் நீளமான காந்தமாக்கல் மீட்கப்படுகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -285,15 +285,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.9,
                                        "clip":  "Narration/ta_tamil/c02_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_07"
                                    },
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
                                        "text":  "T1 என்பது இழந்த நீளமான காந்தமாக்கலில் சுமார் 63 சதவீதத்தை மீட்டெடுக்கும் நேரமாகும்.",
-                                       "generic":  "",
+                                       "generic":  "T1 என்பது இழந்த நீளமான காந்தமாக்கலில் சுமார் 63 சதவீதத்தை மீட்டெடுக்கும் நேரமாகும்.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -301,15 +301,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.95,
                                        "clip":  "Narration/ta_tamil/c02_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_08"
                                    },
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
                                        "text":  "குறுக்கு ஒத்திசைவும் குறைகிறது: T2 ஒரு நேர மாறிலிக்குப் பிறகு சுமார் 37 சதவீதத்தை விட்டுச்செல்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "குறுக்கு ஒத்திசைவும் குறைகிறது: T2 ஒரு நேர மாறிலிக்குப் பிறகு சுமார் 37 சதவீதத்தை விட்டுச்செல்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -317,15 +317,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.25,
                                        "clip":  "Narration/ta_tamil/c02_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_09"
                                    },
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
                                        "text":  "இப்போது இரண்டு பொருட்கள் வெவ்வேறு தளர்வு நேரங்களையும் உள்ளூர் அதிர்வெண் மாற்றங்களையும் கொண்டுள்ளன.",
-                                       "generic":  "",
+                                       "generic":  "இப்போது இரண்டு பொருட்கள் வெவ்வேறு தளர்வு நேரங்களையும் உள்ளூர் அதிர்வெண் மாற்றங்களையும் கொண்டுள்ளன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -333,15 +333,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/ta_tamil/c02_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_10"
                                    },
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
                                        "text":  "மூலக்கூறு இயக்கம் மற்றும் காந்த தொடர்புகள் தளர்வை பாதிக்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "மூலக்கூறு இயக்கம் மற்றும் காந்த தொடர்புகள் தளர்வை பாதிக்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -349,15 +349,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  9.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  9.4,
                                        "clip":  "Narration/ta_tamil/c02_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_11"
                                    },
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
                                        "text":  "மின் அனுமதிப்புத்திறன் RF புல விநியோகத்தை பாதிக்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "மின் அனுமதிப்புத்திறன் RF புல விநியோகத்தை பாதிக்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -365,15 +365,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  8.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  8.2,
                                        "clip":  "Narration/ta_tamil/c02_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_12"
                                    },
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
                                        "text":  "RF தூண்டுதலின் போது Gz இந்த அளவு முழுவதும் Z உடன் அதிர்வெண் மாறுபாட்டை உருவாக்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "RF தூண்டுதலின் போது Gz இந்த அளவு முழுவதும் Z உடன் அதிர்வெண் மாறுபாட்டை உருவாக்குகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -381,15 +381,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.775,
                                        "clip":  "Narration/ta_tamil/c02_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_13"
                                    },
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
                                        "text":  "RF அதிர்வெண் அலைவரிசை ஒரு அடுக்கை மட்டுமே தூண்டுகிறது; வெளிப்புற கூறுகள் அப்படியே இருக்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "RF அதிர்வெண் அலைவரிசை ஒரு அடுக்கை மட்டுமே தூண்டுகிறது; வெளிப்புற கூறுகள் அப்படியே இருக்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -397,15 +397,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.0,
                                        "clip":  "Narration/ta_tamil/c02_14",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_14"
                                    },
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
                                        "text":  "வாசிப்பின் போது Gx தூண்டப்பட்ட துண்டில் X முழுவதும் சுழற்சி அதிர்வெண்ணை மாற்றுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "வாசிப்பின் போது Gx தூண்டப்பட்ட துண்டில் X முழுவதும் சுழற்சி அதிர்வெண்ணை மாற்றுகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -413,15 +413,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/ta_tamil/c02_15",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_15"
                                    },
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
                                        "text":  "X ஐப் பகிர்ந்து கொள்ளும் நிலைகள் ஒரே அதிர்வெண்ணில் பங்களிக்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "X ஐப் பகிர்ந்து கொள்ளும் நிலைகள் ஒரே அதிர்வெண்ணில் பங்களிக்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -429,15 +429,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/ta_tamil/c02_16",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_16"
                                    },
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
                                        "text":  "ஒரு குறுகிய Gy துடிப்பு வெவ்வேறு Y நிலைகளில் வெவ்வேறு கட்டங்களை குவிக்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு குறுகிய Gy துடிப்பு வெவ்வேறு Y நிலைகளில் வெவ்வேறு கட்டங்களை குவிக்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -445,15 +445,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/ta_tamil/c02_17",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_17"
                                    },
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
                                        "text":  "Gy முடியும் போது அதிர்வெண் மாற்றம் முடிகிறது, ஆனால் குவிந்த கட்ட வேறுபாடுகள் இருக்கும்.",
-                                       "generic":  "",
+                                       "generic":  "Gy முடியும் போது அதிர்வெண் மாற்றம் முடிகிறது, ஆனால் குவிந்த கட்ட வேறுபாடுகள் இருக்கும்.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -461,15 +461,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.475,
                                        "clip":  "Narration/ta_tamil/c02_18",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_18"
                                    },
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
                                        "text":  "இந்த இரண்டு மாதிரிகளைப் பின்தொடரவும்: அவை X ஐப் பகிர்ந்து கொள்கின்றன ஆனால் வெவ்வேறு Y நிலைகளில் உள்ளன.",
-                                       "generic":  "",
+                                       "generic":  "இந்த இரண்டு மாதிரிகளைப் பின்தொடரவும்: அவை X ஐப் பகிர்ந்து கொள்கின்றன ஆனால் வெவ்வேறு Y நிலைகளில் உள்ளன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -477,15 +477,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.1,
                                        "clip":  "Narration/ta_tamil/c02_19",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_19"
                                    },
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
                                        "text":  "அவற்றின் முதல் அளவீடு இரண்டு பங்களிப்புகளையும் கூட்டுகிறது: 0.8 உடன் 0.3 கூட்டினால் 1.1 கிடைக்கும்.",
-                                       "generic":  "",
+                                       "generic":  "அவற்றின் முதல் அளவீடு இரண்டு பங்களிப்புகளையும் கூட்டுகிறது: 0.8 உடன் 0.3 கூட்டினால் 1.1 கிடைக்கும்.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -493,15 +493,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.525,
                                        "clip":  "Narration/ta_tamil/c02_20",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_20"
                                    },
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
                                        "text":  "இரண்டாவது கட்ட குறியாக்கம் அவற்றின் ஒப்பீட்டு கட்டத்தை அரை திருப்பமாக மாற்றுகிறது; இப்போது அவை கழிக்கப்படுகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "இரண்டாவது கட்ட குறியாக்கம் அவற்றின் ஒப்பீட்டு கட்டத்தை அரை திருப்பமாக மாற்றுகிறது; இப்போது அவை கழிக்கப்படுகின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -509,15 +509,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.625,
                                        "clip":  "Narration/ta_tamil/c02_21",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_21"
                                    },
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
                                        "text":  "அந்த இரண்டு அளவீடுகளையும் இணைப்பதன் மூலம் ஒவ்வொரு பங்களிப்பும் மீட்கப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "அந்த இரண்டு அளவீடுகளையும் இணைப்பதன் மூலம் ஒவ்வொரு பங்களிப்பும் மீட்கப்படுகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -525,15 +525,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.7,
                                        "clip":  "Narration/ta_tamil/c02_22",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_22"
                                    },
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
                                        "text":  "ஒவ்வொரு கே-ஸ்பேஸ் மாதிரியும் தூண்டப்பட்ட துண்டை இணைக்கிறது; ஒரு முழுமையான தொகுப்பு படத்தை உருவாக்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு கே-ஸ்பேஸ் மாதிரியும் தூண்டப்பட்ட துண்டை இணைக்கிறது; ஒரு முழுமையான தொகுப்பு படத்தை உருவாக்குகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -541,15 +541,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/ta_tamil/c02_23",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_23"
                                    },
                                    {
                                        "id":  "2.1",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - This small white box marks a block of the hand, five by five by ten millimetres.",
-                                       "generic":  "",
+                                       "text":  "இந்த சிறிய வெள்ளை பெட்டி கையின் ஒரு பகுதியை குறிக்கிறது, 5 x 5 x 10 மிமீ.",
+                                       "generic":  "இந்த சிறிய வெள்ளை பெட்டி கையின் ஒரு பகுதியை குறிக்கிறது, 5 x 5 x 10 மிமீ.",
                                        "refs":  [
                                                     "region"
                                                 ],
@@ -557,15 +557,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/ta_tamil/c02_24",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_24"
                                    },
                                    {
                                        "id":  "2.2",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Here that hand sample fills the grid; Sync can match its orientation to the scanner.",
-                                       "generic":  "",
+                                       "text":  "இங்கே அந்த மாதிரி கட்டத்தை நிரப்புகிறது; Sync மூலம் ஸ்கேனருடன் பொருத்தலாம்.",
+                                       "generic":  "இங்கே அந்த மாதிரி கட்டத்தை நிரப்புகிறது; Sync மூலம் ஸ்கேனருடன் பொருத்தலாம்.",
                                        "refs":  [
                                                     "cube"
                                                 ],
@@ -573,15 +573,15 @@
 
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/ta_tamil/c02_25",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_25"
                                    },
                                    {
                                        "id":  "2.3",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Use Sync to match the hand\u0027s orientation, or unlock it and turn the tissue independently.",
-                                       "generic":  "",
+                                       "text":  "கையின் நோக்குநிலையை பொருத்த Sync ஐப் பயன்படுத்தவும், அல்லது திசுவை தனியாக சுழற்றவும்.",
+                                       "generic":  "கையின் நோக்குநிலையை பொருத்த Sync ஐப் பயன்படுத்தவும், அல்லது திசுவை தனியாக சுழற்றவும்.",
                                        "refs":  [
                                                     "cube",
                                                     "scanner"
@@ -590,15 +590,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/ta_tamil/c02_26",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_26"
                                    },
                                    {
                                        "id":  "2.4",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - This three-dimensional grid has six by six by eight sampled tissue moments.",
-                                       "generic":  "",
+                                       "text":  "இந்த 3D கட்டம் 6 x 6 x 8 மாதிரி திசு தருணங்களைக் கொண்டுள்ளது.",
+                                       "generic":  "இந்த 3D கட்டம் 6 x 6 x 8 மாதிரி திசு தருணங்களைக் கொண்டுள்ளது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -606,15 +606,15 @@
 
                                                },
                                        "dur":  5.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.275,
                                        "clip":  "Narration/ta_tamil/c02_27",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_27"
                                    },
                                    {
                                        "id":  "2.5",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Each arrow initially shows the net magnetization of a small tissue sample.",
-                                       "generic":  "",
+                                       "text":  "ஒவ்வொரு அம்பும் ஆரம்பத்தில் ஒரு சிறிய திசு மாதிரியின் நிகர காந்தமாக்கலைக் காட்டுகிறது.",
+                                       "generic":  "ஒவ்வொரு அம்பும் ஆரம்பத்தில் ஒரு சிறிய திசு மாதிரியின் நிகர காந்தமாக்கலைக் காட்டுகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -622,15 +622,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/ta_tamil/c02_28",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_28"
                                    },
                                    {
                                        "id":  "2.6",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - The M control switches between net magnetization and an illustrative microscopic moment.",
-                                       "generic":  "",
+                                       "text":  "M கட்டுப்பாடு நிகர காந்தமாக்கல் மற்றும் நுண்ணிய தருணத்திற்கு இடையில் மாறுகிறது.",
+                                       "generic":  "M கட்டுப்பாடு நிகர காந்தமாக்கல் மற்றும் நுண்ணிய தருணத்திற்கு இடையில் மாறுகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -638,15 +638,15 @@
 
                                                },
                                        "dur":  6.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.225,
                                        "clip":  "Narration/ta_tamil/c02_29",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_29"
                                    },
                                    {
                                        "id":  "2.7",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - The Phase control colours the moments by their transverse phase.",
-                                       "generic":  "",
+                                       "text":  "Phase கட்டுப்பாடு தருணங்களை அவற்றின் குறுக்கு கட்டத்தின் அடிப்படையில் வண்ணப்படுத்துகிறது.",
+                                       "generic":  "Phase கட்டுப்பாடு தருணங்களை அவற்றின் குறுக்கு கட்டத்தின் அடிப்படையில் வண்ணப்படுத்துகிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -654,15 +654,15 @@
 
                                                },
                                        "dur":  4.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.15,
                                        "clip":  "Narration/ta_tamil/c02_30",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_30"
                                    },
                                    {
                                        "id":  "2.8",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - The arrows change direction and length as the sample\u0027s magnetization changes.",
-                                       "generic":  "",
+                                       "text":  "மாதிரியின் காந்தமாக்கல் மாறும் போது அம்புகள் திசையையும் நீளத்தையும் மாற்றுகின்றன.",
+                                       "generic":  "மாதிரியின் காந்தமாக்கல் மாறும் போது அம்புகள் திசையையும் நீளத்தையும் மாற்றுகின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -670,15 +670,15 @@
 
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/ta_tamil/c02_31",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_31"
                                    },
                                    {
                                        "id":  "2.9",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - Select a moment to follow that sample in the enlarged views.",
-                                       "generic":  "",
+                                       "text":  "பெரிதாக்கப்பட்ட பார்வையில் அந்த மாதிரியைப் பின்தொடர ஒரு தருணத்தைத் தேர்ந்தெடுக்கவும்.",
+                                       "generic":  "பெரிதாக்கப்பட்ட பார்வையில் அந்த மாதிரியைப் பின்தொடர ஒரு தருணத்தைத் தேர்ந்தெடுக்கவும்.",
                                        "refs":  [
                                                     "closeup"
                                                 ],
@@ -686,15 +686,15 @@
 
                                                },
                                        "dur":  4.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.025,
                                        "clip":  "Narration/ta_tamil/c02_32",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_32"
                                    },
                                    {
                                        "id":  "2.10",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - This circle carries the colours: each colour is one direction across the field.",
-                                       "generic":  "",
+                                       "text":  "இந்த வட்டம் வண்ணங்களைக் கொண்டுள்ளது: ஒவ்வொரு வண்ணமும் புலத்தின் குறுக்கே ஒரு திசையாகும்.",
+                                       "generic":  "இந்த வட்டம் வண்ணங்களைக் கொண்டுள்ளது: ஒவ்வொரு வண்ணமும் புலத்தின் குறுக்கே ஒரு திசையாகும்.",
                                        "refs":  [
                                                     "closeup.rot"
                                                 ],
@@ -702,15 +702,15 @@
 
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/ta_tamil/c02_33",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_33"
                                    },
                                    {
                                        "id":  "2.11",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - This plot will show each coil\u0027s current against time: the pulse sequence.",
-                                       "generic":  "",
+                                       "text":  "இந்த வரைபடம் நேரத்திற்கு எதிராக ஒவ்வொரு சுருளின் மின்னோட்டத்தைக் காட்டுகிறது: துடிப்பு வரிசை.",
+                                       "generic":  "இந்த வரைபடம் நேரத்திற்கு எதிராக ஒவ்வொரு சுருளின் மின்னோட்டத்தைக் காட்டுகிறது: துடிப்பு வரிசை.",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -718,15 +718,15 @@
 
                                                },
                                        "dur":  4.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.6,
                                        "clip":  "Narration/ta_tamil/c02_34",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_34"
                                    },
                                    {
                                        "id":  "2.12",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - This plot will show the signal measured by the receive loop.",
-                                       "generic":  "",
+                                       "text":  "இந்த வரைபடம் ரிசீவ் லூப்பால் அளவிடப்பட்ட சமிக்ஞையைக் காட்டுகிறது.",
+                                       "generic":  "இந்த வரைபடம் ரிசீவ் லூப்பால் அளவிடப்பட்ட சமிக்ஞையைக் காட்டுகிறது.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "coil.rx"
@@ -735,15 +735,15 @@
 
                                                },
                                        "dur":  3.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.975,
                                        "clip":  "Narration/ta_tamil/c02_35",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_35"
                                    },
                                    {
                                        "id":  "2.13",
                                        "demo":  "",
-                                       "text":  "[TA - Tamil] Spin matrum Idanjaarntha Encoding - And here the measurements will collect and become an image.",
-                                       "generic":  "",
+                                       "text":  "இங்கே அளவீடுகள் சேகரிக்கப்பட்டு ஒரு படமாக உருவாகின்றன.",
+                                       "generic":  "இங்கே அளவீடுகள் சேகரிக்கப்பட்டு ஒரு படமாக உருவாகின்றன.",
                                        "refs":  [
                                                     "kspace",
                                                     "image"
@@ -752,9 +752,9 @@
 
                                                },
                                        "dur":  3.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.65,
                                        "clip":  "Narration/ta_tamil/c02_36",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c02_36"
                                    }
                                ]
                   },
@@ -767,7 +767,7 @@
                                        "id":  "3.1",
                                        "demo":  "",
                                        "text":  "இந்த புலத்தில், புரோட்டான்கள் 42.6 மெகாஹெர்ட்ஸில் சுழல்கின்றன: இது லார்மோர் அதிர்வெண்.",
-                                       "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
+                                       "generic":  "இந்த புலத்தில், புரோட்டான்கள் 42.6 மெகாஹெர்ட்ஸில் சுழல்கின்றன: இது லார்மோர் அதிர்வெண்.",
                                        "refs":  [
                                                     "closeup.lab",
                                                     "spins.all"
@@ -780,15 +780,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.275,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/ta_tamil/c03_01",
-                                       "clipGeneric":  "Narration/am_michael/c03_01g"
+                                       "clipGeneric":  "Narration/ta_tamil/c03_01"
                                    },
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
                                        "text":  "அவற்றின் சுழற்சி இங்கே மெதுவாக்கப்பட்டு, இரண்டு வினாடிகளுக்கு ஒரு திருப்பமாக காட்டப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "அவற்றின் சுழற்சி இங்கே மெதுவாக்கப்பட்டு, இரண்டு வினாடிகளுக்கு ஒரு திருப்பமாக காட்டப்படுகிறது.",
                                        "refs":  [
                                                     "closeup.lab"
                                                 ],
@@ -796,15 +796,15 @@
 
                                                },
                                        "dur":  4.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.55,
                                        "clip":  "Narration/ta_tamil/c03_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c03_02"
                                    },
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
                                        "text":  "இப்போது RF சுருள் அதே அதிர்வெண்ணில் சுழலும் பலவீனமான B1 புலத்தை உருவாக்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "இப்போது RF சுருள் அதே அதிர்வெண்ணில் சுழலும் பலவீனமான B1 புலத்தை உருவாக்குகிறது.",
                                        "refs":  [
                                                     "field.b1",
                                                     "coil.rf"
@@ -817,15 +817,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/ta_tamil/c03_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c03_03"
                                    },
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
                                        "text":  "இந்த பவள அம்புகள் முழு சுருளையும் நிரப்பும் B1 புலத்தைக் காட்டுகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "இந்த பவள அம்புகள் முழு சுருளையும் நிரப்பும் B1 புலத்தைக் காட்டுகின்றன.",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -837,15 +837,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  3.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.525,
                                        "clip":  "Narration/ta_tamil/c03_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c03_04"
                                    },
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
                                        "text":  "இரண்டாவது பார்வை அந்த புலத்துடன் சுழல்கிறது, மேலும் நேரம் பத்தாயிரம் மடங்கு மெதுவாக இயங்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "இரண்டாவது பார்வை அந்த புலத்துடன் சுழல்கிறது, மேலும் நேரம் பத்தாயிரம் மடங்கு மெதுவாக இயங்குகிறது.",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -854,15 +854,15 @@
 
                                                },
                                        "dur":  5.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.25,
                                        "clip":  "Narration/ta_tamil/c03_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c03_05"
                                    },
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
                                        "text":  "ஒத்ததிர்வுக்கு அருகில், சுழலும் இயக்கி திசுக்களின் நிகர காந்தமாக்கலை சீராக சாய்க்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒத்ததிர்வுக்கு அருகில், சுழலும் இயக்கி திசுக்களின் நிகர காந்தமாக்கலை சீராக சாய்க்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -874,15 +874,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/ta_tamil/c03_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c03_06"
                                    },
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
                                        "text":  "இந்த புலம் காந்தத்தை விட 85,000 மடங்கு பலவீனமாக இருந்தாலும் சாய்வு கூடுகிறது.",
-                                       "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
+                                       "generic":  "இந்த புலம் காந்தத்தை விட 85,000 மடங்கு பலவீனமாக இருந்தாலும் சாய்வு கூடுகிறது.",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -895,15 +895,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  4.4,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/ta_tamil/c03_07",
-                                       "clipGeneric":  "Narration/am_michael/c03_07g"
+                                       "clipGeneric":  "Narration/ta_tamil/c03_07"
                                    },
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
                                        "text":  "தூண்டப்பட்ட திசு முழுவதும் பொருந்தக்கூடிய கட்டங்களுடன் குறுக்கு காந்தமாக்கல் இப்போது வலுவாக உள்ளது.",
-                                       "generic":  "",
+                                       "generic":  "தூண்டப்பட்ட திசு முழுவதும் பொருந்தக்கூடிய கட்டங்களுடன் குறுக்கு காந்தமாக்கல் இப்போது வலுவாக உள்ளது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -915,9 +915,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/ta_tamil/c03_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c03_08"
                                    }
                                ]
                   },
@@ -930,7 +930,7 @@
                                        "id":  "4.1",
                                        "demo":  "",
                                        "text":  "ஸ்கேனரில், சாய்ந்த புரோட்டான்கள் வினாடிக்கு 42.6 மில்லியன் முறை சுழல்கின்றன.",
-                                       "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
+                                       "generic":  "ஸ்கேனரில், சாய்ந்த புரோட்டான்கள் வினாடிக்கு 42.6 மில்லியன் முறை சுழல்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -942,15 +942,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  4.675,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/ta_tamil/c04_01",
-                                       "clipGeneric":  "Narration/am_michael/c04_01g"
+                                       "clipGeneric":  "Narration/ta_tamil/c04_01"
                                    },
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
                                        "text":  "மாறும் காந்தப்பாயம் ரிசீவ் லூப்பில் ஒரு மின்னழுத்தத்தை உருவாக்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "மாறும் காந்தப்பாயம் ரிசீவ் லூப்பில் ஒரு மின்னழுத்தத்தை உருவாக்குகிறது.",
                                        "refs":  [
                                                     "coil.rx"
                                                 ],
@@ -962,15 +962,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  4.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.65,
                                        "clip":  "Narration/ta_tamil/c04_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_02"
                                    },
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
                                        "text":  "ரிசீவர் அந்த மின்னழுத்தத்தை நேரடியாக வினாடிக்கு 122.88 மில்லியன் முறை மாதிரியாக எடுக்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ரிசீவர் அந்த மின்னழுத்தத்தை நேரடியாக வினாடிக்கு 122.88 மில்லியன் முறை மாதிரியாக எடுக்கிறது.",
                                        "refs":  [
                                                     "rx.adc"
                                                 ],
@@ -982,15 +982,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.85,
                                        "clip":  "Narration/ta_tamil/c04_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_03"
                                    },
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
                                        "text":  "இது ஒவ்வொரு மாதிரியையும் RF அதிர்வெண்ணில் கொசைன் மற்றும் சைன் மூலம் பெருக்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "இது ஒவ்வொரு மாதிரியையும் RF அதிர்வெண்ணில் கொசைன் மற்றும் சைன் மூலம் பெருக்குகிறது.",
                                        "refs":  [
                                                     "rx.mix"
                                                 ],
@@ -998,15 +998,15 @@
 
                                                },
                                        "dur":  5.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.3,
                                        "clip":  "Narration/ta_tamil/c04_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_04"
                                    },
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
                                        "text":  "வடிகட்டிகள் மெதுவான பகுதியை வைத்திருக்கின்றன: வினாடிக்கு 32 ஆயிரம் எண் ஜோடிகள்.",
-                                       "generic":  "",
+                                       "generic":  "வடிகட்டிகள் மெதுவான பகுதியை வைத்திருக்கின்றன: வினாடிக்கு 32 ஆயிரம் எண் ஜோடிகள்.",
                                        "refs":  [
                                                     "rx.filter"
                                                 ],
@@ -1014,15 +1014,15 @@
 
                                                },
                                        "dur":  4.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.9,
                                        "clip":  "Narration/ta_tamil/c04_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_05"
                                    },
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு ஜோடியும் I மற்றும் Q அம்பு: சுருள் பார்க்கும் சாய்ந்த காந்தமாக்கல்.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு ஜோடியும் I மற்றும் Q அம்பு: சுருள் பார்க்கும் சாய்ந்த காந்தமாக்கல்.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1030,15 +1030,15 @@
 
                                                },
                                        "dur":  5.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.5,
                                        "clip":  "Narration/ta_tamil/c04_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_06"
                                    },
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
                                        "text":  "அதன் நிறம் அதன் கட்டமாகும், இது புரோட்டான்களின் அதே நிறங்களாகும்.",
-                                       "generic":  "",
+                                       "generic":  "அதன் நிறம் அதன் கட்டமாகும், இது புரோட்டான்களின் அதே நிறங்களாகும்.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1046,15 +1046,15 @@
 
                                                },
                                        "dur":  4.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.3,
                                        "clip":  "Narration/ta_tamil/c04_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_07"
                                    },
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
                                        "text":  "இப்போது நேரம் நூறு மடங்கு வேகமாக ஓடுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "இப்போது நேரம் நூறு மடங்கு வேகமாக ஓடுகிறது.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1066,15 +1066,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/ta_tamil/c04_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_08"
                                    },
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு ஜோடியும் சிக்னல் வரைபடத்தில் நேரத்திற்கு எதிராக வரையப்பட்ட கோட்டுடன் இணைகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு ஜோடியும் சிக்னல் வரைபடத்தில் நேரத்திற்கு எதிராக வரையப்பட்ட கோட்டுடன் இணைகிறது.",
                                        "refs":  [
                                                     "signal.trace"
                                                 ],
@@ -1086,15 +1086,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/ta_tamil/c04_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_09"
                                    },
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
                                        "text":  "சமிக்ஞை சுருங்குகிறது: கை முழுவதும் காந்தப்புலம் மாறுபடுவதால் புரோட்டான்கள் விலகிச் செல்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "சமிக்ஞை சுருங்குகிறது: கை முழுவதும் காந்தப்புலம் மாறுபடுவதால் புரோட்டான்கள் விலகிச் செல்கின்றன.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "hand.glow"
@@ -1107,15 +1107,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.35,
                                        "clip":  "Narration/ta_tamil/c04_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_10"
                                    },
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு புரோட்டானின் சாய்வும் மங்கி, புலத்தின் வழியே சீரமைப்பு மீண்டும் வளர்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு புரோட்டானின் சாய்வும் மங்கி, புலத்தின் வழியே சீரமைப்பு மீண்டும் வளர்கிறது.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1127,15 +1127,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.8,
                                        "clip":  "Narration/ta_tamil/c04_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_11"
                                    },
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
                                        "text":  "தசையின் சாய்ந்த பகுதி பத்து மில்லி விநாடிகளுக்குள் மங்கிவிடும்.",
-                                       "generic":  "",
+                                       "generic":  "தசையின் சாய்ந்த பகுதி பத்து மில்லி விநாடிகளுக்குள் மங்கிவிடும்.",
                                        "refs":  [
                                                     "spins.kind:muscle"
                                                 ],
@@ -1147,15 +1147,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/ta_tamil/c04_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_12"
                                    },
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
                                        "text":  "கொழுப்பின் சமிக்ஞை மெதுவாக மங்கி, அவற்றின் நிறம் சற்று மாறுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "கொழுப்பின் சமிக்ஞை மெதுவாக மங்கி, அவற்றின் நிறம் சற்று மாறுகிறது.",
                                        "refs":  [
                                                     "spins.kind:fat"
                                                 ],
@@ -1167,9 +1167,9 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/ta_tamil/c04_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c04_13"
                                    }
                                ]
                   },
@@ -1182,7 +1182,7 @@
                                        "id":  "5.1",
                                        "demo":  "",
                                        "text":  "ஒரு இடைநிறுத்தத்திற்குப் பிறகு, புரோட்டான்கள் மீண்டும் களத்தில் வரிசையாகி சாய்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு இடைநிறுத்தத்திற்குப் பிறகு, புரோட்டான்கள் மீண்டும் களத்தில் வரிசையாகி சாய்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1190,15 +1190,15 @@
                                                    "cut":  "hard2.rf.end"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/ta_tamil/c05_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_01"
                                    },
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
                                        "text":  "இவை ஊதா நிறத்தில் உள்ள Z சரிவு சுருள்கள்.",
-                                       "generic":  "",
+                                       "generic":  "இவை ஊதா நிறத்தில் உள்ள Z சரிவு சுருள்கள்.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1206,15 +1206,15 @@
 
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/ta_tamil/c05_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_02"
                                    },
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
                                        "text":  "அவற்றின் மின்னோட்டம் துடிப்பு வரிசையின் Gz வரிசையில் தோன்றும்.",
-                                       "generic":  "",
+                                       "generic":  "அவற்றின் மின்னோட்டம் துடிப்பு வரிசையின் Gz வரிசையில் தோன்றும்.",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -1222,15 +1222,15 @@
 
                                                },
                                        "dur":  4.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.05,
                                        "clip":  "Narration/ta_tamil/c05_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_03"
                                    },
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
                                        "text":  "இது துளை வழியாக புலத்தை வளரச் செய்கிறது: புலம் வலுவாக உள்ள இடங்களில் கோடுகள் பிரகாசிக்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "இது துளை வழியாக புலத்தை வளரச் செய்கிறது: புலம் வலுவாக உள்ள இடங்களில் கோடுகள் பிரகாசிக்கின்றன.",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -1242,15 +1242,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.05,
                                        "clip":  "Narration/ta_tamil/c05_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_04"
                                    },
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
                                        "text":  "தொகுதியில், இந்த ஊதா அம்பு Z வழியே புலம் உயர்வதைக் காட்டுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "தொகுதியில், இந்த ஊதா அம்பு Z வழியே புலம் உயர்வதைக் காட்டுகிறது.",
                                        "refs":  [
                                                     "cube.field"
                                                 ],
@@ -1262,15 +1262,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/ta_tamil/c05_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_05"
                                    },
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு தளமும் இப்போது அதன் சொந்த அதிர்வெண்ணில் சுழல்வதால் வண்ணங்கள் Z வழியே முறுக்குகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு தளமும் இப்போது அதன் சொந்த அதிர்வெண்ணில் சுழல்வதால் வண்ணங்கள் Z வழியே முறுக்குகின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1282,15 +1282,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/ta_tamil/c05_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_06"
                                    },
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
                                        "text":  "மின்னோட்டம் நிறுத்தப்படும் போது, அனைத்து தளங்களும் மீண்டும் ஒரே அதிர்வெண்ணைப் பகிர்ந்து கொள்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "மின்னோட்டம் நிறுத்தப்படும் போது, அனைத்து தளங்களும் மீண்டும் ஒரே அதிர்வெண்ணைப் பகிர்ந்து கொள்கின்றன.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1302,15 +1302,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.625,
                                        "clip":  "Narration/ta_tamil/c05_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_07"
                                    },
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
                                        "text":  "கட்டங்கள் விரிவடைவதால், புரோட்டான்கள் ஒன்றையொன்று ரத்து செய்கின்றன: சமிக்ஞை மறைந்துவிடும்.",
-                                       "generic":  "",
+                                       "generic":  "கட்டங்கள் விரிவடைவதால், புரோட்டான்கள் ஒன்றையொன்று ரத்து செய்கின்றன: சமிக்ஞை மறைந்துவிடும்.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1318,15 +1318,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/ta_tamil/c05_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_08"
                                    },
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
                                        "text":  "மின்னோட்டத்தை மாற்றுவது முறுக்கலை அவிழ்க்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "மின்னோட்டத்தை மாற்றுவது முறுக்கலை அவிழ்க்கிறது.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1338,15 +1338,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/ta_tamil/c05_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_09"
                                    },
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
                                        "text":  "வண்ணங்கள் மீண்டும் சீரமைக்கப்பட்டு, சமிக்ஞை திரும்புகிறது: இது ஒரு எதிரொலி (Echo).",
-                                       "generic":  "",
+                                       "generic":  "வண்ணங்கள் மீண்டும் சீரமைக்கப்பட்டு, சமிக்ஞை திரும்புகிறது: இது ஒரு எதிரொலி (Echo).",
                                        "refs":  [
                                                     "signal",
                                                     "spins.all"
@@ -1355,9 +1355,9 @@
 
                                                },
                                        "dur":  4.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.175,
                                        "clip":  "Narration/ta_tamil/c05_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c05_10"
                                    }
                                ]
                   },
@@ -1370,7 +1370,7 @@
                                        "id":  "6.1",
                                        "demo":  "",
                                        "text":  "மற்றொரு இடைநிறுத்தத்திற்குப் பிறகு, Z சுருள்கள் மீண்டும் மின்னோட்டத்தை கொண்டு செல்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "மற்றொரு இடைநிறுத்தத்திற்குப் பிறகு, Z சுருள்கள் மீண்டும் மின்னோட்டத்தை கொண்டு செல்கின்றன.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1378,15 +1378,15 @@
                                                    "cut":  "s0.r0.ssup.end"
                                                },
                                        "dur":  3.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.9,
                                        "clip":  "Narration/ta_tamil/c06_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_01"
                                    },
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு தளத்தின் அதிர்வெண்ணும் இப்போது துளை வழியாக சீராக உயர்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு தளத்தின் அதிர்வெண்ணும் இப்போது துளை வழியாக சீராக உயர்கிறது.",
                                        "refs":  [
                                                     "field.b",
                                                     "cube.field"
@@ -1395,15 +1395,15 @@
 
                                                },
                                        "dur":  4.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.125,
                                        "clip":  "Narration/ta_tamil/c06_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_02"
                                    },
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
                                        "text":  "Z சரிவு செயலில் உள்ள நிலையில், இந்த துடிப்பு நடுத்தர தளத்தை குறிவைக்கிறது.",
-                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
+                                       "generic":  "Z சரிவு செயலில் உள்ள நிலையில், இந்த துடிப்பு நடுத்தர தளத்தை குறிவைக்கிறது.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1416,15 +1416,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  5.4,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/ta_tamil/c06_03",
-                                       "clipGeneric":  "Narration/am_michael/c06_03g"
+                                       "clipGeneric":  "Narration/ta_tamil/c06_03"
                                    },
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
                                        "text":  "அதன் புலம் ஒரே நேரத்தில் முழு தொகுதியையும் சென்றடைகிறது.",
-                                       "generic":  "",
+                                       "generic":  "அதன் புலம் ஒரே நேரத்தில் முழு தொகுதியையும் சென்றடைகிறது.",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -1436,15 +1436,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.1,
                                        "clip":  "Narration/ta_tamil/c06_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_04"
                                    },
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
                                        "text":  "1500 ஹெர்ட்ஸ் அலைவரிசையில் உள்ள புரோட்டான்கள் மட்டுமே ஒத்திசைவில் தங்கி சாய்கின்றன.",
-                                       "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
+                                       "generic":  "1500 ஹெர்ட்ஸ் அலைவரிசையில் உள்ள புரோட்டான்கள் மட்டுமே ஒத்திசைவில் தங்கி சாய்கின்றன.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1456,15 +1456,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.9,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/ta_tamil/c06_05",
-                                       "clipGeneric":  "Narration/am_michael/c06_05g"
+                                       "clipGeneric":  "Narration/ta_tamil/c06_05"
                                    },
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
                                        "text":  "மற்ற இடங்களில் தள்ளுதல் ரத்து செய்யப்படுகிறது: அவை மங்கலாகவே இருக்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "மற்ற இடங்களில் தள்ளுதல் ரத்து செய்யப்படுகிறது: அவை மங்கலாகவே இருக்கின்றன.",
                                        "refs":  [
                                                     "spins.off"
                                                 ],
@@ -1476,15 +1476,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/ta_tamil/c06_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_06"
                                    },
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
                                        "text":  "சாய்ந்த புரோட்டான்கள் 5 மிமீ தடிமன் கொண்ட ஒரு அடுக்கை உருவாக்குகின்றன.",
-                                       "generic":  "The tipped protons form one slab.",
+                                       "generic":  "சாய்ந்த புரோட்டான்கள் 5 மிமீ தடிமன் கொண்ட ஒரு அடுக்கை உருவாக்குகின்றன.",
                                        "refs":  [
                                                     "spins.band",
                                                     "hand.glow"
@@ -1493,15 +1493,15 @@
 
                                                },
                                        "dur":  3.775,
-                                       "durGeneric":  2.65,
+                                       "durGeneric":  3.775,
                                        "clip":  "Narration/ta_tamil/c06_07",
-                                       "clipGeneric":  "Narration/am_michael/c06_07g"
+                                       "clipGeneric":  "Narration/ta_tamil/c06_07"
                                    },
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
                                        "text":  "அதன் தடிமன் துடிப்பின் அலைவரிசை மற்றும் அதிர்வெண் மாற்ற விகிதத்தைப் பொறுத்தது.",
-                                       "generic":  "",
+                                       "generic":  "அதன் தடிமன் துடிப்பின் அலைவரிசை மற்றும் அதிர்வெண் மாற்ற விகிதத்தைப் பொறுத்தது.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1509,15 +1509,15 @@
 
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/ta_tamil/c06_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_08"
                                    },
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
                                        "text":  "அடுக்கின் தடிமன் வழியாக அவற்றின் நிறங்கள் பிரிந்துவிட்டன.",
-                                       "generic":  "",
+                                       "generic":  "அடுக்கின் தடிமன் வழியாக அவற்றின் நிறங்கள் பிரிந்துவிட்டன.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1525,15 +1525,15 @@
 
                                                },
                                        "dur":  3.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.95,
                                        "clip":  "Narration/ta_tamil/c06_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_09"
                                    },
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
                                        "text":  "பாதி நீளமுள்ள தலைகீழ் Z துடிப்பு அவற்றை மீண்டும் நேர்க்கோட்டிற்கு கொண்டுவருகிறது.",
-                                       "generic":  "",
+                                       "generic":  "பாதி நீளமுள்ள தலைகீழ் Z துடிப்பு அவற்றை மீண்டும் நேர்க்கோட்டிற்கு கொண்டுவருகிறது.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1545,9 +1545,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.35,
                                        "clip":  "Narration/ta_tamil/c06_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c06_10"
                                    }
                                ]
                   },
@@ -1560,7 +1560,7 @@
                                        "id":  "7.1",
                                        "demo":  "",
                                        "text":  "இவை சியான் நிறத்தில் உள்ள X சரிவு சுருள்கள்.",
-                                       "generic":  "",
+                                       "generic":  "இவை சியான் நிறத்தில் உள்ள X சரிவு சுருள்கள்.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1572,15 +1572,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/ta_tamil/c07_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_01"
                                    },
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
                                        "text":  "ஒரு குறுகிய தலைகீழ் துடிப்பு முதலில் அடுக்கின் வண்ணங்களை X வழியே முறுக்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு குறுகிய தலைகீழ் துடிப்பு முதலில் அடுக்கின் வண்ணங்களை X வழியே முறுக்குகிறது.",
                                        "refs":  [
                                                     "spins.band",
                                                     "cube.field"
@@ -1593,15 +1593,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.25,
                                        "clip":  "Narration/ta_tamil/c07_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_02"
                                    },
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
                                        "text":  "பின்னர் மின்னோட்டம் மாறுகிறது, மற்றும் ரிசீவர் மாதிரிகளை எடுக்கத் தொடங்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "பின்னர் மின்னோட்டம் மாறுகிறது, மற்றும் ரிசீவர் மாதிரிகளை எடுக்கத் தொடங்குகிறது.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1613,15 +1613,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/ta_tamil/c07_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_03"
                                    },
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
                                        "text":  "சியான் அம்பு காட்டுவது போல புலம் இப்போது X வழியே உயர்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "சியான் அம்பு காட்டுவது போல புலம் இப்போது X வழியே உயர்கிறது.",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1634,15 +1634,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/ta_tamil/c07_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_04"
                                    },
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு X-லும் உள்ள புரோட்டான்கள் தங்கள் சொந்த வேகத்தில் சுழன்று முறுக்கலை அவிழ்க்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு X-லும் உள்ள புரோட்டான்கள் தங்கள் சொந்த வேகத்தில் சுழன்று முறுக்கலை அவிழ்க்கின்றன.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1654,15 +1654,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/ta_tamil/c07_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_05"
                                    },
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
                                        "text":  "பாதி வழியில் முறுக்கு அவிழ்ந்து, சமிக்ஞை உச்சத்தை அடைகிறது.",
-                                       "generic":  "",
+                                       "generic":  "பாதி வழியில் முறுக்கு அவிழ்ந்து, சமிக்ஞை உச்சத்தை அடைகிறது.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "spins.band"
@@ -1675,15 +1675,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/ta_tamil/c07_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_06"
                                    },
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு மாதிரியும் அந்த கணத்தில் முழு அடுக்கின் கூட்டுத்தொகையாகும்.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு மாதிரியும் அந்த கணத்தில் முழு அடுக்கின் கூட்டுத்தொகையாகும்.",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1696,15 +1696,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.225,
                                        "clip":  "Narration/ta_tamil/c07_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_07"
                                    },
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
                                        "text":  "X ஐப் பகிர்ந்து கொள்ளும் புரோட்டான்கள் ஒரே மாதிரியாக மாறுவதால் இந்த வாசிப்பு அவற்றை பிரிக்க முடியாது.",
-                                       "generic":  "",
+                                       "generic":  "X ஐப் பகிர்ந்து கொள்ளும் புரோட்டான்கள் ஒரே மாதிரியாக மாறுவதால் இந்த வாசிப்பு அவற்றை பிரிக்க முடியாது.",
                                        "refs":  [
                                                     "spins.col"
                                                 ],
@@ -1716,15 +1716,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/ta_tamil/c07_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_08"
                                    },
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
                                        "text":  "இந்த மாதிரிகள் கே-ஸ்பேஸ் எனப்படும் அட்டவணையின் ஒரு வரிசையை நிரப்புகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "இந்த மாதிரிகள் கே-ஸ்பேஸ் எனப்படும் அட்டவணையின் ஒரு வரிசையை நிரப்புகின்றன.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1732,15 +1732,15 @@
 
                                                },
                                        "dur":  4.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.725,
                                        "clip":  "Narration/ta_tamil/c07_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_09"
                                    },
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
                                        "text":  "வரிசையில் kx ஒவ்வொரு மாதிரியிலும் X முறுக்கின் திருப்பங்களை கணக்கிடுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "வரிசையில் kx ஒவ்வொரு மாதிரியிலும் X முறுக்கின் திருப்பங்களை கணக்கிடுகிறது.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1748,9 +1748,9 @@
 
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/ta_tamil/c07_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c07_10"
                                    }
                                ]
                   },
@@ -1763,7 +1763,7 @@
                                        "id":  "8.1",
                                        "demo":  "",
                                        "text":  "ஒரு இடைநிறுத்தத்திற்குப் பிறகு, அதே அடுக்கு மீண்டும் தூண்டப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒரு இடைநிறுத்தத்திற்குப் பிறகு, அதே அடுக்கு மீண்டும் தூண்டப்படுகிறது.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1771,15 +1771,15 @@
                                                    "cut":  "s0.r1.reph.end"
                                                },
                                        "dur":  3.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.575,
                                        "clip":  "Narration/ta_tamil/c08_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_01"
                                    },
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
                                        "text":  "இந்த முறை ஆரஞ்சு நிற Y சரிவு சுருள்கள் முதலில் ஒரு துடிப்பைக் கொண்டு செல்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "இந்த முறை ஆரஞ்சு நிற Y சரிவு சுருள்கள் முதலில் ஒரு துடிப்பைக் கொண்டு செல்கின்றன.",
                                        "refs":  [
                                                     "coil.gy",
                                                     "sequence"
@@ -1792,15 +1792,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/ta_tamil/c08_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_02"
                                    },
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
                                        "text":  "புலம் இப்போது Y வழியே உயர்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "புலம் இப்போது Y வழியே உயர்கிறது.",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1813,15 +1813,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.5,
                                        "clip":  "Narration/ta_tamil/c08_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_03"
                                    },
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
                                        "text":  "மேலே உள்ள புரோட்டான்கள் வேகமாக சுழன்று வண்ணங்கள் Y வழியே முறுக்குகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "மேலே உள்ள புரோட்டான்கள் வேகமாக சுழன்று வண்ணங்கள் Y வழியே முறுக்குகின்றன.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1833,15 +1833,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/ta_tamil/c08_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_04"
                                    },
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
                                        "text":  "மின்னோட்டம் நிற்கும் போது முறுக்கு அப்படியே இருக்கும்.",
-                                       "generic":  "",
+                                       "generic":  "மின்னோட்டம் நிற்கும் போது முறுக்கு அப்படியே இருக்கும்.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1849,15 +1849,15 @@
 
                                                },
                                        "dur":  2.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.7,
                                        "clip":  "Narration/ta_tamil/c08_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_05"
                                    },
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
                                        "text":  "அதன் திருப்பங்களின் எண்ணிக்கை ky துடிப்பின் வலிமை மற்றும் கால அளவால் நிர்ணயிக்கப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "அதன் திருப்பங்களின் எண்ணிக்கை ky துடிப்பின் வலிமை மற்றும் கால அளவால் நிர்ணயிக்கப்படுகிறது.",
                                        "refs":  [
                                                     "coil.gy",
                                                     "kspace"
@@ -1866,15 +1866,15 @@
 
                                                },
                                        "dur":  5.075,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.075,
                                        "clip":  "Narration/ta_tamil/c08_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_06"
                                    },
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
                                        "text":  "பின்னர் வாசிப்பு முன்பு போலவே இயங்குகிறது.",
-                                       "generic":  "",
+                                       "generic":  "பின்னர் வாசிப்பு முன்பு போலவே இயங்குகிறது.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1886,15 +1886,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.625,
                                        "clip":  "Narration/ta_tamil/c08_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_07"
                                    },
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு மாதிரியும் இப்போது Y முறுக்குடன் அடுக்கின் புரோட்டான்களைச் சேர்க்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு மாதிரியும் இப்போது Y முறுக்குடன் அடுக்கின் புரோட்டான்களைச் சேர்க்கிறது.",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1907,15 +1907,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/ta_tamil/c08_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_08"
                                    },
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
                                        "text":  "இந்த மாதிரிகள் கே-ஸ்பேஸின் வேறு வரிசையை நிரப்புகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "இந்த மாதிரிகள் கே-ஸ்பேஸின் வேறு வரிசையை நிரப்புகின்றன.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1927,9 +1927,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.125,
                                        "clip":  "Narration/ta_tamil/c08_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c08_09"
                                    }
                                ]
                   },
@@ -1942,7 +1942,7 @@
                                        "id":  "9.1",
                                        "demo":  "",
                                        "text":  "ஸ்கேனர் ஒவ்வொரு முறையும் வெவ்வேறு Y துடிப்புடன் இதை மீண்டும் செய்கிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஸ்கேனர் ஒவ்வொரு முறையும் வெவ்வேறு Y துடிப்புடன் இதை மீண்டும் செய்கிறது.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1950,15 +1950,15 @@
 
                                                },
                                        "dur":  4.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.2,
                                        "clip":  "Narration/ta_tamil/c09_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_01"
                                    },
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
                                        "text":  "இங்கே ஒவ்வொரு மறுநிகழ்வும் அதன் எதிரொலியில் மட்டுமே காட்டப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "இங்கே ஒவ்வொரு மறுநிகழ்வும் அதன் எதிரொலியில் மட்டுமே காட்டப்படுகிறது.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1966,15 +1966,15 @@
 
                                                },
                                        "dur":  3.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.5,
                                        "clip":  "Narration/ta_tamil/c09_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_02"
                                    },
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
                                        "text":  "அதிக திருப்பங்கள் கே-ஸ்பேஸின் மையத்திலிருந்து தொலைவில் உள்ள வரிசைகளை நிரப்புகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "அதிக திருப்பங்கள் கே-ஸ்பேஸின் மையத்திலிருந்து தொலைவில் உள்ள வரிசைகளை நிரப்புகின்றன.",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -1982,15 +1982,15 @@
 
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/ta_tamil/c09_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_03"
                                    },
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
                                        "text":  "வரிசைகள் வர வர, அடுக்கு இருக்கும் இடத்தில் படம் கூர்மையாகிறது.",
-                                       "generic":  "",
+                                       "generic":  "வரிசைகள் வர வர, அடுக்கு இருக்கும் இடத்தில் படம் கூர்மையாகிறது.",
                                        "refs":  [
                                                     "image.slabs",
                                                     "image"
@@ -1999,15 +1999,15 @@
 
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/ta_tamil/c09_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_04"
                                    },
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு புள்ளிக்கும் அந்த புள்ளியின் திருப்பங்கள் நீக்கப்பட்டு மாதிரிகள் மீண்டும் சேர்க்கப்படுகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு புள்ளிக்கும் அந்த புள்ளியின் திருப்பங்கள் நீக்கப்பட்டு மாதிரிகள் மீண்டும் சேர்க்கப்படுகின்றன.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2015,15 +2015,15 @@
 
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/ta_tamil/c09_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_05"
                                    },
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
                                        "text":  "அந்த புள்ளியின் சொந்த சமிக்ஞை மட்டுமே கூடுகிறது; மீதமுள்ளவை ரத்து செய்யப்படுகின்றன.",
-                                       "generic":  "",
+                                       "generic":  "அந்த புள்ளியின் சொந்த சமிக்ஞை மட்டுமே கூடுகிறது; மீதமுள்ளவை ரத்து செய்யப்படுகின்றன.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2031,15 +2031,15 @@
 
                                                },
                                        "dur":  4.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.1,
                                        "clip":  "Narration/ta_tamil/c09_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_06"
                                    },
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
                                        "text":  "சில திருப்பங்களைக் கொண்ட வரிசைகள் அதிக சமிக்ஞையைக் கொண்டு செல்கின்றன; வெளிப்புற வரிசைகள் நுண்ணிய விவரங்களைச் சேர்க்கின்றன.",
-                                       "generic":  "",
+                                       "generic":  "சில திருப்பங்களைக் கொண்ட வரிசைகள் அதிக சமிக்ஞையைக் கொண்டு செல்கின்றன; வெளிப்புற வரிசைகள் நுண்ணிய விவரங்களைச் சேர்க்கின்றன.",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -2047,9 +2047,9 @@
 
                                                },
                                        "dur":  5.375,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.375,
                                        "clip":  "Narration/ta_tamil/c09_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c09_07"
                                    }
                                ]
                   },
@@ -2062,7 +2062,7 @@
                                        "id":  "10.1",
                                        "demo":  "",
                                        "text":  "RF அதிர்வெண்ணை மாற்றுவது பொருந்தும் தளத்தை துளை வழியாக நகர்த்துகிறது.",
-                                       "generic":  "",
+                                       "generic":  "RF அதிர்வெண்ணை மாற்றுவது பொருந்தும் தளத்தை துளை வழியாக நகர்த்துகிறது.",
                                        "refs":  [
                                                     "hand.glow",
                                                     "image.slabs"
@@ -2071,15 +2071,15 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/ta_tamil/c10_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c10_01"
                                    },
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
                                        "text":  "ஒவ்வொரு அடுக்கையும் அதே வழியில் தூண்டி அளவிடப்படுகிறது.",
-                                       "generic":  "",
+                                       "generic":  "ஒவ்வொரு அடுக்கையும் அதே வழியில் தூண்டி அளவிடப்படுகிறது.",
                                        "refs":  [
                                                     "image.slabs"
                                                 ],
@@ -2087,15 +2087,15 @@
 
                                                },
                                        "dur":  3.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.6,
                                        "clip":  "Narration/ta_tamil/c10_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c10_02"
                                    },
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
                                        "text":  "முழு அடுக்கானது கையை மூடுகிறது, ஒவ்வொரு துண்டும் அளவிடப்பட்ட பின்னரே சேர்க்கப்படும்.",
-                                       "generic":  "",
+                                       "generic":  "முழு அடுக்கானது கையை மூடுகிறது, ஒவ்வொரு துண்டும் அளவிடப்பட்ட பின்னரே சேர்க்கப்படும்.",
                                        "refs":  [
                                                     "recon",
                                                     "image.slabs"
@@ -2104,15 +2104,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/ta_tamil/c10_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c10_03"
                                    },
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
                                        "text":  "அதன் பிரகாசம் திசுக்களின் புரோட்டான்கள் மற்றும் அவை எவ்வளவு விரைவாக தளர்கின்றன என்பதிலிருந்து வருகிறது.",
-                                       "generic":  "",
+                                       "generic":  "அதன் பிரகாசம் திசுக்களின் புரோட்டான்கள் மற்றும் அவை எவ்வளவு விரைவாக தளர்கின்றன என்பதிலிருந்து வருகிறது.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2120,15 +2120,15 @@
 
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/ta_tamil/c10_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c10_04"
                                    },
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
                                        "text":  "எலும்பு மற்றும் தசைநார்கள் ஒரு மில்லி விநாடிக்குள் சமிக்ஞையை இழக்கின்றன, எனவே அவை இருட்டாகவே இருக்கும்.",
-                                       "generic":  "",
+                                       "generic":  "எலும்பு மற்றும் தசைநார்கள் ஒரு மில்லி விநாடிக்குள் சமிக்ஞையை இழக்கின்றன, எனவே அவை இருட்டாகவே இருக்கும்.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2136,15 +2136,15 @@
 
                                                },
                                        "dur":  5.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.6,
                                        "clip":  "Narration/ta_tamil/c10_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c10_05"
                                    },
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
                                        "text":  "இங்குள்ள ஒவ்வொரு மாதிரி, வரிசை மற்றும் படமும் நீங்கள் பார்த்த புரோட்டான்களிலிருந்து வந்தவை.",
-                                       "generic":  "",
+                                       "generic":  "இங்குள்ள ஒவ்வொரு மாதிரி, வரிசை மற்றும் படமும் நீங்கள் பார்த்த புரோட்டான்களிலிருந்து வந்தவை.",
                                        "refs":  [
                                                     "spins.all",
                                                     "image"
@@ -2153,9 +2153,9 @@
 
                                                },
                                        "dur":  4.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.575,
                                        "clip":  "Narration/ta_tamil/c10_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/ta_tamil/c10_06"
                                    }
                                ]
                   }

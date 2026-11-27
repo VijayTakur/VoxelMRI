@@ -11,7 +11,7 @@
                                        "id":  "1.1",
                                        "demo":  "",
                                        "text":  "ಇದು MRI ಸ್ಕ್ಯಾನರ್: ಇದು ಕಾಂತಕ್ಷೇತ್ರ ಮತ್ತು ರೇಡಿಯೋ ತರಂಗಗಳಿಂದ ಒಳಾಂಗಗಳನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಇದು MRI ಸ್ಕ್ಯಾನರ್: ಇದು ಕಾಂತಕ್ಷೇತ್ರ ಮತ್ತು ರೇಡಿಯೋ ತರಂಗಗಳಿಂದ ಒಳಾಂಗಗಳನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "scanner"
                                                 ],
@@ -19,15 +19,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.6,
                                        "clip":  "Narration/kn_kannada/c01_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_01"
                                    },
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
                                        "text":  "ಈ ಬೆಳ್ಳಿಯ ಸುರುಳಿಗಳು ಮುಖ್ಯ 1 ಟೆಸ್ಲಾ ಕಾಂತಕ್ಷೇತ್ರವನ್ನು 133 ಆಂಪಿಯರ್ ಪ್ರವಾಹದಿಂದ ಉತ್ಪಾದಿಸುತ್ತವೆ.",
-                                       "generic":  "These silver windings form the main magnet, carrying a steady current.",
+                                       "generic":  "ಈ ಬೆಳ್ಳಿಯ ಸುರುಳಿಗಳು ಮುಖ್ಯ 1 ಟೆಸ್ಲಾ ಕಾಂತಕ್ಷೇತ್ರವನ್ನು 133 ಆಂಪಿಯರ್ ಪ್ರವಾಹದಿಂದ ಉತ್ಪಾದಿಸುತ್ತವೆ.",
                                        "refs":  [
                                                     "coil.b0"
                                                 ],
@@ -35,15 +35,15 @@
 
                                                },
                                        "dur":  7.05,
-                                       "durGeneric":  4.725,
+                                       "durGeneric":  7.05,
                                        "clip":  "Narration/kn_kannada/c01_02",
-                                       "clipGeneric":  "Narration/am_michael/c01_02g"
+                                       "clipGeneric":  "Narration/kn_kannada/c01_02"
                                    },
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
                                        "text":  "ಅವುಗಳ ಕಾಂತಕ್ಷೇತ್ರ B0 ಬೋರ್ ಉದ್ದಕ್ಕೂ 1 ಟೆಸ್ಲಾ ತೀವ್ರತೆಯಲ್ಲಿ ಹರಿಯುತ್ತದೆ.",
-                                       "generic":  "Their field, B0, runs along the bore; these lines trace it.",
+                                       "generic":  "ಅವುಗಳ ಕಾಂತಕ್ಷೇತ್ರ B0 ಬೋರ್ ಉದ್ದಕ್ಕೂ 1 ಟೆಸ್ಲಾ ತೀವ್ರತೆಯಲ್ಲಿ ಹರಿಯುತ್ತದೆ.",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -51,15 +51,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  4.125,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/kn_kannada/c01_03",
-                                       "clipGeneric":  "Narration/am_michael/c01_03g"
+                                       "clipGeneric":  "Narration/kn_kannada/c01_03"
                                    },
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
                                        "text":  "ಈ ಬಾಣಗಳು ದಿಕ್ಕುಗಳನ್ನು ತೋರಿಸುತ್ತವೆ: ನೇರಳೆ Z ಅಕ್ಷ ಕಾಂತಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಸಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಬಾಣಗಳು ದಿಕ್ಕುಗಳನ್ನು ತೋರಿಸುತ್ತವೆ: ನೇರಳೆ Z ಅಕ್ಷ ಕಾಂತಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಸಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "axis.z"
                                                 ],
@@ -67,15 +67,15 @@
 
                                                },
                                        "dur":  5.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.8,
                                        "clip":  "Narration/kn_kannada/c01_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_04"
                                    },
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
                                        "text":  "ಕಿತ್ತಳೆ Y ಮೇಲೆ ತೋರಿಸುತ್ತದೆ; ಸಯಾನ್ X ಬೋರ್‌ನ ಅಡ್ಡಲಾಗಿ ತೋರಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕಿತ್ತಳೆ Y ಮೇಲೆ ತೋರಿಸುತ್ತದೆ; ಸಯಾನ್ X ಬೋರ್‌ನ ಅಡ್ಡಲಾಗಿ ತೋರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "axis.y",
                                                     "axis.x"
@@ -84,15 +84,15 @@
 
                                                },
                                        "dur":  4.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.675,
                                        "clip":  "Narration/kn_kannada/c01_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_05"
                                    },
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
                                        "text":  "ಮುಖ್ಯ ಕಾಂತದ ಒಳಗೆ ಮೂರು ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳಿವೆ; ಪ್ರತಿಯೊಂದೂ ಒಂದು ದಿಕ್ಕಿನಲ್ಲಿ ಕ್ಷೇತ್ರವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಮುಖ್ಯ ಕಾಂತದ ಒಳಗೆ ಮೂರು ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳಿವೆ; ಪ್ರತಿಯೊಂದೂ ಒಂದು ದಿಕ್ಕಿನಲ್ಲಿ ಕ್ಷೇತ್ರವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -100,15 +100,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/kn_kannada/c01_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_06"
                                    },
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿಯೊಂದೂ ಅದರ ದಿಕ್ಕಿನ ಬಣ್ಣವನ್ನು ಹೊಂದಿದೆ: X ಸಯಾನ್, Y ಕಿತ್ತಳೆ, Z ನೇರಳೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿಯೊಂದೂ ಅದರ ದಿಕ್ಕಿನ ಬಣ್ಣವನ್ನು ಹೊಂದಿದೆ: X ಸಯಾನ್, Y ಕಿತ್ತಳೆ, Z ನೇರಳೆ.",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -116,15 +116,15 @@
 
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/kn_kannada/c01_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_07"
                                    },
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
                                        "text":  "ಕೋರಲ್ RF ಸುರುಳಿ ಪ್ರಸಾರ ಮಾಡುತ್ತದೆ; ಸಣ್ಣ ಚಿನ್ನದ ಲೂಪ್ ಅಂಗಾಂಶದ ಸಂಕೇತವನ್ನು ಪಡೆಯುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕೋರಲ್ RF ಸುರುಳಿ ಪ್ರಸಾರ ಮಾಡುತ್ತದೆ; ಸಣ್ಣ ಚಿನ್ನದ ಲೂಪ್ ಅಂಗಾಂಶದ ಸಂಕೇತವನ್ನು ಪಡೆಯುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.rx"
@@ -133,15 +133,15 @@
 
                                                },
                                        "dur":  5.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.725,
                                        "clip":  "Narration/kn_kannada/c01_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_08"
                                    },
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
                                        "text":  "ಕೇಬಲ್ ರಿಸೀವರ್ ಲೂಪ್‌ನ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಸ್ಯಾಂಪ್ಲಿಂಗ್ ಮತ್ತು ಫಿಲ್ಟರಿಂಗ್ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್‌ಗೆ ಕೊಂಡೊಯ್ಯುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕೇಬಲ್ ರಿಸೀವರ್ ಲೂಪ್‌ನ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಸ್ಯಾಂಪ್ಲಿಂಗ್ ಮತ್ತು ಫಿಲ್ಟರಿಂಗ್ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್‌ಗೆ ಕೊಂಡೊಯ್ಯುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.rx",
                                                     "rx"
@@ -150,15 +150,15 @@
 
                                                },
                                        "dur":  5.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.95,
                                        "clip":  "Narration/kn_kannada/c01_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_09"
                                    },
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
                                        "text":  "ಕೈ ಬೋರ್‌ನಲ್ಲಿದೆ; ಸ್ಕ್ಯಾನರ್ ಅದನ್ನು ಸ್ಲೈಸ್ ಬೈ ಸ್ಲೈಸ್ ಆಗಿ ಚಿತ್ರಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕೈ ಬೋರ್‌ನಲ್ಲಿದೆ; ಸ್ಕ್ಯಾನರ್ ಅದನ್ನು ಸ್ಲೈಸ್ ಬೈ ಸ್ಲೈಸ್ ಆಗಿ ಚಿತ್ರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "hand"
                                                 ],
@@ -166,9 +166,9 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/kn_kannada/c01_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c01_10"
                                    }
                                ]
                   },
@@ -181,7 +181,7 @@
                                        "id":  "2.14",
                                        "demo":  "single",
                                        "text":  "ಒಂದು ಜಲಜನಕ ನ್ಯೂಕ್ಲಿಯಸ್‌ನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ: ಅದರ ಸ್ಪಿನ್ ಕಾಂತೀಯ ಮೊಮೆಂಟ್ ನೀಡುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಒಂದು ಜಲಜನಕ ನ್ಯೂಕ್ಲಿಯಸ್‌ನೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ: ಅದರ ಸ್ಪಿನ್ ಕಾಂತೀಯ ಮೊಮೆಂಟ್ ನೀಡುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -189,15 +189,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/kn_kannada/c02_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_01"
                                    },
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
                                        "text":  "ಈ ಬಾಣವು ಸ್ಪಿನ್ ಸ್ಥಿತಿಯನ್ನು ತೋರಿಸುತ್ತದೆ; ಅದರ ಅಡ್ಡ ಘಟಕವು ಕ್ಷೇತ್ರದ ಸುತ್ತ ಪರಿಭ್ರಮಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಬಾಣವು ಸ್ಪಿನ್ ಸ್ಥಿತಿಯನ್ನು ತೋರಿಸುತ್ತದೆ; ಅದರ ಅಡ್ಡ ಘಟಕವು ಕ್ಷೇತ್ರದ ಸುತ್ತ ಪರಿಭ್ರಮಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -205,15 +205,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.125,
                                        "clip":  "Narration/kn_kannada/c02_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_02"
                                    },
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
                                        "text":  "ಸ್ಥಳೀಯ ಕಾಂತಕ್ಷೇತ್ರವು ಲಾರ್ಮರ್ ಆವರ್ತನವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ; ಇಲ್ಲಿ ನಾವು ಪರಿಭ್ರಮಣವನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತೇವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸ್ಥಳೀಯ ಕಾಂತಕ್ಷೇತ್ರವು ಲಾರ್ಮರ್ ಆವರ್ತನವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ; ಇಲ್ಲಿ ನಾವು ಪರಿಭ್ರಮಣವನ್ನು ನಿಧಾನಗೊಳಿಸುತ್ತೇವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -221,15 +221,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.7,
                                        "clip":  "Narration/kn_kannada/c02_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_03"
                                    },
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
                                        "text":  "ಅನುರಣನ RF ಕ್ಷೇತ್ರವು ಸ್ಪಿನ್ ಸ್ಥಿತಿಯನ್ನು ತಿರುಗಿಸಿ ಮೊಮೆಂಟ್‌ನ ದಿಕ್ಕನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅನುರಣನ RF ಕ್ಷೇತ್ರವು ಸ್ಪಿನ್ ಸ್ಥಿತಿಯನ್ನು ತಿರುಗಿಸಿ ಮೊಮೆಂಟ್‌ನ ದಿಕ್ಕನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -237,15 +237,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/kn_kannada/c02_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_04"
                                    },
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
                                        "text":  "ಈಗ 3D ಗ್ರಿಡ್ ಅನ್ನು ಜಲಜನಕ ಸ್ಪಿನ್‌ಗಳ ಸಣ್ಣ ಮಾದರಿಗಳಿಂದ ತುಂಬಿಸಿ.",
-                                       "generic":  "",
+                                       "generic":  "ಈಗ 3D ಗ್ರಿಡ್ ಅನ್ನು ಜಲಜನಕ ಸ್ಪಿನ್‌ಗಳ ಸಣ್ಣ ಮಾದರಿಗಳಿಂದ ತುಂಬಿಸಿ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -253,15 +253,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/kn_kannada/c02_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_05"
                                    },
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
                                        "text":  "ಪ್ರತಿಯೊಂದು ಮಾದರಿಯು ಅದೇ ಕ್ಷೇತ್ರ ಮತ್ತು ನಾಡಿಯನ್ನು ನೋಡುವುದರಿಂದ ಒಟ್ಟಿಗೆ ಟಿಪ್ ಆಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿಯೊಂದು ಮಾದರಿಯು ಅದೇ ಕ್ಷೇತ್ರ ಮತ್ತು ನಾಡಿಯನ್ನು ನೋಡುವುದರಿಂದ ಒಟ್ಟಿಗೆ ಟಿಪ್ ಆಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -269,15 +269,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/kn_kannada/c02_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_06"
                                    },
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
                                        "text":  "ಉತ್ತೇಜನದ ನಂತರ, ಉದ್ದುದ್ದವಾದ ಕಾಂತೀಯತೆಯು ಸುತ್ತಮುತ್ತಲಿನ ಅಣುಗಳೊಂದಿಗೆ ಶಕ್ತಿ ವಿನಿಮಯದ ಮೂಲಕ ಚೇತರಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಉತ್ತೇಜನದ ನಂತರ, ಉದ್ದುದ್ದವಾದ ಕಾಂತೀಯತೆಯು ಸುತ್ತಮುತ್ತಲಿನ ಅಣುಗಳೊಂದಿಗೆ ಶಕ್ತಿ ವಿನಿಮಯದ ಮೂಲಕ ಚೇತರಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -285,15 +285,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.9,
                                        "clip":  "Narration/kn_kannada/c02_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_07"
                                    },
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
                                        "text":  "T1 ಕಳೆದುಹೋದ ಉದ್ದುದ್ದವಾದ ಕಾಂತೀಯತೆಯ ಸುಮಾರು 63 ಪ್ರತಿಶತವನ್ನು ಮರಳಿ ಪಡೆಯುವ ಸಮಯವಾಗಿದೆ.",
-                                       "generic":  "",
+                                       "generic":  "T1 ಕಳೆದುಹೋದ ಉದ್ದುದ್ದವಾದ ಕಾಂತೀಯತೆಯ ಸುಮಾರು 63 ಪ್ರತಿಶತವನ್ನು ಮರಳಿ ಪಡೆಯುವ ಸಮಯವಾಗಿದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -301,15 +301,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.95,
                                        "clip":  "Narration/kn_kannada/c02_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_08"
                                    },
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
                                        "text":  "ಅಡ್ಡ ಸುಸಂಬದ್ಧತೆಯೂ ಕ್ಷೀಣಿಸುತ್ತದೆ: T2 ಒಂದು ಸಮಯ ಸ್ಥಿರಾಂಕದ ನಂತರ ಸುಮಾರು 37 ಪ್ರತಿಶತವನ್ನು ಉಳಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅಡ್ಡ ಸುಸಂಬದ್ಧತೆಯೂ ಕ್ಷೀಣಿಸುತ್ತದೆ: T2 ಒಂದು ಸಮಯ ಸ್ಥಿರಾಂಕದ ನಂತರ ಸುಮಾರು 37 ಪ್ರತಿಶತವನ್ನು ಉಳಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -317,15 +317,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.25,
                                        "clip":  "Narration/kn_kannada/c02_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_09"
                                    },
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
                                        "text":  "ಈಗ ಎರಡು ವಸ್ತುಗಳು ವಿಭಿನ್ನ ವಿಶ್ರಾಂತಿ ಸಮಯ ಮತ್ತು ಆವರ್ತನ ಆಫ್‌ಸೆಟ್‌ಗಳನ್ನು ಹೊಂದಿವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈಗ ಎರಡು ವಸ್ತುಗಳು ವಿಭಿನ್ನ ವಿಶ್ರಾಂತಿ ಸಮಯ ಮತ್ತು ಆವರ್ತನ ಆಫ್‌ಸೆಟ್‌ಗಳನ್ನು ಹೊಂದಿವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -333,15 +333,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/kn_kannada/c02_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_10"
                                    },
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
                                        "text":  "ಅಣುಗಳ ಚಲನೆ ಮತ್ತು ಕಾಂತೀಯ ಪರಸ್ಪರ ಕ್ರಿಯೆಗಳು ವಿಶ್ರಾಂತಿಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅಣುಗಳ ಚಲನೆ ಮತ್ತು ಕಾಂತೀಯ ಪರಸ್ಪರ ಕ್ರಿಯೆಗಳು ವಿಶ್ರಾಂತಿಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -349,15 +349,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  9.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  9.4,
                                        "clip":  "Narration/kn_kannada/c02_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_11"
                                    },
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
                                        "text":  "ವಿದ್ಯುತ್ ಪರ್ಮಿಟಿವಿಟಿ RF ಕ್ಷೇತ್ರ ವಿತರಣೆಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ವಿದ್ಯುತ್ ಪರ್ಮಿಟಿವಿಟಿ RF ಕ್ಷೇತ್ರ ವಿತರಣೆಯ ಮೇಲೆ ಪ್ರಭಾವ ಬೀರುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -365,15 +365,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  8.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  8.2,
                                        "clip":  "Narration/kn_kannada/c02_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_12"
                                    },
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
                                        "text":  "RF ಪ್ರಚೋದನೆಯ ಸಮಯದಲ್ಲಿ Gz ಅಕ್ಷದ ಉದ್ದಕ್ಕೂ ಆವರ್ತನ ವ್ಯತ್ಯಾಸವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "RF ಪ್ರಚೋದನೆಯ ಸಮಯದಲ್ಲಿ Gz ಅಕ್ಷದ ಉದ್ದಕ್ಕೂ ಆವರ್ತನ ವ್ಯತ್ಯಾಸವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -381,15 +381,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.775,
                                        "clip":  "Narration/kn_kannada/c02_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_13"
                                    },
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
                                        "text":  "RF ಆವರ್ತನ ಬ್ಯಾಂಡ್ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ; ಹೊರಗಿನ ಸ್ಪಿನ್‌ಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "RF ಆವರ್ತನ ಬ್ಯಾಂಡ್ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ; ಹೊರಗಿನ ಸ್ಪಿನ್‌ಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -397,15 +397,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.0,
                                        "clip":  "Narration/kn_kannada/c02_14",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_14"
                                    },
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
                                        "text":  "ರೀಡೌಟ್ ಸಮಯದಲ್ಲಿ Gx ಪ್ರಚೋದಿತ ಸ್ಲೈಸ್‌ನಲ್ಲಿ X ಉದ್ದಕ್ಕೂ ಆವರ್ತನವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ರೀಡೌಟ್ ಸಮಯದಲ್ಲಿ Gx ಪ್ರಚೋದಿತ ಸ್ಲೈಸ್‌ನಲ್ಲಿ X ಉದ್ದಕ್ಕೂ ಆವರ್ತನವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -413,15 +413,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/kn_kannada/c02_15",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_15"
                                    },
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
                                        "text":  "X ಹಂಚಿಕೊಳ್ಳುವ ಸ್ಥಾನಗಳು ಅದೇ ಆವರ್ತನದಲ್ಲಿ ಕೊಡುಗೆ ನೀಡುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "X ಹಂಚಿಕೊಳ್ಳುವ ಸ್ಥಾನಗಳು ಅದೇ ಆವರ್ತನದಲ್ಲಿ ಕೊಡುಗೆ ನೀಡುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -429,15 +429,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/kn_kannada/c02_16",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_16"
                                    },
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
                                        "text":  "ಸಂಕ್ಷಿಪ್ತ Gy ನಾಡಿಯು ವಿಭಿನ್ನ Y ಸ್ಥಾನಗಳಲ್ಲಿ ವಿಭಿನ್ನ ಹಂತಗಳನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಂಕ್ಷಿಪ್ತ Gy ನಾಡಿಯು ವಿಭಿನ್ನ Y ಸ್ಥಾನಗಳಲ್ಲಿ ವಿಭಿನ್ನ ಹಂತಗಳನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -445,15 +445,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/kn_kannada/c02_17",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_17"
                                    },
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
                                        "text":  "Gy ಮುಗಿದಾಗ ಆವರ್ತನ ಬದಲಾವಣೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ, ಆದರೆ ಸಂಗ್ರಹವಾದ ಹಂತ ವ್ಯತ್ಯಾಸ ಉಳಿಯುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "Gy ಮುಗಿದಾಗ ಆವರ್ತನ ಬದಲಾವಣೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ, ಆದರೆ ಸಂಗ್ರಹವಾದ ಹಂತ ವ್ಯತ್ಯಾಸ ಉಳಿಯುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -461,15 +461,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.475,
                                        "clip":  "Narration/kn_kannada/c02_18",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_18"
                                    },
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
                                        "text":  "ಈ ಎರಡು ಮಾದರಿಗಳನ್ನು ಗಮನಿಸಿ: ಅವು X ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ ಆದರೆ ವಿಭಿನ್ನ Y ಸ್ಥಾನಗಳನ್ನು ಆಕ್ರಮಿಸುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಎರಡು ಮಾದರಿಗಳನ್ನು ಗಮನಿಸಿ: ಅವು X ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ ಆದರೆ ವಿಭಿನ್ನ Y ಸ್ಥಾನಗಳನ್ನು ಆಕ್ರಮಿಸುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -477,15 +477,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.1,
                                        "clip":  "Narration/kn_kannada/c02_19",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_19"
                                    },
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
                                        "text":  "ಅವುಗಳ ಮೊದಲ ಅಳತೆಯು ಎರಡೂ ಕೊಡುಗೆಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ: 0.8 ಪ್ಲಸ್ 0.3 ನೀಡುತ್ತದೆ 1.1.",
-                                       "generic":  "",
+                                       "generic":  "ಅವುಗಳ ಮೊದಲ ಅಳತೆಯು ಎರಡೂ ಕೊಡುಗೆಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ: 0.8 ಪ್ಲಸ್ 0.3 ನೀಡುತ್ತದೆ 1.1.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -493,15 +493,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.525,
                                        "clip":  "Narration/kn_kannada/c02_20",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_20"
                                    },
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
                                        "text":  "ಎರಡನೇ ಹಂತದ ಎನ್‌ಕೋಡಿಂಗ್ ಅವುಗಳ ಸಾಪೇಕ್ಷ ಹಂತವನ್ನು ಅರ್ಧ ತಿರುವು ಮಾಡುತ್ತದೆ; ಅವು ಈಗ ಕಳೆಯಲ್ಪಡುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಎರಡನೇ ಹಂತದ ಎನ್‌ಕೋಡಿಂಗ್ ಅವುಗಳ ಸಾಪೇಕ್ಷ ಹಂತವನ್ನು ಅರ್ಧ ತಿರುವು ಮಾಡುತ್ತದೆ; ಅವು ಈಗ ಕಳೆಯಲ್ಪಡುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -509,15 +509,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.625,
                                        "clip":  "Narration/kn_kannada/c02_21",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_21"
                                    },
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
                                        "text":  "ಆ ಎರಡು ಅಳತೆಗಳನ್ನು ಸಂಯೋಜಿಸುವುದರಿಂದ ಪ್ರತಿಯೊಂದು ಕೊಡುಗೆಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪಡೆಯಬಹುದು.",
-                                       "generic":  "",
+                                       "generic":  "ಆ ಎರಡು ಅಳತೆಗಳನ್ನು ಸಂಯೋಜಿಸುವುದರಿಂದ ಪ್ರತಿಯೊಂದು ಕೊಡುಗೆಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪಡೆಯಬಹುದು.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -525,15 +525,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.7,
                                        "clip":  "Narration/kn_kannada/c02_22",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_22"
                                    },
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
                                        "text":  "ಪ್ರತಿಯೊಂದು K-ಸ್ಪೇಸ್ ಮಾದರಿಯು ಸ್ಲೈಸ್ ಅನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ; ಪೂರ್ಣ ಸೆಟ್ ವೋಕ್ಸೆಲ್ ಮೌಲ್ಯಗಳನ್ನು ಪುನರ್ನಿರ್ಮಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿಯೊಂದು K-ಸ್ಪೇಸ್ ಮಾದರಿಯು ಸ್ಲೈಸ್ ಅನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ; ಪೂರ್ಣ ಸೆಟ್ ವೋಕ್ಸೆಲ್ ಮೌಲ್ಯಗಳನ್ನು ಪುನರ್ನಿರ್ಮಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -541,15 +541,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/kn_kannada/c02_23",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_23"
                                    },
                                    {
                                        "id":  "2.1",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - This small white box marks a block of the hand, five by five by ten millimetres.",
-                                       "generic":  "",
+                                       "text":  "ಈ ಸಣ್ಣ ಬಿಳಿ ಪೆಟ್ಟಿಗೆಯು ಕೈಯ ಒಂದು ಭಾಗವನ್ನು ಸೂಚಿಸುತ್ತದೆ, 5 x 5 x 10 ಮಿಲಿಮೀಟರ್.",
+                                       "generic":  "ಈ ಸಣ್ಣ ಬಿಳಿ ಪೆಟ್ಟಿಗೆಯು ಕೈಯ ಒಂದು ಭಾಗವನ್ನು ಸೂಚಿಸುತ್ತದೆ, 5 x 5 x 10 ಮಿಲಿಮೀಟರ್.",
                                        "refs":  [
                                                     "region"
                                                 ],
@@ -557,15 +557,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/kn_kannada/c02_24",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_24"
                                    },
                                    {
                                        "id":  "2.2",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Here that hand sample fills the grid; Sync can match its orientation to the scanner.",
-                                       "generic":  "",
+                                       "text":  "ಇಲ್ಲಿ ಆ ಮಾದರಿಯು ಗ್ರಿಡ್ ಅನ್ನು ತುಂಬುತ್ತದೆ; Sync ಮೂಲಕ ಸ್ಕ್ಯಾನರ್‌ಗೆ ಹೊಂದಿಸಬಹುದು.",
+                                       "generic":  "ಇಲ್ಲಿ ಆ ಮಾದರಿಯು ಗ್ರಿಡ್ ಅನ್ನು ತುಂಬುತ್ತದೆ; Sync ಮೂಲಕ ಸ್ಕ್ಯಾನರ್‌ಗೆ ಹೊಂದಿಸಬಹುದು.",
                                        "refs":  [
                                                     "cube"
                                                 ],
@@ -573,15 +573,15 @@
 
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/kn_kannada/c02_25",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_25"
                                    },
                                    {
                                        "id":  "2.3",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Use Sync to match the hand\u0027s orientation, or unlock it and turn the tissue independently.",
-                                       "generic":  "",
+                                       "text":  "ಕೈಯ ದೃಷ್ಟಿಕೋನವನ್ನು ಹೊಂದಿಸಲು Sync ಬಳಸಿ, ಅಥವಾ ಅಂಗಾಂಶವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ತಿರುಗಿಸಿ.",
+                                       "generic":  "ಕೈಯ ದೃಷ್ಟಿಕೋನವನ್ನು ಹೊಂದಿಸಲು Sync ಬಳಸಿ, ಅಥವಾ ಅಂಗಾಂಶವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ತಿರುಗಿಸಿ.",
                                        "refs":  [
                                                     "cube",
                                                     "scanner"
@@ -590,15 +590,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/kn_kannada/c02_26",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_26"
                                    },
                                    {
                                        "id":  "2.4",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - This three-dimensional grid has six by six by eight sampled tissue moments.",
-                                       "generic":  "",
+                                       "text":  "ಈ 3D ಗ್ರಿಡ್ 6 x 6 x 8 ಮಾದರಿ ಅಂಗಾಂಶ ಮೊಮೆಂಟ್‌ಗಳನ್ನು ಹೊಂದಿದೆ.",
+                                       "generic":  "ಈ 3D ಗ್ರಿಡ್ 6 x 6 x 8 ಮಾದರಿ ಅಂಗಾಂಶ ಮೊಮೆಂಟ್‌ಗಳನ್ನು ಹೊಂದಿದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -606,15 +606,15 @@
 
                                                },
                                        "dur":  5.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.275,
                                        "clip":  "Narration/kn_kannada/c02_27",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_27"
                                    },
                                    {
                                        "id":  "2.5",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Each arrow initially shows the net magnetization of a small tissue sample.",
-                                       "generic":  "",
+                                       "text":  "ಪ್ರತಿಯೊಂದು ಬಾಣವು ಆರಂಭದಲ್ಲಿ ಅಂಗಾಂಶ ಮಾದರಿಯ ನಿವ್ವಳ ಕಾಂತೀಯತೆಯನ್ನು ತೋರಿಸುತ್ತದೆ.",
+                                       "generic":  "ಪ್ರತಿಯೊಂದು ಬಾಣವು ಆರಂಭದಲ್ಲಿ ಅಂಗಾಂಶ ಮಾದರಿಯ ನಿವ್ವಳ ಕಾಂತೀಯತೆಯನ್ನು ತೋರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -622,15 +622,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/kn_kannada/c02_28",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_28"
                                    },
                                    {
                                        "id":  "2.6",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - The M control switches between net magnetization and an illustrative microscopic moment.",
-                                       "generic":  "",
+                                       "text":  "M ಕಂಟ್ರೋಲ್ ನಿವ್ವಳ ಕಾಂತೀಯತೆ ಮತ್ತು ಸೂಕ್ಷ್ಮದರ್ಶಕ ಮೊಮೆಂಟ್ ನಡುವೆ ಬದಲಾಯಿಸುತ್ತದೆ.",
+                                       "generic":  "M ಕಂಟ್ರೋಲ್ ನಿವ್ವಳ ಕಾಂತೀಯತೆ ಮತ್ತು ಸೂಕ್ಷ್ಮದರ್ಶಕ ಮೊಮೆಂಟ್ ನಡುವೆ ಬದಲಾಯಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -638,15 +638,15 @@
 
                                                },
                                        "dur":  6.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.225,
                                        "clip":  "Narration/kn_kannada/c02_29",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_29"
                                    },
                                    {
                                        "id":  "2.7",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - The Phase control colours the moments by their transverse phase.",
-                                       "generic":  "",
+                                       "text":  "Phase ಕಂಟ್ರೋಲ್ ಮೊಮೆಂಟ್‌ಗಳನ್ನು ಅವುಗಳ ಅಡ್ಡ ಹಂತದ ಆಧಾರದ ಮೇಲೆ ಬಣ್ಣ ಮಾಡುತ್ತದೆ.",
+                                       "generic":  "Phase ಕಂಟ್ರೋಲ್ ಮೊಮೆಂಟ್‌ಗಳನ್ನು ಅವುಗಳ ಅಡ್ಡ ಹಂತದ ಆಧಾರದ ಮೇಲೆ ಬಣ್ಣ ಮಾಡುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -654,15 +654,15 @@
 
                                                },
                                        "dur":  4.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.15,
                                        "clip":  "Narration/kn_kannada/c02_30",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_30"
                                    },
                                    {
                                        "id":  "2.8",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - The arrows change direction and length as the sample\u0027s magnetization changes.",
-                                       "generic":  "",
+                                       "text":  "ಮಾದರಿಯ ಕಾಂತೀಯತೆ ಬದಲಾದಂತೆ ಬಾಣಗಳು ದಿಕ್ಕು ಮತ್ತು ಉದ್ದವನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.",
+                                       "generic":  "ಮಾದರಿಯ ಕಾಂತೀಯತೆ ಬದಲಾದಂತೆ ಬಾಣಗಳು ದಿಕ್ಕು ಮತ್ತು ಉದ್ದವನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -670,15 +670,15 @@
 
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/kn_kannada/c02_31",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_31"
                                    },
                                    {
                                        "id":  "2.9",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - Select a moment to follow that sample in the enlarged views.",
-                                       "generic":  "",
+                                       "text":  "ದೊಡ್ಡ ನೋಟದಲ್ಲಿ ಆ ಮಾದರಿಯನ್ನು ಅನುಸರಿಸಲು ಒಂದು ಮೊಮೆಂಟ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+                                       "generic":  "ದೊಡ್ಡ ನೋಟದಲ್ಲಿ ಆ ಮಾದರಿಯನ್ನು ಅನುಸರಿಸಲು ಒಂದು ಮೊಮೆಂಟ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
                                        "refs":  [
                                                     "closeup"
                                                 ],
@@ -686,15 +686,15 @@
 
                                                },
                                        "dur":  4.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.025,
                                        "clip":  "Narration/kn_kannada/c02_32",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_32"
                                    },
                                    {
                                        "id":  "2.10",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - This circle carries the colours: each colour is one direction across the field.",
-                                       "generic":  "",
+                                       "text":  "ಈ ವೃತ್ತವು ಬಣ್ಣಗಳನ್ನು ಹೊಂದಿದೆ: ಪ್ರತಿ ಬಣ್ಣವು ಕ್ಷೇತ್ರದ ಅಡ್ಡಲಾಗಿ ಒಂದು ದಿಕ್ಕಾಗಿದೆ.",
+                                       "generic":  "ಈ ವೃತ್ತವು ಬಣ್ಣಗಳನ್ನು ಹೊಂದಿದೆ: ಪ್ರತಿ ಬಣ್ಣವು ಕ್ಷೇತ್ರದ ಅಡ್ಡಲಾಗಿ ಒಂದು ದಿಕ್ಕಾಗಿದೆ.",
                                        "refs":  [
                                                     "closeup.rot"
                                                 ],
@@ -702,15 +702,15 @@
 
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/kn_kannada/c02_33",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_33"
                                    },
                                    {
                                        "id":  "2.11",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - This plot will show each coil\u0027s current against time: the pulse sequence.",
-                                       "generic":  "",
+                                       "text":  "ಈ ಪ್ಲಾಟ್ ಪ್ರತಿ ಸುರುಳಿಯ ಪ್ರವಾಹವನ್ನು ಸಮಯದ ವಿರುದ್ಧ ತೋರಿಸುತ್ತದೆ: ಪಲ್ಸ್ ಸೀಕ್ವೆನ್ಸ್.",
+                                       "generic":  "ಈ ಪ್ಲಾಟ್ ಪ್ರತಿ ಸುರುಳಿಯ ಪ್ರವಾಹವನ್ನು ಸಮಯದ ವಿರುದ್ಧ ತೋರಿಸುತ್ತದೆ: ಪಲ್ಸ್ ಸೀಕ್ವೆನ್ಸ್.",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -718,15 +718,15 @@
 
                                                },
                                        "dur":  4.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.6,
                                        "clip":  "Narration/kn_kannada/c02_34",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_34"
                                    },
                                    {
                                        "id":  "2.12",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - This plot will show the signal measured by the receive loop.",
-                                       "generic":  "",
+                                       "text":  "ಈ ಪ್ಲಾಟ್ ರಿಸೀವರ್ ಲೂಪ್‌ನಿಂದ ಅಳೆಯಲಾದ ಸಿಗ್ನಲ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+                                       "generic":  "ಈ ಪ್ಲಾಟ್ ರಿಸೀವರ್ ಲೂಪ್‌ನಿಂದ ಅಳೆಯಲಾದ ಸಿಗ್ನಲ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "coil.rx"
@@ -735,15 +735,15 @@
 
                                                },
                                        "dur":  3.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.975,
                                        "clip":  "Narration/kn_kannada/c02_35",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_35"
                                    },
                                    {
                                        "id":  "2.13",
                                        "demo":  "",
-                                       "text":  "[KN - Kannada] Spin mathu Sthalika Encoding - And here the measurements will collect and become an image.",
-                                       "generic":  "",
+                                       "text":  "ಮತ್ತು ಇಲ್ಲಿ ಅಳತೆಗಳು ಸಂಗ್ರಹವಾಗಿ ಚಿತ್ರವಾಗಿ ಮಾರ್ಪಡುತ್ತವೆ.",
+                                       "generic":  "ಮತ್ತು ಇಲ್ಲಿ ಅಳತೆಗಳು ಸಂಗ್ರಹವಾಗಿ ಚಿತ್ರವಾಗಿ ಮಾರ್ಪಡುತ್ತವೆ.",
                                        "refs":  [
                                                     "kspace",
                                                     "image"
@@ -752,9 +752,9 @@
 
                                                },
                                        "dur":  3.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.65,
                                        "clip":  "Narration/kn_kannada/c02_36",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c02_36"
                                    }
                                ]
                   },
@@ -767,7 +767,7 @@
                                        "id":  "3.1",
                                        "demo":  "",
                                        "text":  "ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪ್ರೋಟಾನ್‌ಗಳು 42.6 ಮೆಗಾಹರ್ಟ್ಜ್‌ನಲ್ಲಿ ಪರಿಭ್ರಮಿಸುತ್ತವೆ: ಇದು ಲಾರ್ಮರ್ ಆವರ್ತನ.",
-                                       "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
+                                       "generic":  "ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪ್ರೋಟಾನ್‌ಗಳು 42.6 ಮೆಗಾಹರ್ಟ್ಜ್‌ನಲ್ಲಿ ಪರಿಭ್ರಮಿಸುತ್ತವೆ: ಇದು ಲಾರ್ಮರ್ ಆವರ್ತನ.",
                                        "refs":  [
                                                     "closeup.lab",
                                                     "spins.all"
@@ -780,15 +780,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.275,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/kn_kannada/c03_01",
-                                       "clipGeneric":  "Narration/am_michael/c03_01g"
+                                       "clipGeneric":  "Narration/kn_kannada/c03_01"
                                    },
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
                                        "text":  "ಅವುಗಳ ತಿರುಗುವಿಕೆಯನ್ನು ಇಲ್ಲಿ ನಿಧಾನಗೊಳಿಸಲಾಗಿದೆ, ಪ್ರತಿ ಎರಡು ಸೆಕೆಂಡಿಗೆ ಒಂದು ತಿರುವು.",
-                                       "generic":  "",
+                                       "generic":  "ಅವುಗಳ ತಿರುಗುವಿಕೆಯನ್ನು ಇಲ್ಲಿ ನಿಧಾನಗೊಳಿಸಲಾಗಿದೆ, ಪ್ರತಿ ಎರಡು ಸೆಕೆಂಡಿಗೆ ಒಂದು ತಿರುವು.",
                                        "refs":  [
                                                     "closeup.lab"
                                                 ],
@@ -796,15 +796,15 @@
 
                                                },
                                        "dur":  4.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.55,
                                        "clip":  "Narration/kn_kannada/c03_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c03_02"
                                    },
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
                                        "text":  "ಈಗ RF ಕಾಯಿಲ್ ಅದೇ ಆವರ್ತನದಲ್ಲಿ ತಿರುಗುವ ದುರ್ಬಲ B1 ಕ್ಷೇತ್ರವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈಗ RF ಕಾಯಿಲ್ ಅದೇ ಆವರ್ತನದಲ್ಲಿ ತಿರುಗುವ ದುರ್ಬಲ B1 ಕ್ಷೇತ್ರವನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "field.b1",
                                                     "coil.rf"
@@ -817,15 +817,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/kn_kannada/c03_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c03_03"
                                    },
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
                                        "text":  "ಈ ಹವಳ ಬಣ್ಣದ ಬಾಣಗಳು ಇಡೀ ಕಾಯಿಲ್ ತುಂಬಿದ B1 ಕ್ಷೇತ್ರವನ್ನು ತೋರಿಸುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಹವಳ ಬಣ್ಣದ ಬಾಣಗಳು ಇಡೀ ಕಾಯಿಲ್ ತುಂಬಿದ B1 ಕ್ಷೇತ್ರವನ್ನು ತೋರಿಸುತ್ತವೆ.",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -837,15 +837,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  3.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.525,
                                        "clip":  "Narration/kn_kannada/c03_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c03_04"
                                    },
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
                                        "text":  "ಎರಡನೇ ನೋಟವು ಆ ಕ್ಷೇತ್ರದೊಂದಿಗೆ ತಿರುಗುತ್ತದೆ ಮತ್ತು ಸಮಯವು 10,000 ಪಟ್ಟು ನಿಧಾನವಾಗಿರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಎರಡನೇ ನೋಟವು ಆ ಕ್ಷೇತ್ರದೊಂದಿಗೆ ತಿರುಗುತ್ತದೆ ಮತ್ತು ಸಮಯವು 10,000 ಪಟ್ಟು ನಿಧಾನವಾಗಿರುತ್ತದೆ.",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -854,15 +854,15 @@
 
                                                },
                                        "dur":  5.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.25,
                                        "clip":  "Narration/kn_kannada/c03_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c03_05"
                                    },
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
                                        "text":  "ಅನುರಣನದ ಬಳಿ, ತಿರುಗುವ ಪ್ರೇರಣೆಯು ಅಂಗಾಂಶದ ನಿವ್ವಳ ಕಾಂತೀಯತೆಯನ್ನು ಸ್ಥಿರವಾಗಿ ತಿರುಗಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅನುರಣನದ ಬಳಿ, ತಿರುಗುವ ಪ್ರೇರಣೆಯು ಅಂಗಾಂಶದ ನಿವ್ವಳ ಕಾಂತೀಯತೆಯನ್ನು ಸ್ಥಿರವಾಗಿ ತಿರುಗಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -874,15 +874,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/kn_kannada/c03_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c03_06"
                                    },
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
                                        "text":  "ಈ ಕ್ಷೇತ್ರವು ಮುಖ್ಯ ಕಾಂತಕ್ಕಿಂತ 85,000 ಪಟ್ಟು ದುರ್ಬಲವಾಗಿದ್ದರೂ ತಿರುವು ಸಂಗ್ರಹವಾಗುತ್ತದೆ.",
-                                       "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
+                                       "generic":  "ಈ ಕ್ಷೇತ್ರವು ಮುಖ್ಯ ಕಾಂತಕ್ಕಿಂತ 85,000 ಪಟ್ಟು ದುರ್ಬಲವಾಗಿದ್ದರೂ ತಿರುವು ಸಂಗ್ರಹವಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -895,15 +895,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  4.4,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/kn_kannada/c03_07",
-                                       "clipGeneric":  "Narration/am_michael/c03_07g"
+                                       "clipGeneric":  "Narration/kn_kannada/c03_07"
                                    },
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
                                        "text":  "ಉತ್ತೇಜಿತ ಅಂಗಾಂಶದಾದ್ಯಂತ ಹೊಂದಾಣಿಕೆಯ ಹಂತಗಳೊಂದಿಗೆ ಅಡ್ಡ ಕಾಂತೀಯತೆಯು ಈಗ ಪ್ರಬಲವಾಗಿದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಉತ್ತೇಜಿತ ಅಂಗಾಂಶದಾದ್ಯಂತ ಹೊಂದಾಣಿಕೆಯ ಹಂತಗಳೊಂದಿಗೆ ಅಡ್ಡ ಕಾಂತೀಯತೆಯು ಈಗ ಪ್ರಬಲವಾಗಿದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -915,9 +915,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/kn_kannada/c03_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c03_08"
                                    }
                                ]
                   },
@@ -930,7 +930,7 @@
                                        "id":  "4.1",
                                        "demo":  "",
                                        "text":  "ಸ್ಕ್ಯಾನರ್‌ನಲ್ಲಿ, ತಿರುಗಿದ ಪ್ರೋಟಾನ್‌ಗಳು ಸೆಕೆಂಡಿಗೆ 42.6 ಮಿಲಿಯನ್ ಬಾರಿ ಸುತ್ತುತ್ತವೆ.",
-                                       "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
+                                       "generic":  "ಸ್ಕ್ಯಾನರ್‌ನಲ್ಲಿ, ತಿರುಗಿದ ಪ್ರೋಟಾನ್‌ಗಳು ಸೆಕೆಂಡಿಗೆ 42.6 ಮಿಲಿಯನ್ ಬಾರಿ ಸುತ್ತುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -942,15 +942,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  4.675,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/kn_kannada/c04_01",
-                                       "clipGeneric":  "Narration/am_michael/c04_01g"
+                                       "clipGeneric":  "Narration/kn_kannada/c04_01"
                                    },
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
                                        "text":  "ಬದಲಾಗುವ ಕಾಂತೀಯ ಹರಿವು ರಿಸೀವರ್ ಲೂಪ್‌ನಲ್ಲಿ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಪ್ರೇರೇಪಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಬದಲಾಗುವ ಕಾಂತೀಯ ಹರಿವು ರಿಸೀವರ್ ಲೂಪ್‌ನಲ್ಲಿ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಪ್ರೇರೇಪಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.rx"
                                                 ],
@@ -962,15 +962,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  4.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.65,
                                        "clip":  "Narration/kn_kannada/c04_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_02"
                                    },
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
                                        "text":  "ರಿಸೀವರ್ ಆ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಸೆಕೆಂಡಿಗೆ 122.88 ಮಿಲಿಯನ್ ಬಾರಿ ನೇರವಾಗಿ ಮಾದರಿ ಮಾಡುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ರಿಸೀವರ್ ಆ ವೋಲ್ಟೇಜ್ ಅನ್ನು ಸೆಕೆಂಡಿಗೆ 122.88 ಮಿಲಿಯನ್ ಬಾರಿ ನೇರವಾಗಿ ಮಾದರಿ ಮಾಡುತ್ತದೆ.",
                                        "refs":  [
                                                     "rx.adc"
                                                 ],
@@ -982,15 +982,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.85,
                                        "clip":  "Narration/kn_kannada/c04_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_03"
                                    },
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
                                        "text":  "ಇದು ಪ್ರತಿ ಮಾದರಿಯನ್ನು RF ಆವರ್ತನದಲ್ಲಿ ಕೊಸೈನ್ ಮತ್ತು ಸೈನ್‌ಗಳಿಂದ ಗುಣಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಇದು ಪ್ರತಿ ಮಾದರಿಯನ್ನು RF ಆವರ್ತನದಲ್ಲಿ ಕೊಸೈನ್ ಮತ್ತು ಸೈನ್‌ಗಳಿಂದ ಗುಣಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "rx.mix"
                                                 ],
@@ -998,15 +998,15 @@
 
                                                },
                                        "dur":  5.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.3,
                                        "clip":  "Narration/kn_kannada/c04_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_04"
                                    },
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
                                        "text":  "ಫಿಲ್ಟರ್‌ಗಳು ನಿಧಾನ ಭಾಗವನ್ನು ಉಳಿಸುತ್ತವೆ: ಸೆಕೆಂಡಿಗೆ 32 ಸಾವಿರ ಸಂಖ್ಯೆಯ ಜೋಡಿಗಳು.",
-                                       "generic":  "",
+                                       "generic":  "ಫಿಲ್ಟರ್‌ಗಳು ನಿಧಾನ ಭಾಗವನ್ನು ಉಳಿಸುತ್ತವೆ: ಸೆಕೆಂಡಿಗೆ 32 ಸಾವಿರ ಸಂಖ್ಯೆಯ ಜೋಡಿಗಳು.",
                                        "refs":  [
                                                     "rx.filter"
                                                 ],
@@ -1014,15 +1014,15 @@
 
                                                },
                                        "dur":  4.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.9,
                                        "clip":  "Narration/kn_kannada/c04_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_05"
                                    },
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಜೋಡಿಯು I ಮತ್ತು Q ಬಾಣವಾಗಿದೆ: ಕಾಯಿಲ್ ನೋಡುವಂತೆ ತಿರುಗಿದ ಕಾಂತೀಯತೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಜೋಡಿಯು I ಮತ್ತು Q ಬಾಣವಾಗಿದೆ: ಕಾಯಿಲ್ ನೋಡುವಂತೆ ತಿರುಗಿದ ಕಾಂತೀಯತೆ.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1030,15 +1030,15 @@
 
                                                },
                                        "dur":  5.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.5,
                                        "clip":  "Narration/kn_kannada/c04_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_06"
                                    },
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
                                        "text":  "ಅದರ ಬಣ್ಣವು ಅದರ ಹಂತವಾಗಿದೆ, ಪ್ರೋಟಾನ್‌ಗಳಂತೆಯೇ ಅದೇ ಬಣ್ಣಗಳು.",
-                                       "generic":  "",
+                                       "generic":  "ಅದರ ಬಣ್ಣವು ಅದರ ಹಂತವಾಗಿದೆ, ಪ್ರೋಟಾನ್‌ಗಳಂತೆಯೇ ಅದೇ ಬಣ್ಣಗಳು.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1046,15 +1046,15 @@
 
                                                },
                                        "dur":  4.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.3,
                                        "clip":  "Narration/kn_kannada/c04_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_07"
                                    },
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
                                        "text":  "ಈಗ ಸಮಯವು ನೂರು ಪಟ್ಟು ವೇಗವಾಗಿ ಚಲಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈಗ ಸಮಯವು ನೂರು ಪಟ್ಟು ವೇಗವಾಗಿ ಚಲಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1066,15 +1066,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/kn_kannada/c04_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_08"
                                    },
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಜೋಡಿಯು ಸಿಗ್ನಲ್ ಪ್ಲಾಟ್‌ನಲ್ಲಿ ಸಮಯದ ವಿರುದ್ಧ ಎಳೆಯಲಾದ ರೇಖೆಯನ್ನು ಸೇರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಜೋಡಿಯು ಸಿಗ್ನಲ್ ಪ್ಲಾಟ್‌ನಲ್ಲಿ ಸಮಯದ ವಿರುದ್ಧ ಎಳೆಯಲಾದ ರೇಖೆಯನ್ನು ಸೇರುತ್ತದೆ.",
                                        "refs":  [
                                                     "signal.trace"
                                                 ],
@@ -1086,15 +1086,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/kn_kannada/c04_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_09"
                                    },
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
                                        "text":  "ಸಿಗ್ನಲ್ ಕುಗ್ಗುತ್ತದೆ: ಕೈಯಾದ್ಯಂತ ಕಾಂತಕ್ಷೇತ್ರವು ಸ್ವಲ್ಪ ಬದಲಾಗುವುದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ಚದುರುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಿಗ್ನಲ್ ಕುಗ್ಗುತ್ತದೆ: ಕೈಯಾದ್ಯಂತ ಕಾಂತಕ್ಷೇತ್ರವು ಸ್ವಲ್ಪ ಬದಲಾಗುವುದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ಚದುರುತ್ತವೆ.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "hand.glow"
@@ -1107,15 +1107,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.35,
                                        "clip":  "Narration/kn_kannada/c04_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_10"
                                    },
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಪ್ರೋಟಾನ್‌ನ ಅಡ್ಡ ಘಟಕವು ಮರೆಯಾಗುತ್ತದೆ ಮತ್ತು ಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಮರುಜೋಡಣೆಯಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಪ್ರೋಟಾನ್‌ನ ಅಡ್ಡ ಘಟಕವು ಮರೆಯಾಗುತ್ತದೆ ಮತ್ತು ಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಮರುಜೋಡಣೆಯಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1127,15 +1127,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.8,
                                        "clip":  "Narration/kn_kannada/c04_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_11"
                                    },
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
                                        "text":  "ಸ್ನಾಯುವಿನ ಅಡ್ಡ ಘಟಕವು ಹತ್ತಾರು ಮಿಲಿಸೆಕೆಂಡುಗಳಲ್ಲಿ ಮರೆಯಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸ್ನಾಯುವಿನ ಅಡ್ಡ ಘಟಕವು ಹತ್ತಾರು ಮಿಲಿಸೆಕೆಂಡುಗಳಲ್ಲಿ ಮರೆಯಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.kind:muscle"
                                                 ],
@@ -1147,15 +1147,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/kn_kannada/c04_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_12"
                                    },
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
                                        "text":  "ಕೊಬ್ಬಿನ ಸಿಗ್ನಲ್ ನಿಧಾನವಾಗಿ ಮರೆಯಾಗುತ್ತದೆ ಮತ್ತು ಅವು ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ತಿರುಗುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕೊಬ್ಬಿನ ಸಿಗ್ನಲ್ ನಿಧಾನವಾಗಿ ಮರೆಯಾಗುತ್ತದೆ ಮತ್ತು ಅವು ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ತಿರುಗುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.kind:fat"
                                                 ],
@@ -1167,9 +1167,9 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/kn_kannada/c04_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c04_13"
                                    }
                                ]
                   },
@@ -1182,7 +1182,7 @@
                                        "id":  "5.1",
                                        "demo":  "",
                                        "text":  "ವಿರಾಮದ ನಂತರ ಪ್ರೋಟಾನ್‌ಗಳು ಮತ್ತೆ ಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಬರುತ್ತವೆ ಮತ್ತು ಮತ್ತೆ ಟಿಪ್ ಆಗುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ವಿರಾಮದ ನಂತರ ಪ್ರೋಟಾನ್‌ಗಳು ಮತ್ತೆ ಕ್ಷೇತ್ರದ ಉದ್ದಕ್ಕೂ ಬರುತ್ತವೆ ಮತ್ತು ಮತ್ತೆ ಟಿಪ್ ಆಗುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1190,15 +1190,15 @@
                                                    "cut":  "hard2.rf.end"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/kn_kannada/c05_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_01"
                                    },
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
                                        "text":  "ಇವು ನೇರಳೆ ಬಣ್ಣದ Z ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು.",
-                                       "generic":  "",
+                                       "generic":  "ಇವು ನೇರಳೆ ಬಣ್ಣದ Z ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1206,15 +1206,15 @@
 
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/kn_kannada/c05_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_02"
                                    },
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
                                        "text":  "ಅವುಗಳ ವಿದ್ಯುತ್ ಪ್ರವಾಹವು ಪಲ್ಸ್ ಸೀಕ್ವೆನ್ಸ್‌ನ Gz ಸಾಲಿನಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅವುಗಳ ವಿದ್ಯುತ್ ಪ್ರವಾಹವು ಪಲ್ಸ್ ಸೀಕ್ವೆನ್ಸ್‌ನ Gz ಸಾಲಿನಲ್ಲಿ ಗೋಚರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -1222,15 +1222,15 @@
 
                                                },
                                        "dur":  4.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.05,
                                        "clip":  "Narration/kn_kannada/c05_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_03"
                                    },
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
                                        "text":  "ಇದು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಕ್ಷೇತ್ರವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ: ರೇಖೆಗಳು ಬಲವಾಗಿರುವಲ್ಲಿ ಪ್ರಕಾಶಮಾನವಾಗುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಇದು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಕ್ಷೇತ್ರವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ: ರೇಖೆಗಳು ಬಲವಾಗಿರುವಲ್ಲಿ ಪ್ರಕಾಶಮಾನವಾಗುತ್ತವೆ.",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -1242,15 +1242,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.05,
                                        "clip":  "Narration/kn_kannada/c05_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_04"
                                    },
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
                                        "text":  "ಬ್ಲಾಕ್‌ನಲ್ಲಿ, ಈ ನೇರಳೆ ಬಾಣವು Z ಉದ್ದಕ್ಕೂ ಕ್ಷೇತ್ರ ಏರುತ್ತಿರುವುದನ್ನು ತೋರಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಬ್ಲಾಕ್‌ನಲ್ಲಿ, ಈ ನೇರಳೆ ಬಾಣವು Z ಉದ್ದಕ್ಕೂ ಕ್ಷೇತ್ರ ಏರುತ್ತಿರುವುದನ್ನು ತೋರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "cube.field"
                                                 ],
@@ -1262,15 +1262,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/kn_kannada/c05_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_05"
                                    },
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಸಮತಲವು ತನ್ನದೇ ಆವರ್ತನದಲ್ಲಿ ಪರಿಭ್ರಮಿಸುವುದರಿಂದ ಬಣ್ಣಗಳು Z ಉದ್ದಕ್ಕೂ ತಿರುಚಿಕೊಳ್ಳುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಸಮತಲವು ತನ್ನದೇ ಆವರ್ತನದಲ್ಲಿ ಪರಿಭ್ರಮಿಸುವುದರಿಂದ ಬಣ್ಣಗಳು Z ಉದ್ದಕ್ಕೂ ತಿರುಚಿಕೊಳ್ಳುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1282,15 +1282,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/kn_kannada/c05_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_06"
                                    },
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
                                        "text":  "ವಿದ್ಯುತ್ ನಿಂತಾಗ, ಪ್ರತಿ ಸಮತಲವು ಮತ್ತೆ ಒಂದೇ ಆವರ್ತನವನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ವಿದ್ಯುತ್ ನಿಂತಾಗ, ಪ್ರತಿ ಸಮತಲವು ಮತ್ತೆ ಒಂದೇ ಆವರ್ತನವನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1302,15 +1302,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.625,
                                        "clip":  "Narration/kn_kannada/c05_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_07"
                                    },
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
                                        "text":  "ಹಂತಗಳು ಹರಡಿಕೊಂಡಿರುವುದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ರದ್ದಾಗುತ್ತವೆ: ಸಿಗ್ನಲ್ ಕಣ್ಮರೆಯಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಹಂತಗಳು ಹರಡಿಕೊಂಡಿರುವುದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ರದ್ದಾಗುತ್ತವೆ: ಸಿಗ್ನಲ್ ಕಣ್ಮರೆಯಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1318,15 +1318,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/kn_kannada/c05_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_08"
                                    },
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
                                        "text":  "ಪ್ರವಾಹವನ್ನು ಹಿಮ್ಮುಖಗೊಳಿಸುವುದರಿಂದ ತಿರುಚು ಬಿಚ್ಚಿಕೊಳ್ಳುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರವಾಹವನ್ನು ಹಿಮ್ಮುಖಗೊಳಿಸುವುದರಿಂದ ತಿರುಚು ಬಿಚ್ಚಿಕೊಳ್ಳುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1338,15 +1338,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/kn_kannada/c05_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_09"
                                    },
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
                                        "text":  "ಬಣ್ಣಗಳು ಮತ್ತೆ ಸಾಲಾಗಿ ನಿಲ್ಲುತ್ತವೆ ಮತ್ತು ಸಿಗ್ನಲ್ ಮರಳುತ್ತದೆ: ಇದು ಎಕೋ (Echo).",
-                                       "generic":  "",
+                                       "generic":  "ಬಣ್ಣಗಳು ಮತ್ತೆ ಸಾಲಾಗಿ ನಿಲ್ಲುತ್ತವೆ ಮತ್ತು ಸಿಗ್ನಲ್ ಮರಳುತ್ತದೆ: ಇದು ಎಕೋ (Echo).",
                                        "refs":  [
                                                     "signal",
                                                     "spins.all"
@@ -1355,9 +1355,9 @@
 
                                                },
                                        "dur":  4.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.175,
                                        "clip":  "Narration/kn_kannada/c05_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c05_10"
                                    }
                                ]
                   },
@@ -1370,7 +1370,7 @@
                                        "id":  "6.1",
                                        "demo":  "",
                                        "text":  "ಮತ್ತೊಂದು ವಿರಾಮದ ನಂತರ, Z ಸುರುಳಿಗಳು ಮತ್ತೆ ಪ್ರವಾಹವನ್ನು ಒಯ್ಯುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಮತ್ತೊಂದು ವಿರಾಮದ ನಂತರ, Z ಸುರುಳಿಗಳು ಮತ್ತೆ ಪ್ರವಾಹವನ್ನು ಒಯ್ಯುತ್ತವೆ.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1378,15 +1378,15 @@
                                                    "cut":  "s0.r0.ssup.end"
                                                },
                                        "dur":  3.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.9,
                                        "clip":  "Narration/kn_kannada/c06_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_01"
                                    },
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಸಮತಲದ ಆವರ್ತನವು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಸ್ಥಿರವಾಗಿ ಏರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಸಮತಲದ ಆವರ್ತನವು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಸ್ಥಿರವಾಗಿ ಏರುತ್ತದೆ.",
                                        "refs":  [
                                                     "field.b",
                                                     "cube.field"
@@ -1395,15 +1395,15 @@
 
                                                },
                                        "dur":  4.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.125,
                                        "clip":  "Narration/kn_kannada/c06_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_02"
                                    },
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
                                        "text":  "Z ಗ್ರೇಡಿಯಂಟ್ ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಈ ನಾಡಿಯು ಮಧ್ಯದ ಸಮತಲವನ್ನು ಗುರಿಯಾಗಿಸುತ್ತದೆ.",
-                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
+                                       "generic":  "Z ಗ್ರೇಡಿಯಂಟ್ ಸಕ್ರಿಯವಾಗಿದ್ದಾಗ ಈ ನಾಡಿಯು ಮಧ್ಯದ ಸಮತಲವನ್ನು ಗುರಿಯಾಗಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1416,15 +1416,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  5.4,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/kn_kannada/c06_03",
-                                       "clipGeneric":  "Narration/am_michael/c06_03g"
+                                       "clipGeneric":  "Narration/kn_kannada/c06_03"
                                    },
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
                                        "text":  "ಅದರ ಕ್ಷೇತ್ರವು ಇಡೀ ಪರಿಮಾಣವನ್ನು ಏಕಕಾಲದಲ್ಲಿ ತಲುಪುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅದರ ಕ್ಷೇತ್ರವು ಇಡೀ ಪರಿಮಾಣವನ್ನು ಏಕಕಾಲದಲ್ಲಿ ತಲುಪುತ್ತದೆ.",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -1436,15 +1436,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.1,
                                        "clip":  "Narration/kn_kannada/c06_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_04"
                                    },
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
                                        "text":  "1500 ಹರ್ಟ್ಜ್ ಬ್ಯಾಂಡ್‌ನಲ್ಲಿರುವ ಪ್ರೋಟಾನ್‌ಗಳು ಮಾತ್ರ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ ಮತ್ತು ತಿರುಗುತ್ತವೆ.",
-                                       "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
+                                       "generic":  "1500 ಹರ್ಟ್ಜ್ ಬ್ಯಾಂಡ್‌ನಲ್ಲಿರುವ ಪ್ರೋಟಾನ್‌ಗಳು ಮಾತ್ರ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ ಮತ್ತು ತಿರುಗುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1456,15 +1456,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.9,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/kn_kannada/c06_05",
-                                       "clipGeneric":  "Narration/am_michael/c06_05g"
+                                       "clipGeneric":  "Narration/kn_kannada/c06_05"
                                    },
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
                                        "text":  "ಇತರ ಭಾಗಗಳಲ್ಲಿ ತಳ್ಳುವಿಕೆಗಳು ರದ್ದಾಗುತ್ತವೆ: ಅವು ಮಸುಕಾಗಿಯೇ ಉಳಿಯುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಇತರ ಭಾಗಗಳಲ್ಲಿ ತಳ್ಳುವಿಕೆಗಳು ರದ್ದಾಗುತ್ತವೆ: ಅವು ಮಸುಕಾಗಿಯೇ ಉಳಿಯುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.off"
                                                 ],
@@ -1476,15 +1476,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/kn_kannada/c06_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_06"
                                    },
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
                                        "text":  "ತಿರುಗಿದ ಪ್ರೋಟಾನ್‌ಗಳು 5 ಮಿಮೀ ದಪ್ಪದ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ರೂಪಿಸುತ್ತವೆ.",
-                                       "generic":  "The tipped protons form one slab.",
+                                       "generic":  "ತಿರುಗಿದ ಪ್ರೋಟಾನ್‌ಗಳು 5 ಮಿಮೀ ದಪ್ಪದ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ರೂಪಿಸುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.band",
                                                     "hand.glow"
@@ -1493,15 +1493,15 @@
 
                                                },
                                        "dur":  3.775,
-                                       "durGeneric":  2.65,
+                                       "durGeneric":  3.775,
                                        "clip":  "Narration/kn_kannada/c06_07",
-                                       "clipGeneric":  "Narration/am_michael/c06_07g"
+                                       "clipGeneric":  "Narration/kn_kannada/c06_07"
                                    },
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
                                        "text":  "ಅದರ ದಪ್ಪವು ಪಲ್ಸ್‌ನ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಮತ್ತು Z ಉದ್ದಕ್ಕೂ ಆವರ್ತನ ಬದಲಾವಣೆಯ ದರವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅದರ ದಪ್ಪವು ಪಲ್ಸ್‌ನ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್ ಮತ್ತು Z ಉದ್ದಕ್ಕೂ ಆವರ್ತನ ಬದಲಾವಣೆಯ ದರವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1509,15 +1509,15 @@
 
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/kn_kannada/c06_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_08"
                                    },
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
                                        "text":  "ಸ್ಲ್ಯಾಬ್‌ನ ದಪ್ಪದಾದ್ಯಂತ ಅವುಗಳ ಬಣ್ಣಗಳು ಚದುರಿಹೋಗಿವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸ್ಲ್ಯಾಬ್‌ನ ದಪ್ಪದಾದ್ಯಂತ ಅವುಗಳ ಬಣ್ಣಗಳು ಚದುರಿಹೋಗಿವೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1525,15 +1525,15 @@
 
                                                },
                                        "dur":  3.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.95,
                                        "clip":  "Narration/kn_kannada/c06_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_09"
                                    },
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
                                        "text":  "ಅರ್ಧದಷ್ಟು ಉದ್ದದ ಹಿಮ್ಮುಖ Z ನಾಡಿಯು ಅವುಗಳನ್ನು ಮತ್ತೆ ಸಾಲಿಗೆ ತರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅರ್ಧದಷ್ಟು ಉದ್ದದ ಹಿಮ್ಮುಖ Z ನಾಡಿಯು ಅವುಗಳನ್ನು ಮತ್ತೆ ಸಾಲಿಗೆ ತರುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1545,9 +1545,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.35,
                                        "clip":  "Narration/kn_kannada/c06_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c06_10"
                                    }
                                ]
                   },
@@ -1560,7 +1560,7 @@
                                        "id":  "7.1",
                                        "demo":  "",
                                        "text":  "ಇವು ಸಯಾನ್ ಬಣ್ಣದ X ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು.",
-                                       "generic":  "",
+                                       "generic":  "ಇವು ಸಯಾನ್ ಬಣ್ಣದ X ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1572,15 +1572,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/kn_kannada/c07_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_01"
                                    },
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
                                        "text":  "ಸಣ್ಣ ಹಿಮ್ಮುಖ ನಾಡಿಯು ಮೊದಲು ಸ್ಲ್ಯಾಬ್‌ನ ಬಣ್ಣಗಳನ್ನು X ಉದ್ದಕ್ಕೂ ತಿರುಚುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಣ್ಣ ಹಿಮ್ಮುಖ ನಾಡಿಯು ಮೊದಲು ಸ್ಲ್ಯಾಬ್‌ನ ಬಣ್ಣಗಳನ್ನು X ಉದ್ದಕ್ಕೂ ತಿರುಚುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band",
                                                     "cube.field"
@@ -1593,15 +1593,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.25,
                                        "clip":  "Narration/kn_kannada/c07_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_02"
                                    },
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
                                        "text":  "ನಂತರ ಪ್ರವಾಹವು ತಿರುಗುತ್ತದೆ ಮತ್ತು ರಿಸೀವರ್ ಮಾದರಿ ಸಂಗ್ರಹಿಸಲು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ನಂತರ ಪ್ರವಾಹವು ತಿರುಗುತ್ತದೆ ಮತ್ತು ರಿಸೀವರ್ ಮಾದರಿ ಸಂಗ್ರಹಿಸಲು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1613,15 +1613,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/kn_kannada/c07_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_03"
                                    },
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
                                        "text":  "ಸಯಾನ್ ಬಾಣ ತೋರಿಸುವಂತೆ ಕ್ಷೇತ್ರವು X ಉದ್ದಕ್ಕೂ ಏರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಯಾನ್ ಬಾಣ ತೋರಿಸುವಂತೆ ಕ್ಷೇತ್ರವು X ಉದ್ದಕ್ಕೂ ಏರುತ್ತದೆ.",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1634,15 +1634,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/kn_kannada/c07_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_04"
                                    },
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
                                        "text":  "ಆದ್ದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ತಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಪರಿಭ್ರಮಿಸಿ ತಿರುಚನ್ನು ಬಿಚ್ಚುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಆದ್ದರಿಂದ ಪ್ರೋಟಾನ್‌ಗಳು ತಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಪರಿಭ್ರಮಿಸಿ ತಿರುಚನ್ನು ಬಿಚ್ಚುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1654,15 +1654,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/kn_kannada/c07_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_05"
                                    },
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
                                        "text":  "ಅರ್ಧದಾರಿಯಲ್ಲಿ ತಿರುಚು ಸಂಪೂರ್ಣವಾಗಿ ರದ್ದಾಗುತ್ತದೆ ಮತ್ತು ಸಿಗ್ನಲ್ ಗರಿಷ್ಠ ಮಟ್ಟವನ್ನು ತಲುಪುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅರ್ಧದಾರಿಯಲ್ಲಿ ತಿರುಚು ಸಂಪೂರ್ಣವಾಗಿ ರದ್ದಾಗುತ್ತದೆ ಮತ್ತು ಸಿಗ್ನಲ್ ಗರಿಷ್ಠ ಮಟ್ಟವನ್ನು ತಲುಪುತ್ತದೆ.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "spins.band"
@@ -1675,15 +1675,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/kn_kannada/c07_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_06"
                                    },
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಮಾದರಿಯು ಆ ಕ್ಷಣದಲ್ಲಿ ಇಡೀ ಸ್ಲ್ಯಾಬ್‌ನ ಮೊತ್ತವಾಗಿದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಮಾದರಿಯು ಆ ಕ್ಷಣದಲ್ಲಿ ಇಡೀ ಸ್ಲ್ಯಾಬ್‌ನ ಮೊತ್ತವಾಗಿದೆ.",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1696,15 +1696,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.225,
                                        "clip":  "Narration/kn_kannada/c07_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_07"
                                    },
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
                                        "text":  "X ಹಂಚಿಕೊಳ್ಳುವ ಆದರೆ Y ಹಂಚಿಕೊಳ್ಳದ ಪ್ರೋಟಾನ್‌ಗಳು ಒಂದೇ ರೀತಿ ತಿರುಗುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "X ಹಂಚಿಕೊಳ್ಳುವ ಆದರೆ Y ಹಂಚಿಕೊಳ್ಳದ ಪ್ರೋಟಾನ್‌ಗಳು ಒಂದೇ ರೀತಿ ತಿರುಗುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.col"
                                                 ],
@@ -1716,15 +1716,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/kn_kannada/c07_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_08"
                                    },
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
                                        "text":  "ಈ ಮಾದರಿಗಳು K-ಸ್ಪೇಸ್ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಕೋಷ್ಟಕದ ಒಂದು ಸಾಲನ್ನು ತುಂಬುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಮಾದರಿಗಳು K-ಸ್ಪೇಸ್ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಕೋಷ್ಟಕದ ಒಂದು ಸಾಲನ್ನು ತುಂಬುತ್ತವೆ.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1732,15 +1732,15 @@
 
                                                },
                                        "dur":  4.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.725,
                                        "clip":  "Narration/kn_kannada/c07_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_09"
                                    },
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
                                        "text":  "ಸಾಲಿನುದ್ದಕ್ಕೂ kx ಪ್ರತಿ ಮಾದರಿಯಲ್ಲಿ X ತಿರುಚಿನ ತಿರುವುಗಳನ್ನು ಎಣಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಾಲಿನುದ್ದಕ್ಕೂ kx ಪ್ರತಿ ಮಾದರಿಯಲ್ಲಿ X ತಿರುಚಿನ ತಿರುವುಗಳನ್ನು ಎಣಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1748,9 +1748,9 @@
 
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/kn_kannada/c07_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c07_10"
                                    }
                                ]
                   },
@@ -1763,7 +1763,7 @@
                                        "id":  "8.1",
                                        "demo":  "",
                                        "text":  "ವಿರಾಮದ ನಂತರ ಅದೇ ಸ್ಲ್ಯಾಬ್ ಮತ್ತೆ ಪ್ರಚೋದಿಸಲ್ಪಡುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ವಿರಾಮದ ನಂತರ ಅದೇ ಸ್ಲ್ಯಾಬ್ ಮತ್ತೆ ಪ್ರಚೋದಿಸಲ್ಪಡುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1771,15 +1771,15 @@
                                                    "cut":  "s0.r1.reph.end"
                                                },
                                        "dur":  3.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.575,
                                        "clip":  "Narration/kn_kannada/c08_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_01"
                                    },
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
                                        "text":  "ಈ ಬಾರಿ ಕಿತ್ತಳೆ ಬಣ್ಣದ Y ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು ಮೊದಲು ನಾಡಿಯನ್ನು ಒಯ್ಯುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಬಾರಿ ಕಿತ್ತಳೆ ಬಣ್ಣದ Y ಗ್ರೇಡಿಯಂಟ್ ಸುರುಳಿಗಳು ಮೊದಲು ನಾಡಿಯನ್ನು ಒಯ್ಯುತ್ತವೆ.",
                                        "refs":  [
                                                     "coil.gy",
                                                     "sequence"
@@ -1792,15 +1792,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/kn_kannada/c08_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_02"
                                    },
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
                                        "text":  "ಕ್ಷೇತ್ರವು ಈಗ Y ಉದ್ದಕ್ಕೂ ಏರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕ್ಷೇತ್ರವು ಈಗ Y ಉದ್ದಕ್ಕೂ ಏರುತ್ತದೆ.",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1813,15 +1813,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.5,
                                        "clip":  "Narration/kn_kannada/c08_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_03"
                                    },
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
                                        "text":  "ಮೇಲಿನ ಪ್ರೋಟಾನ್‌ಗಳು ವೇಗವಾಗಿ ಪರಿಭ್ರಮಿಸುತ್ತವೆ ಮತ್ತು ಬಣ್ಣಗಳು Y ಉದ್ದಕ್ಕೂ ತಿರುಚಿಕೊಳ್ಳುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಮೇಲಿನ ಪ್ರೋಟಾನ್‌ಗಳು ವೇಗವಾಗಿ ಪರಿಭ್ರಮಿಸುತ್ತವೆ ಮತ್ತು ಬಣ್ಣಗಳು Y ಉದ್ದಕ್ಕೂ ತಿರುಚಿಕೊಳ್ಳುತ್ತವೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1833,15 +1833,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/kn_kannada/c08_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_04"
                                    },
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
                                        "text":  "ಪ್ರವಾಹ ನಿಂತಾಗ ತಿರುಚು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರವಾಹ ನಿಂತಾಗ ತಿರುಚು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1849,15 +1849,15 @@
 
                                                },
                                        "dur":  2.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.7,
                                        "clip":  "Narration/kn_kannada/c08_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_05"
                                    },
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
                                        "text":  "ಅದರ ತಿರುವುಗಳ ಸಂಖ್ಯೆ ky ನಾಡಿಯ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಅವಧಿಯಿಂದ ನಿರ್ಧರಿಸಲ್ಪಡುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅದರ ತಿರುವುಗಳ ಸಂಖ್ಯೆ ky ನಾಡಿಯ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಅವಧಿಯಿಂದ ನಿರ್ಧರಿಸಲ್ಪಡುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.gy",
                                                     "kspace"
@@ -1866,15 +1866,15 @@
 
                                                },
                                        "dur":  5.075,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.075,
                                        "clip":  "Narration/kn_kannada/c08_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_06"
                                    },
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
                                        "text":  "ನಂತರ ರೀಡೌಟ್ ಮೊದಲಿನಂತೆ ನಡೆಯುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ನಂತರ ರೀಡೌಟ್ ಮೊದಲಿನಂತೆ ನಡೆಯುತ್ತದೆ.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1886,15 +1886,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.625,
                                        "clip":  "Narration/kn_kannada/c08_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_07"
                                    },
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಮಾದರಿಯು Y ತಿರುಚನ್ನು ಒಳಗೊಂಡಂತೆ ಸ್ಲ್ಯಾಬ್‌ನ ಪ್ರೋಟಾನ್‌ಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಮಾದರಿಯು Y ತಿರುಚನ್ನು ಒಳಗೊಂಡಂತೆ ಸ್ಲ್ಯಾಬ್‌ನ ಪ್ರೋಟಾನ್‌ಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1907,15 +1907,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/kn_kannada/c08_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_08"
                                    },
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
                                        "text":  "ಈ ಮಾದರಿಗಳು K-ಸ್ಪೇಸ್‌ನ ಬೇರೆ ಸಾಲನ್ನು ತುಂಬುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಈ ಮಾದರಿಗಳು K-ಸ್ಪೇಸ್‌ನ ಬೇರೆ ಸಾಲನ್ನು ತುಂಬುತ್ತವೆ.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1927,9 +1927,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.125,
                                        "clip":  "Narration/kn_kannada/c08_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c08_09"
                                    }
                                ]
                   },
@@ -1942,7 +1942,7 @@
                                        "id":  "9.1",
                                        "demo":  "",
                                        "text":  "ಸ್ಕ್ಯಾನರ್ ಪ್ರತಿ ಬಾರಿಯೂ ವಿಭಿನ್ನ Y ನಾಡಿಯೊಂದಿಗೆ ಇದನ್ನು ಪುನರಾವರ್ತಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸ್ಕ್ಯಾನರ್ ಪ್ರತಿ ಬಾರಿಯೂ ವಿಭಿನ್ನ Y ನಾಡಿಯೊಂದಿಗೆ ಇದನ್ನು ಪುನರಾವರ್ತಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1950,15 +1950,15 @@
 
                                                },
                                        "dur":  4.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.2,
                                        "clip":  "Narration/kn_kannada/c09_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_01"
                                    },
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
                                        "text":  "ಇಲ್ಲಿ ಪ್ರತಿ ಪುನರಾವರ್ತನೆಯನ್ನು ಅದರ ಎಕೋದಲ್ಲಿ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಇಲ್ಲಿ ಪ್ರತಿ ಪುನರಾವರ್ತನೆಯನ್ನು ಅದರ ಎಕೋದಲ್ಲಿ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1966,15 +1966,15 @@
 
                                                },
                                        "dur":  3.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.5,
                                        "clip":  "Narration/kn_kannada/c09_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_02"
                                    },
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
                                        "text":  "ಹೆಚ್ಚಿನ ತಿರುವುಗಳು K-ಸ್ಪೇಸ್‌ನ ಮಧ್ಯಭಾಗದಿಂದ ದೂರವಿರುವ ಸಾಲುಗಳನ್ನು ತುಂಬುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಹೆಚ್ಚಿನ ತಿರುವುಗಳು K-ಸ್ಪೇಸ್‌ನ ಮಧ್ಯಭಾಗದಿಂದ ದೂರವಿರುವ ಸಾಲುಗಳನ್ನು ತುಂಬುತ್ತವೆ.",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -1982,15 +1982,15 @@
 
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/kn_kannada/c09_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_03"
                                    },
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
                                        "text":  "ಸಾಲುಗಳು ಬಂದಂತೆ ಸ್ಲ್ಯಾಬ್ ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಚಿತ್ರವು ತೀಕ್ಷ್ಣಗೊಳ್ಳುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಾಲುಗಳು ಬಂದಂತೆ ಸ್ಲ್ಯಾಬ್ ಇರುವ ಸ್ಥಳದಲ್ಲಿ ಚಿತ್ರವು ತೀಕ್ಷ್ಣಗೊಳ್ಳುತ್ತದೆ.",
                                        "refs":  [
                                                     "image.slabs",
                                                     "image"
@@ -1999,15 +1999,15 @@
 
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/kn_kannada/c09_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_04"
                                    },
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಬಿಂದುವಿಗೆ ಆ ಬಿಂದುವಿನ ತಿರುಚನ್ನು ರದ್ದುಗೊಳಿಸಿ ಮಾದರಿಗಳನ್ನು ಮತ್ತೆ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಬಿಂದುವಿಗೆ ಆ ಬಿಂದುವಿನ ತಿರುಚನ್ನು ರದ್ದುಗೊಳಿಸಿ ಮಾದರಿಗಳನ್ನು ಮತ್ತೆ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2015,15 +2015,15 @@
 
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/kn_kannada/c09_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_05"
                                    },
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
                                        "text":  "ಆ ಬಿಂದುವಿನ ಸ್ವಂತ ಸಂಕೇತ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತದೆ; ಉಳಿದದ್ದು ರದ್ದಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಆ ಬಿಂದುವಿನ ಸ್ವಂತ ಸಂಕೇತ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತದೆ; ಉಳಿದದ್ದು ರದ್ದಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2031,15 +2031,15 @@
 
                                                },
                                        "dur":  4.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.1,
                                        "clip":  "Narration/kn_kannada/c09_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_06"
                                    },
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
                                        "text":  "ಕೆಲವೇ ತಿರುವುಗಳಿರುವ ಸಾಲುಗಳು ಹೆಚ್ಚಿನ ಸಿಗ್ನಲ್ ಒಯ್ಯುತ್ತವೆ; ಹೊರಗಿನ ಸಾಲುಗಳು ವಿವರಗಳನ್ನು ಸೇರಿಸುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಕೆಲವೇ ತಿರುವುಗಳಿರುವ ಸಾಲುಗಳು ಹೆಚ್ಚಿನ ಸಿಗ್ನಲ್ ಒಯ್ಯುತ್ತವೆ; ಹೊರಗಿನ ಸಾಲುಗಳು ವಿವರಗಳನ್ನು ಸೇರಿಸುತ್ತವೆ.",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -2047,9 +2047,9 @@
 
                                                },
                                        "dur":  5.375,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.375,
                                        "clip":  "Narration/kn_kannada/c09_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c09_07"
                                    }
                                ]
                   },
@@ -2062,7 +2062,7 @@
                                        "id":  "10.1",
                                        "demo":  "",
                                        "text":  "RF ಆವರ್ತನವನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಹೊಂದಾಣಿಕೆಯ ಸಮತಲವು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಚಲಿಸುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "RF ಆವರ್ತನವನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಹೊಂದಾಣಿಕೆಯ ಸಮತಲವು ಬೋರ್ ಉದ್ದಕ್ಕೂ ಚಲಿಸುತ್ತದೆ.",
                                        "refs":  [
                                                     "hand.glow",
                                                     "image.slabs"
@@ -2071,15 +2071,15 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/kn_kannada/c10_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c10_01"
                                    },
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
                                        "text":  "ಪ್ರತಿ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ಅದೇ ರೀತಿಯಲ್ಲಿ ಪ್ರಚೋದಿಸಿ ಅಳೆಯಲಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಪ್ರತಿ ಸ್ಲ್ಯಾಬ್ ಅನ್ನು ಅದೇ ರೀತಿಯಲ್ಲಿ ಪ್ರಚೋದಿಸಿ ಅಳೆಯಲಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "image.slabs"
                                                 ],
@@ -2087,15 +2087,15 @@
 
                                                },
                                        "dur":  3.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.6,
                                        "clip":  "Narration/kn_kannada/c10_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c10_02"
                                    },
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
                                        "text":  "ಸಂಪೂರ್ಣ ಸ್ಟ್ಯಾಕ್ ಕೈಯನ್ನು ಆವರಿಸುತ್ತದೆ ಮತ್ತು ಅಳತೆಯ ನಂತರ ಪ್ರತಿ ಸ್ಲೈಸ್ ಅನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಸಂಪೂರ್ಣ ಸ್ಟ್ಯಾಕ್ ಕೈಯನ್ನು ಆವರಿಸುತ್ತದೆ ಮತ್ತು ಅಳತೆಯ ನಂತರ ಪ್ರತಿ ಸ್ಲೈಸ್ ಅನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
                                        "refs":  [
                                                     "recon",
                                                     "image.slabs"
@@ -2104,15 +2104,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/kn_kannada/c10_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c10_03"
                                    },
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
                                        "text":  "ಅದರ ಹೊಳಪು ಅಂಗಾಂಶದ ಪ್ರೋಟಾನ್‌ಗಳು ಮತ್ತು ಅವು ಎಷ್ಟು ವೇಗವಾಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯುತ್ತವೆ ಎಂಬುದರಿಂದ ಬರುತ್ತದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಅದರ ಹೊಳಪು ಅಂಗಾಂಶದ ಪ್ರೋಟಾನ್‌ಗಳು ಮತ್ತು ಅವು ಎಷ್ಟು ವೇಗವಾಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯುತ್ತವೆ ಎಂಬುದರಿಂದ ಬರುತ್ತದೆ.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2120,15 +2120,15 @@
 
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/kn_kannada/c10_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c10_04"
                                    },
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
                                        "text":  "ಮೂಳೆ ಮತ್ತು ಸ್ನಾಯುರಜ್ಜುಗಳು ಸಿಗ್ನಲ್ ಅನ್ನು ತ್ವರಿತವಾಗಿ ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ, ಆದ್ದರಿಂದ ಕಪ್ಪಾಗಿ ಉಳಿಯುತ್ತವೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಮೂಳೆ ಮತ್ತು ಸ್ನಾಯುರಜ್ಜುಗಳು ಸಿಗ್ನಲ್ ಅನ್ನು ತ್ವರಿತವಾಗಿ ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ, ಆದ್ದರಿಂದ ಕಪ್ಪಾಗಿ ಉಳಿಯುತ್ತವೆ.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2136,15 +2136,15 @@
 
                                                },
                                        "dur":  5.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.6,
                                        "clip":  "Narration/kn_kannada/c10_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c10_05"
                                    },
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
                                        "text":  "ಇಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಮಾದರಿ, ಸಾಲು ಮತ್ತು ಚಿತ್ರವು ನೀವು ವೀಕ್ಷಿಸಿದ ಪ್ರೋಟಾನ್‌ಗಳಿಂದ ಬಂದಿದೆ.",
-                                       "generic":  "",
+                                       "generic":  "ಇಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಮಾದರಿ, ಸಾಲು ಮತ್ತು ಚಿತ್ರವು ನೀವು ವೀಕ್ಷಿಸಿದ ಪ್ರೋಟಾನ್‌ಗಳಿಂದ ಬಂದಿದೆ.",
                                        "refs":  [
                                                     "spins.all",
                                                     "image"
@@ -2153,9 +2153,9 @@
 
                                                },
                                        "dur":  4.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.575,
                                        "clip":  "Narration/kn_kannada/c10_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/kn_kannada/c10_06"
                                    }
                                ]
                   }

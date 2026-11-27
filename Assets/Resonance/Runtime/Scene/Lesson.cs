@@ -62,7 +62,8 @@ namespace SynthVox.VoxelMRI
                     var cd = sd.cues[i];
                     foreach (var r in cd.refs ?? new string[0]) if (refKnown != null && !refKnown(r)) throw new Exception($"Cue {cd.id}: unknown referent '{r}'");
                     var c = new LessonCue { Data = cd, Step = step.Data.step, Index = i };
-                    bool generic = !isDefault && !string.IsNullOrEmpty(cd.generic);
+                    bool isRegional = voice != null && (voice.StartsWith("kn") || voice.StartsWith("hi") || voice.StartsWith("ta") || voice.StartsWith("te"));
+                    bool generic = !isRegional && !isDefault && !string.IsNullOrEmpty(cd.generic);
                     c.Text = generic ? cd.generic : cd.text;
                     c.Clip = generic ? cd.clipGeneric : cd.clip;
                     c.Voice = generic ? (cd.durGeneric > 0 ? cd.durGeneric : Estimate(c.Text)) : (cd.dur > 0 ? cd.dur : Estimate(c.Text));

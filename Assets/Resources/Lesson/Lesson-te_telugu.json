@@ -11,7 +11,7 @@
                                        "id":  "1.1",
                                        "demo":  "",
                                        "text":  "ఇది ఒక MRI స్కానర్: ఇది అయస్కాంత క్షేత్రం మరియు రేడియో తరంగాలతో శరీర అంతర్గత భాగాలను చిత్రీకరిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఇది ఒక MRI స్కానర్: ఇది అయస్కాంత క్షేత్రం మరియు రేడియో తరంగాలతో శరీర అంతర్గత భాగాలను చిత్రీకరిస్తుంది.",
                                        "refs":  [
                                                     "scanner"
                                                 ],
@@ -19,15 +19,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.6,
                                        "clip":  "Narration/te_telugu/c01_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_01"
                                    },
                                    {
                                        "id":  "1.2",
                                        "demo":  "",
                                        "text":  "ఈ వెండి వైండింగ్‌లు 133 ఆంపియర్ల కరెంట్‌తో ప్రధాన 1 టెస్లా అయస్కాంత క్షేత్రాన్ని ఏర్పరుస్తాయి.",
-                                       "generic":  "These silver windings form the main magnet, carrying a steady current.",
+                                       "generic":  "ఈ వెండి వైండింగ్‌లు 133 ఆంపియర్ల కరెంట్‌తో ప్రధాన 1 టెస్లా అయస్కాంత క్షేత్రాన్ని ఏర్పరుస్తాయి.",
                                        "refs":  [
                                                     "coil.b0"
                                                 ],
@@ -35,15 +35,15 @@
 
                                                },
                                        "dur":  7.05,
-                                       "durGeneric":  4.725,
+                                       "durGeneric":  7.05,
                                        "clip":  "Narration/te_telugu/c01_02",
-                                       "clipGeneric":  "Narration/am_michael/c01_02g"
+                                       "clipGeneric":  "Narration/te_telugu/c01_02"
                                    },
                                    {
                                        "id":  "1.3",
                                        "demo":  "",
                                        "text":  "వాటి క్షేత్రం, B0, ఒక టెస్లా వద్ద బోర్ వెంట నడుస్తుంది; ఈ గీతలు దానిని సూచిస్తాయి.",
-                                       "generic":  "Their field, B0, runs along the bore; these lines trace it.",
+                                       "generic":  "వాటి క్షేత్రం, B0, ఒక టెస్లా వద్ద బోర్ వెంట నడుస్తుంది; ఈ గీతలు దానిని సూచిస్తాయి.",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -51,15 +51,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  4.125,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/te_telugu/c01_03",
-                                       "clipGeneric":  "Narration/am_michael/c01_03g"
+                                       "clipGeneric":  "Narration/te_telugu/c01_03"
                                    },
                                    {
                                        "id":  "1.4",
                                        "demo":  "",
                                        "text":  "ఈ బాణాలు దిశలను చూపుతాయి: ఊదా Z బోర్ మరియు క్షేత్రం వెంట నడుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఈ బాణాలు దిశలను చూపుతాయి: ఊదా Z బోర్ మరియు క్షేత్రం వెంట నడుస్తుంది.",
                                        "refs":  [
                                                     "axis.z"
                                                 ],
@@ -67,15 +67,15 @@
 
                                                },
                                        "dur":  5.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.8,
                                        "clip":  "Narration/te_telugu/c01_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_04"
                                    },
                                    {
                                        "id":  "1.5",
                                        "demo":  "",
                                        "text":  "నారింజ Y పైకి చూపుతుంది; సియాన్ X బోర్ అడ్డంగా చూపుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "నారింజ Y పైకి చూపుతుంది; సియాన్ X బోర్ అడ్డంగా చూపుతుంది.",
                                        "refs":  [
                                                     "axis.y",
                                                     "axis.x"
@@ -84,15 +84,15 @@
 
                                                },
                                        "dur":  4.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.675,
                                        "clip":  "Narration/te_telugu/c01_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_05"
                                    },
                                    {
                                        "id":  "1.6",
                                        "demo":  "",
                                        "text":  "అయస్కాంతం లోపల మూడు గ్రేడియంట్ కాయిల్స్ ఉన్నాయి; ప్రతి ఒక్కటి ఒక దిశలో క్షేత్రాన్ని మారుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "అయస్కాంతం లోపల మూడు గ్రేడియంట్ కాయిల్స్ ఉన్నాయి; ప్రతి ఒక్కటి ఒక దిశలో క్షేత్రాన్ని మారుస్తుంది.",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -100,15 +100,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/te_telugu/c01_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_06"
                                    },
                                    {
                                        "id":  "1.7",
                                        "demo":  "",
                                        "text":  "ప్రతి దానికి దాని దిశ రంగు ఉంటుంది: X కాయిల్ సియాన్, Y నారింజ, Z ఊదా.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి దానికి దాని దిశ రంగు ఉంటుంది: X కాయిల్ సియాన్, Y నారింజ, Z ఊదా.",
                                        "refs":  [
                                                     "gradients"
                                                 ],
@@ -116,15 +116,15 @@
 
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/te_telugu/c01_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_07"
                                    },
                                    {
                                        "id":  "1.8",
                                        "demo":  "",
                                        "text":  "కోరల్ RF కాయిల్ ప్రసారం చేస్తుంది; చిన్న బంగారు లూప్ కణజాలం యొక్క సంకేతాన్ని అందుకుంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "కోరల్ RF కాయిల్ ప్రసారం చేస్తుంది; చిన్న బంగారు లూప్ కణజాలం యొక్క సంకేతాన్ని అందుకుంటుంది.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.rx"
@@ -133,15 +133,15 @@
 
                                                },
                                        "dur":  5.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.725,
                                        "clip":  "Narration/te_telugu/c01_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_08"
                                    },
                                    {
                                        "id":  "1.9",
                                        "demo":  "",
                                        "text":  "కేబుల్ రిసీవ్ కాయిల్ యొక్క వోల్టేజ్‌ను సాంప్లింగ్ మరియు ఫిల్టరింగ్ ఎలక్ట్రానిక్స్‌లోకి తీసుకువెళుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "కేబుల్ రిసీవ్ కాయిల్ యొక్క వోల్టేజ్‌ను సాంప్లింగ్ మరియు ఫిల్టరింగ్ ఎలక్ట్రానిక్స్‌లోకి తీసుకువెళుతుంది.",
                                        "refs":  [
                                                     "coil.rx",
                                                     "rx"
@@ -150,15 +150,15 @@
 
                                                },
                                        "dur":  5.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.95,
                                        "clip":  "Narration/te_telugu/c01_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_09"
                                    },
                                    {
                                        "id":  "1.10",
                                        "demo":  "",
                                        "text":  "ఒక చేయి బోర్ లో ఉంది; స్కానర్ దానిని స్లైస్ బై స్లైస్ గా చిత్రీకరిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఒక చేయి బోర్ లో ఉంది; స్కానర్ దానిని స్లైస్ బై స్లైస్ గా చిత్రీకరిస్తుంది.",
                                        "refs":  [
                                                     "hand"
                                                 ],
@@ -166,9 +166,9 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/te_telugu/c01_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c01_10"
                                    }
                                ]
                   },
@@ -181,7 +181,7 @@
                                        "id":  "2.14",
                                        "demo":  "single",
                                        "text":  "ఒక హైడ్రోజన్ కేంద్రకంతో ప్రారంభించండి: దాని స్పిన్ అయస్కాంత భ్రామకాన్ని ఇస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఒక హైడ్రోజన్ కేంద్రకంతో ప్రారంభించండి: దాని స్పిన్ అయస్కాంత భ్రామకాన్ని ఇస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -189,15 +189,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/te_telugu/c02_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_01"
                                    },
                                    {
                                        "id":  "2.15",
                                        "demo":  "single",
                                        "text":  "ఈ బాణం స్పిన్ స్థితిని చూపుతుంది; దాని విలోమ భాగం క్షేత్రం చుట్టూ తిరుగుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఈ బాణం స్పిన్ స్థితిని చూపుతుంది; దాని విలోమ భాగం క్షేత్రం చుట్టూ తిరుగుతుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -205,15 +205,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.125,
                                        "clip":  "Narration/te_telugu/c02_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_02"
                                    },
                                    {
                                        "id":  "2.16",
                                        "demo":  "single",
                                        "text":  "స్థానిక అయస్కాంత క్షేత్రం లార్మోర్ ఫ్రీక్వెన్సీని నిర్ణయిస్తుంది; ఇక్కడ మనం భ్రమణాన్ని నెమ్మదింపజేస్తాము.",
-                                       "generic":  "",
+                                       "generic":  "స్థానిక అయస్కాంత క్షేత్రం లార్మోర్ ఫ్రీక్వెన్సీని నిర్ణయిస్తుంది; ఇక్కడ మనం భ్రమణాన్ని నెమ్మదింపజేస్తాము.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -221,15 +221,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.7,
                                        "clip":  "Narration/te_telugu/c02_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_03"
                                    },
                                    {
                                        "id":  "2.17",
                                        "demo":  "singleRF",
                                        "text":  "అనునాద RF క్షేత్రం స్పిన్ స్థితిని తిప్పి అయస్కాంత భ్రామకం దిశను మారుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "అనునాద RF క్షేత్రం స్పిన్ స్థితిని తిప్పి అయస్కాంత భ్రామకం దిశను మారుస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -237,15 +237,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/te_telugu/c02_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_04"
                                    },
                                    {
                                        "id":  "2.18",
                                        "demo":  "uniform",
                                        "text":  "ఇప్పుడు ఈ 3D గ్రిడ్‌ను హైడ్రోజన్ స్పిన్‌ల చిన్న నమూనాలతో నింపండి.",
-                                       "generic":  "",
+                                       "generic":  "ఇప్పుడు ఈ 3D గ్రిడ్‌ను హైడ్రోజన్ స్పిన్‌ల చిన్న నమూనాలతో నింపండి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -253,15 +253,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/te_telugu/c02_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_05"
                                    },
                                    {
                                        "id":  "2.19",
                                        "demo":  "uniform",
                                        "text":  "ప్రతి నమూనా ఒకే క్షేత్రాన్ని చూస్తుంది, కాబట్టి అన్ని భ్రామకాలు కలిసి వంగుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి నమూనా ఒకే క్షేత్రాన్ని చూస్తుంది, కాబట్టి అన్ని భ్రామకాలు కలిసి వంగుతాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -269,15 +269,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/te_telugu/c02_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_06"
                                    },
                                    {
                                        "id":  "2.20",
                                        "demo":  "t1",
                                        "text":  "ఉత్తేజం తర్వాత, అణువుల మధ్య శక్తి మార్పిడి ద్వారా రేఖాంశ అయస్కాంతీకరణ కోలుకుంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఉత్తేజం తర్వాత, అణువుల మధ్య శక్తి మార్పిడి ద్వారా రేఖాంశ అయస్కాంతీకరణ కోలుకుంటుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -285,15 +285,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.9,
                                        "clip":  "Narration/te_telugu/c02_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_07"
                                    },
                                    {
                                        "id":  "2.21",
                                        "demo":  "t1",
                                        "text":  "T1 అనేది కోల్పోయిన రేఖాంశ అయస్కాంతీకరణలో దాదాపు 63 శాతాన్ని తిరిగి పొందే సమయం.",
-                                       "generic":  "",
+                                       "generic":  "T1 అనేది కోల్పోయిన రేఖాంశ అయస్కాంతీకరణలో దాదాపు 63 శాతాన్ని తిరిగి పొందే సమయం.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -301,15 +301,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.95,
                                        "clip":  "Narration/te_telugu/c02_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_08"
                                    },
                                    {
                                        "id":  "2.22",
                                        "demo":  "t2",
                                        "text":  "విలోమ సమన్వయం కూడా తగ్గుతుంది: T1 ఒక సమయ స్థిరాంకం తర్వాత దాదాపు 37 శాతాన్ని వదిలివేస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "విలోమ సమన్వయం కూడా తగ్గుతుంది: T1 ఒక సమయ స్థిరాంకం తర్వాత దాదాపు 37 శాతాన్ని వదిలివేస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -317,15 +317,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.25,
                                        "clip":  "Narration/te_telugu/c02_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_09"
                                    },
                                    {
                                        "id":  "2.23",
                                        "demo":  "mixture",
                                        "text":  "రెండు వేర్వేరు పదార్థాలు వేర్వేరు విశ్రాంతి సమయాలు మరియు పౌనఃపున్య ఆఫ్‌సెట్‌లను కలిగి ఉంటాయి.",
-                                       "generic":  "",
+                                       "generic":  "రెండు వేర్వేరు పదార్థాలు వేర్వేరు విశ్రాంతి సమయాలు మరియు పౌనఃపున్య ఆఫ్‌సెట్‌లను కలిగి ఉంటాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -333,15 +333,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/te_telugu/c02_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_10"
                                    },
                                    {
                                        "id":  "2.24",
                                        "demo":  "mixture",
                                        "text":  "పరమాణు కదలిక మరియు పరస్పర చర్యలు విశ్రాంతి సమయాన్ని ప్రభావితం చేస్తాయి.",
-                                       "generic":  "",
+                                       "generic":  "పరమాణు కదలిక మరియు పరస్పర చర్యలు విశ్రాంతి సమయాన్ని ప్రభావితం చేస్తాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -349,15 +349,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  9.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  9.4,
                                        "clip":  "Narration/te_telugu/c02_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_11"
                                    },
                                    {
                                        "id":  "2.25",
                                        "demo":  "mixture",
                                        "text":  "విద్యుత్ పర్మిటివిటీ RF ఫీల్డ్ పంపిణీని ప్రభావితం చేస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "విద్యుత్ పర్మిటివిటీ RF ఫీల్డ్ పంపిణీని ప్రభావితం చేస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -365,15 +365,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  8.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  8.2,
                                        "clip":  "Narration/te_telugu/c02_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_12"
                                    },
                                    {
                                        "id":  "2.26",
                                        "demo":  "slice",
                                        "text":  "RF ఉద్దీపన సమయంలో Gz Z అక్షం వెంట పౌనఃపున్యంలో వైవిధ్యాన్ని తెస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "RF ఉద్దీపన సమయంలో Gz Z అక్షం వెంట పౌనఃపున్యంలో వైవిధ్యాన్ని తెస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -381,15 +381,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.775,
                                        "clip":  "Narration/te_telugu/c02_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_13"
                                    },
                                    {
                                        "id":  "2.27",
                                        "demo":  "slice",
                                        "text":  "RF ఫ్రీక్వెన్సీ బ్యాండ్ ఒక భాగాన్ని మాత్రమే ఉత్తేజపరుస్తుంది; బయటి స్పిన్లు అలాగే ఉంటాయి.",
-                                       "generic":  "",
+                                       "generic":  "RF ఫ్రీక్వెన్సీ బ్యాండ్ ఒక భాగాన్ని మాత్రమే ఉత్తేజపరుస్తుంది; బయటి స్పిన్లు అలాగే ఉంటాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -397,15 +397,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.0,
                                        "clip":  "Narration/te_telugu/c02_14",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_14"
                                    },
                                    {
                                        "id":  "2.28",
                                        "demo":  "gx",
                                        "text":  "రీడౌట్ సమయంలో Gx ఉత్తేజిత స్లైస్‌లో X వెంట భ్రమణ ఫ్రీక్వెన్సీని మారుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "రీడౌట్ సమయంలో Gx ఉత్తేజిత స్లైస్‌లో X వెంట భ్రమణ ఫ్రీక్వెన్సీని మారుస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -413,15 +413,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.025,
                                        "clip":  "Narration/te_telugu/c02_15",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_15"
                                    },
                                    {
                                        "id":  "2.29",
                                        "demo":  "gx",
                                        "text":  "ఒకే X ఉన్న స్థానాలు ఒకే ఫ్రీక్వెన్సీలో సంకేతాన్ని అందిస్తాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఒకే X ఉన్న స్థానాలు ఒకే ఫ్రీక్వెన్సీలో సంకేతాన్ని అందిస్తాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -429,15 +429,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/te_telugu/c02_16",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_16"
                                    },
                                    {
                                        "id":  "2.30",
                                        "demo":  "gy",
                                        "text":  "ఒక చిన్న Gy పల్స్ వేర్వేరు Y స్థానాల్లో వేర్వేరు దశలను కూడబెడుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఒక చిన్న Gy పల్స్ వేర్వేరు Y స్థానాల్లో వేర్వేరు దశలను కూడబెడుతుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -445,15 +445,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.425,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.425,
                                        "clip":  "Narration/te_telugu/c02_17",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_17"
                                    },
                                    {
                                        "id":  "2.31",
                                        "demo":  "gyHold",
                                        "text":  "Gy ముగిసినప్పుడు ఫ్రీక్వెన్సీ మార్పు ఆగుతుంది, కానీ సేకరించిన దశ తేడాలు అలాగే ఉంటాయి.",
-                                       "generic":  "",
+                                       "generic":  "Gy ముగిసినప్పుడు ఫ్రీక్వెన్సీ మార్పు ఆగుతుంది, కానీ సేకరించిన దశ తేడాలు అలాగే ఉంటాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -461,15 +461,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.475,
                                        "clip":  "Narration/te_telugu/c02_18",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_18"
                                    },
                                    {
                                        "id":  "2.32",
                                        "demo":  "pair0",
                                        "text":  "ఈ రెండు నమూనాలను గమనించండి: అవి X ని పంచుకుంటాయి కానీ వేర్వేరు Y స్థానాల్లో ఉంటాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఈ రెండు నమూనాలను గమనించండి: అవి X ని పంచుకుంటాయి కానీ వేర్వేరు Y స్థానాల్లో ఉంటాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -477,15 +477,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.1,
                                        "clip":  "Narration/te_telugu/c02_19",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_19"
                                    },
                                    {
                                        "id":  "2.33",
                                        "demo":  "pair0",
                                        "text":  "వాటి మొదటి కొలత రెండింటినీ కలుపుతుంది: 0.8 మరియు 0.3 కలిసి 1.1 అవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "వాటి మొదటి కొలత రెండింటినీ కలుపుతుంది: 0.8 మరియు 0.3 కలిసి 1.1 అవుతుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -493,15 +493,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.525,
                                        "clip":  "Narration/te_telugu/c02_20",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_20"
                                    },
                                    {
                                        "id":  "2.34",
                                        "demo":  "pair1",
                                        "text":  "రెండవ దశ ఎన్‌కోడింగ్ వాటి సాపేక్ష దశను సగం మలుపు చేస్తుంది; ఇప్పుడు అవి తీసివేయబడతాయి.",
-                                       "generic":  "",
+                                       "generic":  "రెండవ దశ ఎన్‌కోడింగ్ వాటి సాపేక్ష దశను సగం మలుపు చేస్తుంది; ఇప్పుడు అవి తీసివేయబడతాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -509,15 +509,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  6.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.625,
                                        "clip":  "Narration/te_telugu/c02_21",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_21"
                                    },
                                    {
                                        "id":  "2.35",
                                        "demo":  "recover",
                                        "text":  "ఆ రెండు కొలతలను కలపడం ద్వారా ప్రతి భాగాన్ని విడిగా పొందవచ్చు.",
-                                       "generic":  "",
+                                       "generic":  "ఆ రెండు కొలతలను కలపడం ద్వారా ప్రతి భాగాన్ని విడిగా పొందవచ్చు.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -525,15 +525,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.7,
                                        "clip":  "Narration/te_telugu/c02_22",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_22"
                                    },
                                    {
                                        "id":  "2.36",
                                        "demo":  "recover",
                                        "text":  "ప్రతి K-స్పేస్ నమూనా స్లైస్‌ను కలుపుతుంది; పూర్తి సెట్ చిత్రాన్ని పునర్నిర్మిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి K-స్పేస్ నమూనా స్లైస్‌ను కలుపుతుంది; పూర్తి సెట్ చిత్రాన్ని పునర్నిర్మిస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -541,15 +541,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  7.4,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  7.4,
                                        "clip":  "Narration/te_telugu/c02_23",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_23"
                                    },
                                    {
                                        "id":  "2.1",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - This small white box marks a block of the hand, five by five by ten millimetres.",
-                                       "generic":  "",
+                                       "text":  "ఈ చిన్న తెల్లటి పెట్టె చేతిలోని ఒక భాగాన్ని సూచిస్తుంది, 5 x 5 x 10 మిమీ.",
+                                       "generic":  "ఈ చిన్న తెల్లటి పెట్టె చేతిలోని ఒక భాగాన్ని సూచిస్తుంది, 5 x 5 x 10 మిమీ.",
                                        "refs":  [
                                                     "region"
                                                 ],
@@ -557,15 +557,15 @@
                                                    "hold":  "0"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/te_telugu/c02_24",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_24"
                                    },
                                    {
                                        "id":  "2.2",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Here that hand sample fills the grid; Sync can match its orientation to the scanner.",
-                                       "generic":  "",
+                                       "text":  "ఇక్కడ చేతి నమూనా గ్రిడ్‌ను నింపుతుంది; Sync ద్వారా స్కానర్‌కు సమలేఖనం చేయవచ్చు.",
+                                       "generic":  "ఇక్కడ చేతి నమూనా గ్రిడ్‌ను నింపుతుంది; Sync ద్వారా స్కానర్‌కు సమలేఖనం చేయవచ్చు.",
                                        "refs":  [
                                                     "cube"
                                                 ],
@@ -573,15 +573,15 @@
 
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/te_telugu/c02_25",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_25"
                                    },
                                    {
                                        "id":  "2.3",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Use Sync to match the hand\u0027s orientation, or unlock it and turn the tissue independently.",
-                                       "generic":  "",
+                                       "text":  "చేతి అమరికను సరిపోల్చడానికి Sync ఉపయోగించండి, లేదా కణజాలాన్ని స్వతంత్రంగా తిప్పండి.",
+                                       "generic":  "చేతి అమరికను సరిపోల్చడానికి Sync ఉపయోగించండి, లేదా కణజాలాన్ని స్వతంత్రంగా తిప్పండి.",
                                        "refs":  [
                                                     "cube",
                                                     "scanner"
@@ -590,15 +590,15 @@
 
                                                },
                                        "dur":  6.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.2,
                                        "clip":  "Narration/te_telugu/c02_26",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_26"
                                    },
                                    {
                                        "id":  "2.4",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - This three-dimensional grid has six by six by eight sampled tissue moments.",
-                                       "generic":  "",
+                                       "text":  "ఈ 3D గ్రిడ్ 6 x 6 x 8 నమూనా కణజాల భ్రామకాలను కలిగి ఉంది.",
+                                       "generic":  "ఈ 3D గ్రిడ్ 6 x 6 x 8 నమూనా కణజాల భ్రామకాలను కలిగి ఉంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -606,15 +606,15 @@
 
                                                },
                                        "dur":  5.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.275,
                                        "clip":  "Narration/te_telugu/c02_27",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_27"
                                    },
                                    {
                                        "id":  "2.5",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Each arrow initially shows the net magnetization of a small tissue sample.",
-                                       "generic":  "",
+                                       "text":  "ప్రతి బాణం మొదట్లో ఒక చిన్న కణజాల నమూనా యొక్క నికర అయస్కాంతీకరణను చూపుతుంది.",
+                                       "generic":  "ప్రతి బాణం మొదట్లో ఒక చిన్న కణజాల నమూనా యొక్క నికర అయస్కాంతీకరణను చూపుతుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -622,15 +622,15 @@
 
                                                },
                                        "dur":  5.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.35,
                                        "clip":  "Narration/te_telugu/c02_28",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_28"
                                    },
                                    {
                                        "id":  "2.6",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - The M control switches between net magnetization and an illustrative microscopic moment.",
-                                       "generic":  "",
+                                       "text":  "M నియంత్రణ నికర అయస్కాంతీకరణ మరియు సూక్ష్మ భ్రామకం మధ్య మారుస్తుంది.",
+                                       "generic":  "M నియంత్రణ నికర అయస్కాంతీకరణ మరియు సూక్ష్మ భ్రామకం మధ్య మారుస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -638,15 +638,15 @@
 
                                                },
                                        "dur":  6.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.225,
                                        "clip":  "Narration/te_telugu/c02_29",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_29"
                                    },
                                    {
                                        "id":  "2.7",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - The Phase control colours the moments by their transverse phase.",
-                                       "generic":  "",
+                                       "text":  "Phase నియంత్రణ భ్రామకాల విలోమ దశ ఆధారంగా రంగులను ఇస్తుంది.",
+                                       "generic":  "Phase నియంత్రణ భ్రామకాల విలోమ దశ ఆధారంగా రంగులను ఇస్తుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -654,15 +654,15 @@
 
                                                },
                                        "dur":  4.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.15,
                                        "clip":  "Narration/te_telugu/c02_30",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_30"
                                    },
                                    {
                                        "id":  "2.8",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - The arrows change direction and length as the sample\u0027s magnetization changes.",
-                                       "generic":  "",
+                                       "text":  "నమూనా అయస్కాంతీకరణ మారినప్పుడు బాణాలు దిశ మరియు పొడవును మారుస్తాయి.",
+                                       "generic":  "నమూనా అయస్కాంతీకరణ మారినప్పుడు బాణాలు దిశ మరియు పొడవును మారుస్తాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -670,15 +670,15 @@
 
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/te_telugu/c02_31",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_31"
                                    },
                                    {
                                        "id":  "2.9",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - Select a moment to follow that sample in the enlarged views.",
-                                       "generic":  "",
+                                       "text":  "విస్తరించిన వీక్షణలో ఆ నమూనాను అనుసరించడానికి ఒక భ్రామకాన్ని ఎంచుకోండి.",
+                                       "generic":  "విస్తరించిన వీక్షణలో ఆ నమూనాను అనుసరించడానికి ఒక భ్రామకాన్ని ఎంచుకోండి.",
                                        "refs":  [
                                                     "closeup"
                                                 ],
@@ -686,15 +686,15 @@
 
                                                },
                                        "dur":  4.025,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.025,
                                        "clip":  "Narration/te_telugu/c02_32",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_32"
                                    },
                                    {
                                        "id":  "2.10",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - This circle carries the colours: each colour is one direction across the field.",
-                                       "generic":  "",
+                                       "text":  "ఈ వృత్తం రంగులను కలిగి ఉంది: ప్రతి రంగు క్షేత్రం అంతటా ఒక దిశ.",
+                                       "generic":  "ఈ వృత్తం రంగులను కలిగి ఉంది: ప్రతి రంగు క్షేత్రం అంతటా ఒక దిశ.",
                                        "refs":  [
                                                     "closeup.rot"
                                                 ],
@@ -702,15 +702,15 @@
 
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/te_telugu/c02_33",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_33"
                                    },
                                    {
                                        "id":  "2.11",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - This plot will show each coil\u0027s current against time: the pulse sequence.",
-                                       "generic":  "",
+                                       "text":  "ఈ ప్లాట్ సమయానికి వ్యతిరేకంగా ప్రతి కాయిల్ కరెంట్‌ను చూపుతుంది: పల్స్ సీక్వెన్స్.",
+                                       "generic":  "ఈ ప్లాట్ సమయానికి వ్యతిరేకంగా ప్రతి కాయిల్ కరెంట్‌ను చూపుతుంది: పల్స్ సీక్వెన్స్.",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -718,15 +718,15 @@
 
                                                },
                                        "dur":  4.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.6,
                                        "clip":  "Narration/te_telugu/c02_34",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_34"
                                    },
                                    {
                                        "id":  "2.12",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - This plot will show the signal measured by the receive loop.",
-                                       "generic":  "",
+                                       "text":  "ఈ ప్లాట్ రిసీవ్ లూప్ ద్వారా కొలవబడిన సిగ్నల్‌ను చూపుతుంది.",
+                                       "generic":  "ఈ ప్లాట్ రిసీవ్ లూప్ ద్వారా కొలవబడిన సిగ్నల్‌ను చూపుతుంది.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "coil.rx"
@@ -735,15 +735,15 @@
 
                                                },
                                        "dur":  3.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.975,
                                        "clip":  "Narration/te_telugu/c02_35",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_35"
                                    },
                                    {
                                        "id":  "2.13",
                                        "demo":  "",
-                                       "text":  "[TE - Telugu] Spin mariyu Pradesika Encoding - And here the measurements will collect and become an image.",
-                                       "generic":  "",
+                                       "text":  "మరియు ఇక్కడ కొలతలు సేకరించబడి చిత్రంగా మారతాయి.",
+                                       "generic":  "మరియు ఇక్కడ కొలతలు సేకరించబడి చిత్రంగా మారతాయి.",
                                        "refs":  [
                                                     "kspace",
                                                     "image"
@@ -752,9 +752,9 @@
 
                                                },
                                        "dur":  3.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.65,
                                        "clip":  "Narration/te_telugu/c02_36",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c02_36"
                                    }
                                ]
                   },
@@ -767,7 +767,7 @@
                                        "id":  "3.1",
                                        "demo":  "",
                                        "text":  "ఈ క్షేత్రంలో, ప్రోటాన్‌లు 42.6 మెగాహెర్ట్జ్ వద్ద తిరుగుతాయి: ఇది లార్మోర్ ఫ్రీక్వెన్సీ.",
-                                       "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
+                                       "generic":  "ఈ క్షేత్రంలో, ప్రోటాన్‌లు 42.6 మెగాహెర్ట్జ్ వద్ద తిరుగుతాయి: ఇది లార్మోర్ ఫ్రీక్వెన్సీ.",
                                        "refs":  [
                                                     "closeup.lab",
                                                     "spins.all"
@@ -780,15 +780,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.275,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/te_telugu/c03_01",
-                                       "clipGeneric":  "Narration/am_michael/c03_01g"
+                                       "clipGeneric":  "Narration/te_telugu/c03_01"
                                    },
                                    {
                                        "id":  "3.2",
                                        "demo":  "",
                                        "text":  "వాటి భ్రమణం ఇక్కడ నెమ్మదిగా చూపబడింది, ప్రతి రెండు సెకన్లకు ఒక మలుపు.",
-                                       "generic":  "",
+                                       "generic":  "వాటి భ్రమణం ఇక్కడ నెమ్మదిగా చూపబడింది, ప్రతి రెండు సెకన్లకు ఒక మలుపు.",
                                        "refs":  [
                                                     "closeup.lab"
                                                 ],
@@ -796,15 +796,15 @@
 
                                                },
                                        "dur":  4.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.55,
                                        "clip":  "Narration/te_telugu/c03_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c03_02"
                                    },
                                    {
                                        "id":  "3.3",
                                        "demo":  "",
                                        "text":  "ఇప్పుడు RF కాయిల్ అదే ఫ్రీక్వెన్సీలో తిరిగే బలహీనమైన B1 క్షేత్రాన్ని సృష్టిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఇప్పుడు RF కాయిల్ అదే ఫ్రీక్వెన్సీలో తిరిగే బలహీనమైన B1 క్షేత్రాన్ని సృష్టిస్తుంది.",
                                        "refs":  [
                                                     "field.b1",
                                                     "coil.rf"
@@ -817,15 +817,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.975,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.975,
                                        "clip":  "Narration/te_telugu/c03_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c03_03"
                                    },
                                    {
                                        "id":  "3.4",
                                        "demo":  "",
                                        "text":  "ఈ పగడపు రంగు బాణాలు మొత్తం కాయిల్‌ను నింపే B1 క్షేత్రాన్ని చూపుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఈ పగడపు రంగు బాణాలు మొత్తం కాయిల్‌ను నింపే B1 క్షేత్రాన్ని చూపుతాయి.",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -837,15 +837,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  3.525,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.525,
                                        "clip":  "Narration/te_telugu/c03_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c03_04"
                                    },
                                    {
                                        "id":  "3.5",
                                        "demo":  "",
                                        "text":  "రెండవ వీక్షణ ఆ క్షేత్రంతో తిరుగుతుంది, మరియు సమయం 10,000 రెట్లు నెమ్మదిగా నడుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "రెండవ వీక్షణ ఆ క్షేత్రంతో తిరుగుతుంది, మరియు సమయం 10,000 రెట్లు నెమ్మదిగా నడుస్తుంది.",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -854,15 +854,15 @@
 
                                                },
                                        "dur":  5.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.25,
                                        "clip":  "Narration/te_telugu/c03_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c03_05"
                                    },
                                    {
                                        "id":  "3.6",
                                        "demo":  "",
                                        "text":  "అనునాదం వద్ద, తిరిగే క్షేత్రం కణజాలం యొక్క నికర అయస్కాంతీకరణను స్థిరంగా వంచుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "అనునాదం వద్ద, తిరిగే క్షేత్రం కణజాలం యొక్క నికర అయస్కాంతీకరణను స్థిరంగా వంచుతుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -874,15 +874,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.65,
                                        "clip":  "Narration/te_telugu/c03_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c03_06"
                                    },
                                    {
                                        "id":  "3.7",
                                        "demo":  "",
                                        "text":  "ఈ క్షేత్రం ప్రధాన అయస్కాంతం కంటే 85,000 రెట్లు బలహీనంగా ఉన్నప్పటికీ వంపు పెరుగుతుంది.",
-                                       "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
+                                       "generic":  "ఈ క్షేత్రం ప్రధాన అయస్కాంతం కంటే 85,000 రెట్లు బలహీనంగా ఉన్నప్పటికీ వంపు పెరుగుతుంది.",
                                        "refs":  [
                                                     "closeup.rot",
                                                     "cube.b1"
@@ -895,15 +895,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.75,
-                                       "durGeneric":  4.4,
+                                       "durGeneric":  5.75,
                                        "clip":  "Narration/te_telugu/c03_07",
-                                       "clipGeneric":  "Narration/am_michael/c03_07g"
+                                       "clipGeneric":  "Narration/te_telugu/c03_07"
                                    },
                                    {
                                        "id":  "3.8",
                                        "demo":  "",
                                        "text":  "ఉత్తేజిత కణజాలం అంతటా సరిపోలే దశలతో విలోమ అయస్కాంతీకరణ ఇప్పుడు బలంగా ఉంది.",
-                                       "generic":  "",
+                                       "generic":  "ఉత్తేజిత కణజాలం అంతటా సరిపోలే దశలతో విలోమ అయస్కాంతీకరణ ఇప్పుడు బలంగా ఉంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -915,9 +915,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/te_telugu/c03_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c03_08"
                                    }
                                ]
                   },
@@ -930,7 +930,7 @@
                                        "id":  "4.1",
                                        "demo":  "",
                                        "text":  "స్కానర్‌లో, వంగిన ప్రోటాన్‌లు సెకనుకు 42.6 మిలియన్ సార్లు తిరుగుతాయి.",
-                                       "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
+                                       "generic":  "స్కానర్‌లో, వంగిన ప్రోటాన్‌లు సెకనుకు 42.6 మిలియన్ సార్లు తిరుగుతాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -942,15 +942,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  4.675,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/te_telugu/c04_01",
-                                       "clipGeneric":  "Narration/am_michael/c04_01g"
+                                       "clipGeneric":  "Narration/te_telugu/c04_01"
                                    },
                                    {
                                        "id":  "4.2",
                                        "demo":  "",
                                        "text":  "మారుతున్న అయస్కాంత ప్రవాహం రిసీవ్ లూప్‌లో వోల్టేజ్‌ను ప్రేరేపిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "మారుతున్న అయస్కాంత ప్రవాహం రిసీవ్ లూప్‌లో వోల్టేజ్‌ను ప్రేరేపిస్తుంది.",
                                        "refs":  [
                                                     "coil.rx"
                                                 ],
@@ -962,15 +962,15 @@
                                                    "speed":  "carrier"
                                                },
                                        "dur":  4.65,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.65,
                                        "clip":  "Narration/te_telugu/c04_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_02"
                                    },
                                    {
                                        "id":  "4.3",
                                        "demo":  "",
                                        "text":  "రిసీవర్ ఆ వోల్టేజ్‌ను సెకనుకు 122.88 మిలియన్ సార్లు నేరుగా నమూనా చేస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "రిసీవర్ ఆ వోల్టేజ్‌ను సెకనుకు 122.88 మిలియన్ సార్లు నేరుగా నమూనా చేస్తుంది.",
                                        "refs":  [
                                                     "rx.adc"
                                                 ],
@@ -982,15 +982,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.85,
                                        "clip":  "Narration/te_telugu/c04_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_03"
                                    },
                                    {
                                        "id":  "4.4",
                                        "demo":  "",
                                        "text":  "ఇది ప్రతి నమూనాను RF ఫ్రీక్వెన్సీ వద్ద కొసైన్ మరియు సైన్‌లతో గుణిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఇది ప్రతి నమూనాను RF ఫ్రీక్వెన్సీ వద్ద కొసైన్ మరియు సైన్‌లతో గుణిస్తుంది.",
                                        "refs":  [
                                                     "rx.mix"
                                                 ],
@@ -998,15 +998,15 @@
 
                                                },
                                        "dur":  5.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.3,
                                        "clip":  "Narration/te_telugu/c04_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_04"
                                    },
                                    {
                                        "id":  "4.5",
                                        "demo":  "",
                                        "text":  "ఫిల్టర్‌లు నెమ్మది భాగాన్ని ఉంచుతాయి: సెకనుకు 32 వేల సంఖ్యా జంటలు.",
-                                       "generic":  "",
+                                       "generic":  "ఫిల్టర్‌లు నెమ్మది భాగాన్ని ఉంచుతాయి: సెకనుకు 32 వేల సంఖ్యా జంటలు.",
                                        "refs":  [
                                                     "rx.filter"
                                                 ],
@@ -1014,15 +1014,15 @@
 
                                                },
                                        "dur":  4.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.9,
                                        "clip":  "Narration/te_telugu/c04_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_05"
                                    },
                                    {
                                        "id":  "4.6",
                                        "demo":  "",
                                        "text":  "ప్రతి జంట I మరియు Q బాణం: కాయిల్ చూసే వంగిన అయస్కాంతీకరణ.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి జంట I మరియు Q బాణం: కాయిల్ చూసే వంగిన అయస్కాంతీకరణ.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1030,15 +1030,15 @@
 
                                                },
                                        "dur":  5.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.5,
                                        "clip":  "Narration/te_telugu/c04_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_06"
                                    },
                                    {
                                        "id":  "4.7",
                                        "demo":  "",
                                        "text":  "దాని రంగు దాని దశ, సరిగ్గా ప్రోటాన్‌ల రంగుల మాదిరిగానే ఉంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "దాని రంగు దాని దశ, సరిగ్గా ప్రోటాన్‌ల రంగుల మాదిరిగానే ఉంటుంది.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1046,15 +1046,15 @@
 
                                                },
                                        "dur":  4.3,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.3,
                                        "clip":  "Narration/te_telugu/c04_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_07"
                                    },
                                    {
                                        "id":  "4.8",
                                        "demo":  "",
                                        "text":  "ఇప్పుడు సమయం వంద రెట్లు వేగంగా నడుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఇప్పుడు సమయం వంద రెట్లు వేగంగా నడుస్తుంది.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1066,15 +1066,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/te_telugu/c04_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_08"
                                    },
                                    {
                                        "id":  "4.9",
                                        "demo":  "",
                                        "text":  "ప్రతి జంట సిగ్నల్ ప్లాట్‌లో సమయానికి వ్యతిరేకంగా గీసిన గీతలో చేరుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి జంట సిగ్నల్ ప్లాట్‌లో సమయానికి వ్యతిరేకంగా గీసిన గీతలో చేరుతుంది.",
                                        "refs":  [
                                                     "signal.trace"
                                                 ],
@@ -1086,15 +1086,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/te_telugu/c04_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_09"
                                    },
                                    {
                                        "id":  "4.10",
                                        "demo":  "",
                                        "text":  "సిగ్నల్ తగ్గుతుంది: చేతి అంతటా అయస్కాంత క్షేత్రం స్వల్పంగా మారడంతో ప్రోటాన్లు చెల్లాచెదురవుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "సిగ్నల్ తగ్గుతుంది: చేతి అంతటా అయస్కాంత క్షేత్రం స్వల్పంగా మారడంతో ప్రోటాన్లు చెల్లాచెదురవుతాయి.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "hand.glow"
@@ -1107,15 +1107,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.35,
                                        "clip":  "Narration/te_telugu/c04_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_10"
                                    },
                                    {
                                        "id":  "4.11",
                                        "demo":  "",
                                        "text":  "ప్రతి ప్రోటాన్ యొక్క విలోమ భాగం క్షీణిస్తుంది మరియు రేఖాంశ అమరిక మళ్లీ పెరుగుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి ప్రోటాన్ యొక్క విలోమ భాగం క్షీణిస్తుంది మరియు రేఖాంశ అమరిక మళ్లీ పెరుగుతుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1127,15 +1127,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  4.8,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.8,
                                        "clip":  "Narration/te_telugu/c04_11",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_11"
                                    },
                                    {
                                        "id":  "4.12",
                                        "demo":  "",
                                        "text":  "కండరాల విలోమ భాగం కొన్ని మిల్లీసెకన్లలో మాయమవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "కండరాల విలోమ భాగం కొన్ని మిల్లీసెకన్లలో మాయమవుతుంది.",
                                        "refs":  [
                                                     "spins.kind:muscle"
                                                 ],
@@ -1147,15 +1147,15 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/te_telugu/c04_12",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_12"
                                    },
                                    {
                                        "id":  "4.13",
                                        "demo":  "",
                                        "text":  "కొవ్వు సిగ్నల్ మరింత నెమ్మదిగా క్షీణిస్తుంది మరియు వాటి రంగు కొద్దిగా మారుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "కొవ్వు సిగ్నల్ మరింత నెమ్మదిగా క్షీణిస్తుంది మరియు వాటి రంగు కొద్దిగా మారుతుంది.",
                                        "refs":  [
                                                     "spins.kind:fat"
                                                 ],
@@ -1167,9 +1167,9 @@
                                                    "speed":  "relax"
                                                },
                                        "dur":  6.275,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.275,
                                        "clip":  "Narration/te_telugu/c04_13",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c04_13"
                                    }
                                ]
                   },
@@ -1182,7 +1182,7 @@
                                        "id":  "5.1",
                                        "demo":  "",
                                        "text":  "విరామం తర్వాత, ప్రోటాన్‌లు మళ్లీ క్షేత్రం వెంట అమరి మళ్లీ వంగుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "విరామం తర్వాత, ప్రోటాన్‌లు మళ్లీ క్షేత్రం వెంట అమరి మళ్లీ వంగుతాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1190,15 +1190,15 @@
                                                    "cut":  "hard2.rf.end"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/te_telugu/c05_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_01"
                                    },
                                    {
                                        "id":  "5.2",
                                        "demo":  "",
                                        "text":  "ఇవి ఊదా రంగులో ఉన్న Z గ్రేడియంట్ కాయిల్స్.",
-                                       "generic":  "",
+                                       "generic":  "ఇవి ఊదా రంగులో ఉన్న Z గ్రేడియంట్ కాయిల్స్.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1206,15 +1206,15 @@
 
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/te_telugu/c05_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_02"
                                    },
                                    {
                                        "id":  "5.3",
                                        "demo":  "",
                                        "text":  "వాటి కరెంట్ పల్స్ సీక్వెన్స్ యొక్క Gz వరుసలో కనిపిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "వాటి కరెంట్ పల్స్ సీక్వెన్స్ యొక్క Gz వరుసలో కనిపిస్తుంది.",
                                        "refs":  [
                                                     "sequence"
                                                 ],
@@ -1222,15 +1222,15 @@
 
                                                },
                                        "dur":  4.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.05,
                                        "clip":  "Narration/te_telugu/c05_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_03"
                                    },
                                    {
                                        "id":  "5.4",
                                        "demo":  "",
                                        "text":  "ఇది బోర్ వెంట క్షేత్రాన్ని పెంచుతుంది: క్షేత్రం బలంగా ఉన్న చోట గీతలు ప్రకాశిస్తాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఇది బోర్ వెంట క్షేత్రాన్ని పెంచుతుంది: క్షేత్రం బలంగా ఉన్న చోట గీతలు ప్రకాశిస్తాయి.",
                                        "refs":  [
                                                     "field.b"
                                                 ],
@@ -1242,15 +1242,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.05,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.05,
                                        "clip":  "Narration/te_telugu/c05_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_04"
                                    },
                                    {
                                        "id":  "5.5",
                                        "demo":  "",
                                        "text":  "బ్లాక్‌లో, ఈ ఊదా బాణం Z వెంట పెరుగుతున్న క్షేత్రాన్ని చూపుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "బ్లాక్‌లో, ఈ ఊదా బాణం Z వెంట పెరుగుతున్న క్షేత్రాన్ని చూపుతుంది.",
                                        "refs":  [
                                                     "cube.field"
                                                 ],
@@ -1262,15 +1262,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/te_telugu/c05_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_05"
                                    },
                                    {
                                        "id":  "5.6",
                                        "demo":  "",
                                        "text":  "ప్రతి తలం దాని స్వంత పౌనఃపున్యం వద్ద తిరుగుతుంది, రంగులు Z వెంట మెలితిరుగుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి తలం దాని స్వంత పౌనఃపున్యం వద్ద తిరుగుతుంది, రంగులు Z వెంట మెలితిరుగుతాయి.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1282,15 +1282,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.2,
                                        "clip":  "Narration/te_telugu/c05_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_06"
                                    },
                                    {
                                        "id":  "5.7",
                                        "demo":  "",
                                        "text":  "కరెంట్ ఆగినప్పుడు, ప్రతి తలం మళ్లీ ఒకే ఫ్రీక్వెన్సీని పంచుకుంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "కరెంట్ ఆగినప్పుడు, ప్రతి తలం మళ్లీ ఒకే ఫ్రీక్వెన్సీని పంచుకుంటుంది.",
                                        "refs":  [
                                                     "spins.all"
                                                 ],
@@ -1302,15 +1302,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.625,
                                        "clip":  "Narration/te_telugu/c05_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_07"
                                    },
                                    {
                                        "id":  "5.8",
                                        "demo":  "",
                                        "text":  "దశలు చెల్లాచెదురు కావడంతో ప్రోటాన్లు రద్దవుతాయి: సిగ్నల్ అదృశ్యమవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "దశలు చెల్లాచెదురు కావడంతో ప్రోటాన్లు రద్దవుతాయి: సిగ్నల్ అదృశ్యమవుతుంది.",
                                        "refs":  [
                                                     "signal"
                                                 ],
@@ -1318,15 +1318,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/te_telugu/c05_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_08"
                                    },
                                    {
                                        "id":  "5.9",
                                        "demo":  "",
                                        "text":  "కరెంట్‌ను రివర్స్ చేయడం వల్ల మెలిక విప్పుకుంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "కరెంట్‌ను రివర్స్ చేయడం వల్ల మెలిక విప్పుకుంటుంది.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1338,15 +1338,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.0,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.0,
                                        "clip":  "Narration/te_telugu/c05_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_09"
                                    },
                                    {
                                        "id":  "5.10",
                                        "demo":  "",
                                        "text":  "రంగులు మళ్లీ వరుసలో ఉంటాయి మరియు సిగ్నల్ తిరిగి వస్తుంది: ఇది ఎకో (Echo).",
-                                       "generic":  "",
+                                       "generic":  "రంగులు మళ్లీ వరుసలో ఉంటాయి మరియు సిగ్నల్ తిరిగి వస్తుంది: ఇది ఎకో (Echo).",
                                        "refs":  [
                                                     "signal",
                                                     "spins.all"
@@ -1355,9 +1355,9 @@
 
                                                },
                                        "dur":  4.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.175,
                                        "clip":  "Narration/te_telugu/c05_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c05_10"
                                    }
                                ]
                   },
@@ -1370,7 +1370,7 @@
                                        "id":  "6.1",
                                        "demo":  "",
                                        "text":  "మరొక విరామం తర్వాత, Z కాయిల్స్ మళ్లీ కరెంట్‌ను తీసుకువెళతాయి.",
-                                       "generic":  "",
+                                       "generic":  "మరొక విరామం తర్వాత, Z కాయిల్స్ మళ్లీ కరెంట్‌ను తీసుకువెళతాయి.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1378,15 +1378,15 @@
                                                    "cut":  "s0.r0.ssup.end"
                                                },
                                        "dur":  3.9,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.9,
                                        "clip":  "Narration/te_telugu/c06_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_01"
                                    },
                                    {
                                        "id":  "6.2",
                                        "demo":  "",
                                        "text":  "ప్రతి తలం యొక్క ఫ్రీక్వెన్సీ ఇప్పుడు బోర్ వెంట క్రమంగా పెరుగుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి తలం యొక్క ఫ్రీక్వెన్సీ ఇప్పుడు బోర్ వెంట క్రమంగా పెరుగుతుంది.",
                                        "refs":  [
                                                     "field.b",
                                                     "cube.field"
@@ -1395,15 +1395,15 @@
 
                                                },
                                        "dur":  4.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.125,
                                        "clip":  "Narration/te_telugu/c06_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_02"
                                    },
                                    {
                                        "id":  "6.3",
                                        "demo":  "",
                                        "text":  "Z గ్రేడియంట్ యాక్టివ్‌గా ఉన్నప్పుడు ఈ పల్స్ మధ్య తలాన్ని లక్ష్యంగా చేసుకుంటుంది.",
-                                       "generic":  "With the z gradient active, this pulse\u0027s centre frequency targets one plane.",
+                                       "generic":  "Z గ్రేడియంట్ యాక్టివ్‌గా ఉన్నప్పుడు ఈ పల్స్ మధ్య తలాన్ని లక్ష్యంగా చేసుకుంటుంది.",
                                        "refs":  [
                                                     "coil.rf",
                                                     "coil.gz"
@@ -1416,15 +1416,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.675,
-                                       "durGeneric":  5.4,
+                                       "durGeneric":  5.675,
                                        "clip":  "Narration/te_telugu/c06_03",
-                                       "clipGeneric":  "Narration/am_michael/c06_03g"
+                                       "clipGeneric":  "Narration/te_telugu/c06_03"
                                    },
                                    {
                                        "id":  "6.4",
                                        "demo":  "",
                                        "text":  "దాని క్షేత్రం ఒకేసారి మొత్తం భాగాన్ని చేరుకుంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "దాని క్షేత్రం ఒకేసారి మొత్తం భాగాన్ని చేరుకుంటుంది.",
                                        "refs":  [
                                                     "field.b1"
                                                 ],
@@ -1436,15 +1436,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.1,
                                        "clip":  "Narration/te_telugu/c06_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_04"
                                    },
                                    {
                                        "id":  "6.5",
                                        "demo":  "",
                                        "text":  "1500 హెర్ట్జ్ బ్యాండ్‌లోని ప్రోటాన్‌లు మాత్రమే అనుగుణంగా ఉండి వంగుతాయి.",
-                                       "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
+                                       "generic":  "1500 హెర్ట్జ్ బ్యాండ్‌లోని ప్రోటాన్‌లు మాత్రమే అనుగుణంగా ఉండి వంగుతాయి.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1456,15 +1456,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  5.9,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/te_telugu/c06_05",
-                                       "clipGeneric":  "Narration/am_michael/c06_05g"
+                                       "clipGeneric":  "Narration/te_telugu/c06_05"
                                    },
                                    {
                                        "id":  "6.6",
                                        "demo":  "",
                                        "text":  "ఇతర ప్రాంతాలలో నెట్టివేత రద్దవుతుంది: అవి మసకగానే ఉంటాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఇతర ప్రాంతాలలో నెట్టివేత రద్దవుతుంది: అవి మసకగానే ఉంటాయి.",
                                        "refs":  [
                                                     "spins.off"
                                                 ],
@@ -1476,15 +1476,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.45,
                                        "clip":  "Narration/te_telugu/c06_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_06"
                                    },
                                    {
                                        "id":  "6.7",
                                        "demo":  "",
                                        "text":  "వంగిన ప్రోటాన్‌లు 5 మి.మీ మందపాటి స్లాబ్‌ను ఏర్పరుస్తాయి.",
-                                       "generic":  "The tipped protons form one slab.",
+                                       "generic":  "వంగిన ప్రోటాన్‌లు 5 మి.మీ మందపాటి స్లాబ్‌ను ఏర్పరుస్తాయి.",
                                        "refs":  [
                                                     "spins.band",
                                                     "hand.glow"
@@ -1493,15 +1493,15 @@
 
                                                },
                                        "dur":  3.775,
-                                       "durGeneric":  2.65,
+                                       "durGeneric":  3.775,
                                        "clip":  "Narration/te_telugu/c06_07",
-                                       "clipGeneric":  "Narration/am_michael/c06_07g"
+                                       "clipGeneric":  "Narration/te_telugu/c06_07"
                                    },
                                    {
                                        "id":  "6.8",
                                        "demo":  "",
                                        "text":  "దాని మందం పల్స్ బ్యాండ్‌విడ్త్ మరియు Z వెంట ఫ్రీక్వెన్సీ మార్పు రేటుపై ఆధారపడి ఉంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "దాని మందం పల్స్ బ్యాండ్‌విడ్త్ మరియు Z వెంట ఫ్రీక్వెన్సీ మార్పు రేటుపై ఆధారపడి ఉంటుంది.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1509,15 +1509,15 @@
 
                                                },
                                        "dur":  6.15,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  6.15,
                                        "clip":  "Narration/te_telugu/c06_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_08"
                                    },
                                    {
                                        "id":  "6.9",
                                        "demo":  "",
                                        "text":  "స్లాబ్ మందం వెంట వాటి రంగులు వేరు చేయబడ్డాయి.",
-                                       "generic":  "",
+                                       "generic":  "స్లాబ్ మందం వెంట వాటి రంగులు వేరు చేయబడ్డాయి.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1525,15 +1525,15 @@
 
                                                },
                                        "dur":  3.95,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.95,
                                        "clip":  "Narration/te_telugu/c06_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_09"
                                    },
                                    {
                                        "id":  "6.10",
                                        "demo":  "",
                                        "text":  "సగం నిడివి గల రివర్స్డ్ Z పల్స్ వాటిని మళ్లీ సరళ రేఖలోకి తెస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "సగం నిడివి గల రివర్స్డ్ Z పల్స్ వాటిని మళ్లీ సరళ రేఖలోకి తెస్తుంది.",
                                        "refs":  [
                                                     "coil.gz"
                                                 ],
@@ -1545,9 +1545,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.35,
                                        "clip":  "Narration/te_telugu/c06_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c06_10"
                                    }
                                ]
                   },
@@ -1560,7 +1560,7 @@
                                        "id":  "7.1",
                                        "demo":  "",
                                        "text":  "ఇవి సియాన్ రంగులో ఉన్న X గ్రేడియంట్ కాయిల్స్.",
-                                       "generic":  "",
+                                       "generic":  "ఇవి సియాన్ రంగులో ఉన్న X గ్రేడియంట్ కాయిల్స్.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1572,15 +1572,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.35,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.35,
                                        "clip":  "Narration/te_telugu/c07_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_01"
                                    },
                                    {
                                        "id":  "7.2",
                                        "demo":  "",
                                        "text":  "ఒక చిన్న రివర్స్డ్ పల్స్ మొదట స్లాబ్ రంగులను X వెంట తిప్పుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఒక చిన్న రివర్స్డ్ పల్స్ మొదట స్లాబ్ రంగులను X వెంట తిప్పుతుంది.",
                                        "refs":  [
                                                     "spins.band",
                                                     "cube.field"
@@ -1593,15 +1593,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.25,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.25,
                                        "clip":  "Narration/te_telugu/c07_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_02"
                                    },
                                    {
                                        "id":  "7.3",
                                        "demo":  "",
                                        "text":  "తరువాత కరెంట్ మారుతుంది మరియు రిసీవర్ శాంప్లింగ్ ప్రారంభమవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "తరువాత కరెంట్ మారుతుంది మరియు రిసీవర్ శాంప్లింగ్ ప్రారంభమవుతుంది.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1613,15 +1613,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/te_telugu/c07_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_03"
                                    },
                                    {
                                        "id":  "7.4",
                                        "demo":  "",
                                        "text":  "సియాన్ బాణం చూపినట్లు క్షేత్రం ఇప్పుడు X వెంట పెరుగుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "సియాన్ బాణం చూపినట్లు క్షేత్రం ఇప్పుడు X వెంట పెరుగుతుంది.",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1634,15 +1634,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.325,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.325,
                                        "clip":  "Narration/te_telugu/c07_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_04"
                                    },
                                    {
                                        "id":  "7.5",
                                        "demo":  "",
                                        "text":  "ప్రతి X వద్ద ఉన్న ప్రోటాన్లు వాటి స్వంత వేగంతో తిరిగి మెలికను విప్పుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి X వద్ద ఉన్న ప్రోటాన్లు వాటి స్వంత వేగంతో తిరిగి మెలికను విప్పుతాయి.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1654,15 +1654,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/te_telugu/c07_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_05"
                                    },
                                    {
                                        "id":  "7.6",
                                        "demo":  "",
                                        "text":  "సగం మార్గంలో మెలిక పూర్తిగా తీసివేయబడి సిగ్నల్ గరిష్ట స్థాయికి చేరుకుంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "సగం మార్గంలో మెలిక పూర్తిగా తీసివేయబడి సిగ్నల్ గరిష్ట స్థాయికి చేరుకుంటుంది.",
                                        "refs":  [
                                                     "signal.trace",
                                                     "spins.band"
@@ -1675,15 +1675,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/te_telugu/c07_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_06"
                                    },
                                    {
                                        "id":  "7.7",
                                        "demo":  "",
                                        "text":  "ప్రతి నమూనా ఆ క్షణంలో మొత్తం స్లాబ్ యొక్క మొత్తం అవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి నమూనా ఆ క్షణంలో మొత్తం స్లాబ్ యొక్క మొత్తం అవుతుంది.",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1696,15 +1696,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.225,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.225,
                                        "clip":  "Narration/te_telugu/c07_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_07"
                                    },
                                    {
                                        "id":  "7.8",
                                        "demo":  "",
                                        "text":  "X ని పంచుకునే ప్రోటాన్లు ఒకే విధంగా తిరుగుతాయి, కాబట్టి ఈ రీడౌట్ వాటిని వేరు చేయలేదు.",
-                                       "generic":  "",
+                                       "generic":  "X ని పంచుకునే ప్రోటాన్లు ఒకే విధంగా తిరుగుతాయి, కాబట్టి ఈ రీడౌట్ వాటిని వేరు చేయలేదు.",
                                        "refs":  [
                                                     "spins.col"
                                                 ],
@@ -1716,15 +1716,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.925,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.925,
                                        "clip":  "Narration/te_telugu/c07_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_08"
                                    },
                                    {
                                        "id":  "7.9",
                                        "demo":  "",
                                        "text":  "ఈ నమూనాలు K-స్పేస్ అనే పట్టిక యొక్క ఒక వరుసను నింపుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఈ నమూనాలు K-స్పేస్ అనే పట్టిక యొక్క ఒక వరుసను నింపుతాయి.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1732,15 +1732,15 @@
 
                                                },
                                        "dur":  4.725,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.725,
                                        "clip":  "Narration/te_telugu/c07_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_09"
                                    },
                                    {
                                        "id":  "7.10",
                                        "demo":  "",
                                        "text":  "వరుస వెంట kx ప్రతి నమూనా వద్ద X మెలికల సంఖ్యను లెక్కిస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "వరుస వెంట kx ప్రతి నమూనా వద్ద X మెలికల సంఖ్యను లెక్కిస్తుంది.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1748,9 +1748,9 @@
 
                                                },
                                        "dur":  4.475,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.475,
                                        "clip":  "Narration/te_telugu/c07_10",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c07_10"
                                    }
                                ]
                   },
@@ -1763,7 +1763,7 @@
                                        "id":  "8.1",
                                        "demo":  "",
                                        "text":  "విరామం తర్వాత, అదే స్లాబ్ మళ్లీ ఉత్తేజితమవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "విరామం తర్వాత, అదే స్లాబ్ మళ్లీ ఉత్తేజితమవుతుంది.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1771,15 +1771,15 @@
                                                    "cut":  "s0.r1.reph.end"
                                                },
                                        "dur":  3.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.575,
                                        "clip":  "Narration/te_telugu/c08_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_01"
                                    },
                                    {
                                        "id":  "8.2",
                                        "demo":  "",
                                        "text":  "ఈసారి నారింజ రంగు Y గ్రేడియంట్ కాయిల్స్ మొదట పల్స్‌ను తీసుకువెళతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఈసారి నారింజ రంగు Y గ్రేడియంట్ కాయిల్స్ మొదట పల్స్‌ను తీసుకువెళతాయి.",
                                        "refs":  [
                                                     "coil.gy",
                                                     "sequence"
@@ -1792,15 +1792,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/te_telugu/c08_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_02"
                                    },
                                    {
                                        "id":  "8.3",
                                        "demo":  "",
                                        "text":  "క్షేత్రం ఇప్పుడు Y వెంట పెరుగుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "క్షేత్రం ఇప్పుడు Y వెంట పెరుగుతుంది.",
                                        "refs":  [
                                                     "cube.field",
                                                     "field.b"
@@ -1813,15 +1813,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.5,
                                        "clip":  "Narration/te_telugu/c08_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_03"
                                    },
                                    {
                                        "id":  "8.4",
                                        "demo":  "",
                                        "text":  "పైభాగంలో ఉన్న ప్రోటాన్లు వేగంగా తిరుగుతాయి మరియు రంగులు Y వెంట మెలితిరుగుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "పైభాగంలో ఉన్న ప్రోటాన్లు వేగంగా తిరుగుతాయి మరియు రంగులు Y వెంట మెలితిరుగుతాయి.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1833,15 +1833,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/te_telugu/c08_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_04"
                                    },
                                    {
                                        "id":  "8.5",
                                        "demo":  "",
                                        "text":  "కరెంట్ ఆగినప్పుడు మెలిక అలాగే ఉంటుంది.",
-                                       "generic":  "",
+                                       "generic":  "కరెంట్ ఆగినప్పుడు మెలిక అలాగే ఉంటుంది.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1849,15 +1849,15 @@
 
                                                },
                                        "dur":  2.7,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.7,
                                        "clip":  "Narration/te_telugu/c08_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_05"
                                    },
                                    {
                                        "id":  "8.6",
                                        "demo":  "",
                                        "text":  "దాని మలుపుల సంఖ్య ky పల్స్ బలం మరియు వ్యవధి ద్వారా నిర్ణయించబడుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "దాని మలుపుల సంఖ్య ky పల్స్ బలం మరియు వ్యవధి ద్వారా నిర్ణయించబడుతుంది.",
                                        "refs":  [
                                                     "coil.gy",
                                                     "kspace"
@@ -1866,15 +1866,15 @@
 
                                                },
                                        "dur":  5.075,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.075,
                                        "clip":  "Narration/te_telugu/c08_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_06"
                                    },
                                    {
                                        "id":  "8.7",
                                        "demo":  "",
                                        "text":  "తరువాత రీడౌట్ మునుపటిలా నడుస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "తరువాత రీడౌట్ మునుపటిలా నడుస్తుంది.",
                                        "refs":  [
                                                     "coil.gx"
                                                 ],
@@ -1886,15 +1886,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  2.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  2.625,
                                        "clip":  "Narration/te_telugu/c08_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_07"
                                    },
                                    {
                                        "id":  "8.8",
                                        "demo":  "",
                                        "text":  "ప్రతి నమూనా ఇప్పుడు Y మెలికతో స్లాబ్ ప్రోటాన్‌లను కలుపుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి నమూనా ఇప్పుడు Y మెలికతో స్లాబ్ ప్రోటాన్‌లను కలుపుతుంది.",
                                        "refs":  [
                                                     "spins.band",
                                                     "signal.trace"
@@ -1907,15 +1907,15 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  5.175,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.175,
                                        "clip":  "Narration/te_telugu/c08_08",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_08"
                                    },
                                    {
                                        "id":  "8.9",
                                        "demo":  "",
                                        "text":  "ఈ నమూనాలు K-స్పేస్ యొక్క మరొక వరుసను నింపుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఈ నమూనాలు K-స్పేస్ యొక్క మరొక వరుసను నింపుతాయి.",
                                        "refs":  [
                                                     "kspace.row"
                                                 ],
@@ -1927,9 +1927,9 @@
                                                    "speed":  "pulse"
                                                },
                                        "dur":  3.125,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.125,
                                        "clip":  "Narration/te_telugu/c08_09",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c08_09"
                                    }
                                ]
                   },
@@ -1942,7 +1942,7 @@
                                        "id":  "9.1",
                                        "demo":  "",
                                        "text":  "స్కానర్ ప్రతిసారీ వేర్వేరు Y పల్స్‌తో దీన్ని పునరావృతం చేస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "స్కానర్ ప్రతిసారీ వేర్వేరు Y పల్స్‌తో దీన్ని పునరావృతం చేస్తుంది.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1950,15 +1950,15 @@
 
                                                },
                                        "dur":  4.2,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.2,
                                        "clip":  "Narration/te_telugu/c09_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_01"
                                    },
                                    {
                                        "id":  "9.2",
                                        "demo":  "",
                                        "text":  "ఇక్కడ ప్రతి పునరావృతం దాని ఎకో వద్ద మాత్రమే చూపబడుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఇక్కడ ప్రతి పునరావృతం దాని ఎకో వద్ద మాత్రమే చూపబడుతుంది.",
                                        "refs":  [
                                                     "spins.band"
                                                 ],
@@ -1966,15 +1966,15 @@
 
                                                },
                                        "dur":  3.5,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.5,
                                        "clip":  "Narration/te_telugu/c09_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_02"
                                    },
                                    {
                                        "id":  "9.3",
                                        "demo":  "",
                                        "text":  "ఎక్కువ మలుపులు K-స్పేస్ మధ్య నుండి దూరంగా ఉన్న వరుసలను నింపుతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఎక్కువ మలుపులు K-స్పేస్ మధ్య నుండి దూరంగా ఉన్న వరుసలను నింపుతాయి.",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -1982,15 +1982,15 @@
 
                                                },
                                        "dur":  3.85,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.85,
                                        "clip":  "Narration/te_telugu/c09_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_03"
                                    },
                                    {
                                        "id":  "9.4",
                                        "demo":  "",
                                        "text":  "వరుసలు వచ్చే కొద్దీ స్లాబ్ ఉన్న ప్రదేశంలో చిత్రం స్పష్టమవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "వరుసలు వచ్చే కొద్దీ స్లాబ్ ఉన్న ప్రదేశంలో చిత్రం స్పష్టమవుతుంది.",
                                        "refs":  [
                                                     "image.slabs",
                                                     "image"
@@ -1999,15 +1999,15 @@
 
                                                },
                                        "dur":  4.45,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.45,
                                        "clip":  "Narration/te_telugu/c09_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_04"
                                    },
                                    {
                                        "id":  "9.5",
                                        "demo":  "",
                                        "text":  "ప్రతి బిందువుకు మెలికలను రద్దు చేసి నమూనాలు మళ్లీ జోడించబడతాయి.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి బిందువుకు మెలికలను రద్దు చేసి నమూనాలు మళ్లీ జోడించబడతాయి.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2015,15 +2015,15 @@
 
                                                },
                                        "dur":  4.875,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.875,
                                        "clip":  "Narration/te_telugu/c09_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_05"
                                    },
                                    {
                                        "id":  "9.6",
                                        "demo":  "",
                                        "text":  "ఆ బిందువు యొక్క స్వంత సిగ్నల్ మాత్రమే కలుస్తుంది; మిగిలినది రద్దవుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ఆ బిందువు యొక్క స్వంత సిగ్నల్ మాత్రమే కలుస్తుంది; మిగిలినది రద్దవుతుంది.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2031,15 +2031,15 @@
 
                                                },
                                        "dur":  4.1,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.1,
                                        "clip":  "Narration/te_telugu/c09_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_06"
                                    },
                                    {
                                        "id":  "9.7",
                                        "demo":  "",
                                        "text":  "కొద్ది మలుపులు ఉన్న వరుసలు ఎక్కువ సిగ్నల్‌ను మోస్తాయి; బయటి వరుసలు చక్కటి వివరాలను జోడిస్తాయి.",
-                                       "generic":  "",
+                                       "generic":  "కొద్ది మలుపులు ఉన్న వరుసలు ఎక్కువ సిగ్నల్‌ను మోస్తాయి; బయటి వరుసలు చక్కటి వివరాలను జోడిస్తాయి.",
                                        "refs":  [
                                                     "kspace"
                                                 ],
@@ -2047,9 +2047,9 @@
 
                                                },
                                        "dur":  5.375,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.375,
                                        "clip":  "Narration/te_telugu/c09_07",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c09_07"
                                    }
                                ]
                   },
@@ -2062,7 +2062,7 @@
                                        "id":  "10.1",
                                        "demo":  "",
                                        "text":  "RF ఫ్రీక్వెన్సీని మార్చడం వల్ల సరిపోలే తలం బోర్ వెంట కదులుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "RF ఫ్రీక్వెన్సీని మార్చడం వల్ల సరిపోలే తలం బోర్ వెంట కదులుతుంది.",
                                        "refs":  [
                                                     "hand.glow",
                                                     "image.slabs"
@@ -2071,15 +2071,15 @@
 
                                                },
                                        "dur":  4.775,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.775,
                                        "clip":  "Narration/te_telugu/c10_01",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c10_01"
                                    },
                                    {
                                        "id":  "10.2",
                                        "demo":  "",
                                        "text":  "ప్రతి స్లాబ్ అదే విధంగా ఉత్తేజపరచబడి కొలవబడుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "ప్రతి స్లాబ్ అదే విధంగా ఉత్తేజపరచబడి కొలవబడుతుంది.",
                                        "refs":  [
                                                     "image.slabs"
                                                 ],
@@ -2087,15 +2087,15 @@
 
                                                },
                                        "dur":  3.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  3.6,
                                        "clip":  "Narration/te_telugu/c10_02",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c10_02"
                                    },
                                    {
                                        "id":  "10.3",
                                        "demo":  "",
                                        "text":  "పూర్తి స్టాక్ చేతిని కవర్ చేస్తుంది, ప్రతి స్లైస్ కొలిచిన తర్వాత మాత్రమే జోడించబడుతుంది.",
-                                       "generic":  "",
+                                       "generic":  "పూర్తి స్టాక్ చేతిని కవర్ చేస్తుంది, ప్రతి స్లైస్ కొలిచిన తర్వాత మాత్రమే జోడించబడుతుంది.",
                                        "refs":  [
                                                     "recon",
                                                     "image.slabs"
@@ -2104,15 +2104,15 @@
 
                                                },
                                        "dur":  5.55,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.55,
                                        "clip":  "Narration/te_telugu/c10_03",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c10_03"
                                    },
                                    {
                                        "id":  "10.4",
                                        "demo":  "",
                                        "text":  "దాని ప్రకాశం కణజాలం యొక్క ప్రోటాన్లు మరియు అవి ఎంత వేగంగా విశ్రాంతి పొందుతాయి అనే దాని నుండి వస్తుంది.",
-                                       "generic":  "",
+                                       "generic":  "దాని ప్రకాశం కణజాలం యొక్క ప్రోటాన్లు మరియు అవి ఎంత వేగంగా విశ్రాంతి పొందుతాయి అనే దాని నుండి వస్తుంది.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2120,15 +2120,15 @@
 
                                                },
                                        "dur":  4.625,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.625,
                                        "clip":  "Narration/te_telugu/c10_04",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c10_04"
                                    },
                                    {
                                        "id":  "10.5",
                                        "demo":  "",
                                        "text":  "ఎముక మరియు స్నాయువులు ఒక మిల్లీసెకనులో సిగ్నల్‌ను కోల్పోతాయి, కాబట్టి అవి చీకటిగా ఉంటాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఎముక మరియు స్నాయువులు ఒక మిల్లీసెకనులో సిగ్నల్‌ను కోల్పోతాయి, కాబట్టి అవి చీకటిగా ఉంటాయి.",
                                        "refs":  [
                                                     "image"
                                                 ],
@@ -2136,15 +2136,15 @@
 
                                                },
                                        "dur":  5.6,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  5.6,
                                        "clip":  "Narration/te_telugu/c10_05",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c10_05"
                                    },
                                    {
                                        "id":  "10.6",
                                        "demo":  "",
                                        "text":  "ఇక్కడ ఉన్న ప్రతి నమూనా, వరుస మరియు చిత్రం మీరు చూసిన ప్రోటాన్‌ల నుండి వచ్చాయి.",
-                                       "generic":  "",
+                                       "generic":  "ఇక్కడ ఉన్న ప్రతి నమూనా, వరుస మరియు చిత్రం మీరు చూసిన ప్రోటాన్‌ల నుండి వచ్చాయి.",
                                        "refs":  [
                                                     "spins.all",
                                                     "image"
@@ -2153,9 +2153,9 @@
 
                                                },
                                        "dur":  4.575,
-                                       "durGeneric":  0.0,
+                                       "durGeneric":  4.575,
                                        "clip":  "Narration/te_telugu/c10_06",
-                                       "clipGeneric":  ""
+                                       "clipGeneric":  "Narration/te_telugu/c10_06"
                                    }
                                ]
                   }

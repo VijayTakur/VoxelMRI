@@ -634,7 +634,14 @@ namespace SynthVox.VoxelMRI
                 {
                     string path = PlaybackRate == 1 ? cue.Clip : "NarrationSpeed" + PlaybackRate + "/" + cue.Clip.Substring("Narration/".Length);
                     var clip = Resources.Load<AudioClip>(path);
+                    float pitch = 1f;
                     if (clip == null)
+                    {
+                        // Load regional audio clip and pitch-scale it to 2x or 4x
+                        clip = Resources.Load<AudioClip>(cue.Clip);
+                        if (clip != null && PlaybackRate > 1) pitch = PlaybackRate;
+                    }
+                    if (clip == null && (VoiceName == "am_michael" || VoiceName == "bm_george" || VoiceName == "en_english"))
                     {
                         string baseFile = System.IO.Path.GetFileName(cue.Clip);
                         string fallbackPath = PlaybackRate == 1 ? ("Narration/am_michael/" + baseFile)
@@ -643,7 +650,7 @@ namespace SynthVox.VoxelMRI
                     }
                     double offset = (Tau - cue.Start - cue.Lead) / PlaybackRate;
                     if (clip && offset < clip.length - 0.01)
-                    { narration.clip = clip; narration.pitch = 1; narration.time = Mathf.Clamp((float)offset, 0, clip.length - 0.01f); narration.Play(); playingClip = cue.Clip; }
+                    { narration.clip = clip; narration.pitch = pitch; narration.time = Mathf.Clamp((float)offset, 0, clip.length - 0.01f); narration.Play(); playingClip = cue.Clip; }
                 }
             }
         }
