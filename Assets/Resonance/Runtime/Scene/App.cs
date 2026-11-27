@@ -596,7 +596,8 @@ namespace SynthVox.VoxelMRI
                 Tau += advance;
                 if (!FixedStep && narration.isPlaying && Cue != null && playingClip == Cue.Clip)
                 {
-                    double ta = Cue.Start + Cue.Lead + narration.time * PlaybackRate;
+                    double timeScale = (Mathf.Abs(narration.pitch - 1f) < 0.05f) ? PlaybackRate : 1.0;
+                    double ta = Cue.Start + Cue.Lead + narration.time * timeScale;
                     double e = ta - Tau; Tau = Math.Abs(e) > 0.030 ? ta : Tau + 0.1 * e;
                 }
                 if (Tau >= step.Len)
@@ -635,6 +636,7 @@ namespace SynthVox.VoxelMRI
                     string path = PlaybackRate == 1 ? cue.Clip : "NarrationSpeed" + PlaybackRate + "/" + cue.Clip.Substring("Narration/".Length);
                     var clip = Resources.Load<AudioClip>(path);
                     float pitch = 1f;
+                    bool isSpedUpFile = (clip != null);
                     if (clip == null)
                     {
                         // Load regional audio clip and pitch-scale it to 2x or 4x
@@ -648,7 +650,8 @@ namespace SynthVox.VoxelMRI
                                                                 : ("NarrationSpeed" + PlaybackRate + "/am_michael/" + baseFile);
                         clip = Resources.Load<AudioClip>(fallbackPath);
                     }
-                    double offset = (Tau - cue.Start - cue.Lead) / PlaybackRate;
+                    double offset = (isSpedUpFile && PlaybackRate > 1) ? (Tau - cue.Start - cue.Lead) / PlaybackRate
+                                                                      : (Tau - cue.Start - cue.Lead);
                     if (clip && offset < clip.length - 0.01)
                     { narration.clip = clip; narration.pitch = pitch; narration.time = Mathf.Clamp((float)offset, 0, clip.length - 0.01f); narration.Play(); playingClip = cue.Clip; }
                 }
