@@ -47,3 +47,5 @@ local.properties
 # Meta XR SDK DevAgent settings: holds this machine's address and an access token; never commit (ResonanceBuildSanitizer keeps them out of builds)
 Assets/Resources/DevAgentSettings.asset
 Assets/Resources/DevAgentSettings.asset.meta
+
+push_to_github.bat
