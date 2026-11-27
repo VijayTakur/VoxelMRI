@@ -1,0 +1,2163 @@
+﻿{
+    "version":  10,
+    "speed":  1.12,
+    "steps":  [
+                  {
+                      "step":  1,
+                      "title":  "[HI - Hindi] The scanner (Scanner Parichay)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "1.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Yeh ek MRI scanner hai: Yeh chumbakatva aur radio tarango se shareer ke andar ki chhavi banata hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "scanner"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.6,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Yeh chandi ki windings mukhya chumbak banati hain, jo 133 amperes ka sthir current le jaati hain.",
+                                       "generic":  "These silver windings form the main magnet, carrying a steady current.",
+                                       "refs":  [
+                                                    "coil.b0"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  7.05,
+                                       "durGeneric":  4.725,
+                                       "clip":  "Narration/hi_hindi/c01_02",
+                                       "clipGeneric":  "Narration/am_michael/c01_02g"
+                                   },
+                                   {
+                                       "id":  "1.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Inka kshetra B0 bore ke saath 1 tesla par chalta hai; yeh rekhaayein use trace karti hain.",
+                                       "generic":  "Their field, B0, runs along the bore; these lines trace it.",
+                                       "refs":  [
+                                                    "field.b"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.35,
+                                       "durGeneric":  4.125,
+                                       "clip":  "Narration/hi_hindi/c01_03",
+                                       "clipGeneric":  "Narration/am_michael/c01_03g"
+                                   },
+                                   {
+                                       "id":  "1.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Yeh teer dishayein dikhaate hain: Baingani mein Z, bore aur kshetra ke saath chalta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "axis.z"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.8,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Naarangi Y oopar ki taraf hai; Cyan X bore ke aar-paar sanket karta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "axis.y",
+                                                    "axis.x"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.675,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Chumbak ke andar teen gradient coils hain; pratyek kshetra mein parivartan laati hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "gradients"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  6.2,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Pratyek ka apna disha rang hai: X coils cyan, Y naarangi, Z baingani.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "gradients"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.425,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_07",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Coral RF coil transmit karti hai; chhota loop tissue signal ko receive karta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.rf",
+                                                    "coil.rx"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.725,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Ek cable receive coil ke voltage ko sampling electronics tak le jaati hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.rx",
+                                                    "rx"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.95,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_09",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "1.10",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Bore mein haath rakha hai; scanner ise slice by slice chhavi banayega.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "hand"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.775,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c01_10",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  2,
+                      "title":  "[HI - Hindi] From one spin to spatial encoding (Spin aur Sthanik Encoding)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "2.14",
+                                       "demo":  "single",
+                                       "text":  "[HI - Hindi] Ek hydrogen naabhik se shuru karein: iska spin ise chumbakiya kshan deta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.175,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.15",
+                                       "demo":  "single",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This arrow shows the spin state\u0027s expectation value; its transverse component precesses around the field.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  7.125,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.16",
+                                       "demo":  "single",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The local magnetic field sets the Larmor frequency; here we slow that precession.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.7,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.17",
+                                       "demo":  "singleRF",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - A resonant transverse RF field rotates the spin state, changing the moment\u0027s direction.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.025,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.18",
+                                       "demo":  "uniform",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Now fill this three-dimensional grid with identical small samples of hydrogen spins.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.975,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.19",
+                                       "demo":  "uniform",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Each sample sees the same ideal field and pulse, so all net moments tip together.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.65,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.20",
+                                       "demo":  "t1",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - After excitation, longitudinal magnetization recovers through energy exchange with the molecular surroundings.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  7.9,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_07",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.21",
+                                       "demo":  "t1",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - T one is the time to recover about sixty-three percent of the missing longitudinal magnetization.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.95,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.22",
+                                       "demo":  "t2",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Transverse coherence also decays: T two leaves about thirty-seven percent after one time constant.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  7.25,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_09",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.23",
+                                       "demo":  "mixture",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Now two materials have different relaxation times and local frequency offsets.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.75,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_10",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.24",
+                                       "demo":  "mixture",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Molecular motion and fluctuating magnetic interactions influence relaxation; shielding and susceptibility affect local resonance.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  9.4,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_11",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.25",
+                                       "demo":  "mixture",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Electrical permittivity influences RF-field distribution; it alone does not determine these relaxation times.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  8.2,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_12",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.26",
+                                       "demo":  "slice",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - During RF excitation, G z makes resonance frequency vary with z across this volume.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.775,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_13",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.27",
+                                       "demo":  "slice",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The RF frequency band excites a slab; these outer moments remain longitudinal.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.0,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_14",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.28",
+                                       "demo":  "gx",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - During readout, G x makes precession frequency vary with x throughout the excited slice.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.025,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_15",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.29",
+                                       "demo":  "gx",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Positions sharing x contribute at the same frequency, so this measurement alone combines their contributions.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  7.4,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_16",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.30",
+                                       "demo":  "gy",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - A brief G y pulse accumulates different phases at different y positions.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.425,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_17",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.31",
+                                       "demo":  "gyHold",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - When G y ends, its frequency shift ends, while the accumulated phase differences remain.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.475,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_18",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.32",
+                                       "demo":  "pair0",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Follow these two samples: they share x but occupy different y positions.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.1,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_19",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.33",
+                                       "demo":  "pair0",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Their first measurement adds both contributions: point eight plus point three gives one point one.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.525,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_20",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.34",
+                                       "demo":  "pair1",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - A second phase encoding makes their relative phase half a turn; their contributions now subtract.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  6.625,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_21",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.35",
+                                       "demo":  "recover",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Combining those two measurements recovers each contribution; many y positions require more independent encodings.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  7.7,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_22",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.36",
+                                       "demo":  "recover",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Each k-space sample combines the excited slice; a complete set reconstructs the spatial voxel values.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  7.4,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_23",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This small white box marks a block of the hand, five by five by ten millimetres.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "region"
+                                                ],
+                                       "sim":  {
+                                                   "hold":  "0"
+                                               },
+                                       "dur":  5.675,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_24",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Here that hand sample fills the grid; Sync can match its orientation to the scanner.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "cube"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.675,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_25",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Use Sync to match the hand\u0027s orientation, or unlock it and turn the tissue independently.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "cube",
+                                                    "scanner"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  6.2,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_26",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This three-dimensional grid has six by six by eight sampled tissue moments.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.275,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_27",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Each arrow initially shows the net magnetization of a small tissue sample.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.35,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_28",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The M control switches between net magnetization and an illustrative microscopic moment.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  6.225,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_29",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The Phase control colours the moments by their transverse phase.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.15,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_30",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - The arrows change direction and length as the sample\u0027s magnetization changes.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.45,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_31",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - Select a moment to follow that sample in the enlarged views.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "closeup"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.025,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_32",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.10",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This circle carries the colours: each colour is one direction across the field.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "closeup.rot"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.2,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_33",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.11",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This plot will show each coil\u0027s current against time: the pulse sequence.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "sequence"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.6,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_34",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.12",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - This plot will show the signal measured by the receive loop.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal.trace",
+                                                    "coil.rx"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.975,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_35",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "2.13",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Spin aur Sthanik Encoding - And here the measurements will collect and become an image.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "kspace",
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.65,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c02_36",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  3,
+                      "title":  "[HI - Hindi] Resonance (RF Anunaad aur Bloch)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "3.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Is kshetra mein, protons 42.6 megahertz par precess karte hain: Larmor frequency.",
+                                       "generic":  "In this field, protons precess at the Larmor frequency, set by the field.",
+                                       "refs":  [
+                                                    "closeup.lab",
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "hard1.pre.start",
+                                                                "hard1.pre.start+3c"
+                                                            ],
+                                                   "speed":  "carrier"
+                                               },
+                                       "dur":  6.15,
+                                       "durGeneric":  5.275,
+                                       "clip":  "Narration/hi_hindi/c03_01",
+                                       "clipGeneric":  "Narration/am_michael/c03_01g"
+                                   },
+                                   {
+                                       "id":  "3.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Inka ghoomna yahan dheema dikhaya gaya hai, har do second mein ek chakkar.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "closeup.lab"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.55,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c03_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "3.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Ab RF coil ka current ek kamzor B1 kshetra banata hai, jo usi aavriti par ghoomta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "field.b1",
+                                                    "coil.rf"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "hard1.rf.start",
+                                                                "hard1.rf.start+3c"
+                                                            ],
+                                                   "speed":  "carrier"
+                                               },
+                                       "dur":  5.975,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c03_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "3.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] RF Anunaad aur Bloch - These coral arrows show B1 filling the whole coil.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "field.b1"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.start+5c"
+                                                            ],
+                                                   "speed":  "carrier"
+                                               },
+                                       "dur":  3.525,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c03_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "3.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] RF Anunaad aur Bloch - The second view turns with that field, and time runs ten thousand times slower.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "closeup.rot",
+                                                    "cube.b1"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.25,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c03_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "3.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] RF Anunaad aur Bloch - Near resonance, the rotating drive steadily tips the tissue\u0027s net magnetization.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf@0.5"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.65,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c03_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "3.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] RF Anunaad aur Bloch - The tipping adds up, though this field is 85 thousand times weaker than the magnet\u0027s.",
+                                       "generic":  "The tipping adds up, though this field is far weaker than the magnet\u0027s.",
+                                       "refs":  [
+                                                    "closeup.rot",
+                                                    "cube.b1"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf@0.95"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.75,
+                                       "durGeneric":  4.4,
+                                       "clip":  "Narration/hi_hindi/c03_07",
+                                       "clipGeneric":  "Narration/am_michael/c03_07g"
+                                   },
+                                   {
+                                       "id":  "3.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] RF Anunaad aur Bloch - Transverse magnetization is now strong, with matching phases across the excited tissue.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  6.275,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c03_08",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  4,
+                      "title":  "[HI - Hindi] Signal (Signal aur Antenna Voltage)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "4.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Scanner mein, tipped protons prati second 42.6 million baar ghoomte hain.",
+                                       "generic":  "In the scanner, the tipped protons sweep round at the Larmor frequency.",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "hard1.rf.end",
+                                                                "hard1.rf.end+3c"
+                                                            ],
+                                                   "speed":  "carrier"
+                                               },
+                                       "dur":  5.925,
+                                       "durGeneric":  4.675,
+                                       "clip":  "Narration/hi_hindi/c04_01",
+                                       "clipGeneric":  "Narration/am_michael/c04_01g"
+                                   },
+                                   {
+                                       "id":  "4.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Badalta chumbakiya flux receive loop mein voltage induce karta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.rx"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+5c"
+                                                            ],
+                                                   "speed":  "carrier"
+                                               },
+                                       "dur":  4.65,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Receiver us voltage ko prati second 122.88 million baar sample karta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "rx.adc"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+50us"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  6.85,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - It multiplies each sample by a cosine and a sine at the RF frequency.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "rx.mix"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.3,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Filters keep the slow part: 32 thousand number pairs a second.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "rx.filter"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.9,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Each pair is this arrow, I and Q: the tipped magnetization as the coil sees it.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.5,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Its colour is its phase, the same colours as the protons.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.3,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_07",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Now time runs a hundred times faster.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+3ms"
+                                                            ],
+                                                   "speed":  "relax"
+                                               },
+                                       "dur":  3.0,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Each pair joins this line in the signal plot, drawn against time.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal.trace"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+12ms"
+                                                            ],
+                                                   "speed":  "relax"
+                                               },
+                                       "dur":  4.475,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_09",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.10",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - The signal shrinks: across the hand the field differs by millionths, so protons drift apart.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal.trace",
+                                                    "hand.glow"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+25ms"
+                                                            ],
+                                                   "speed":  "relax"
+                                               },
+                                       "dur":  6.35,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_10",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.11",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Each proton\u0027s tip fades, and its alignment along the field regrows.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+45ms"
+                                                            ],
+                                                   "speed":  "relax"
+                                               },
+                                       "dur":  4.8,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_11",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.12",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Muscle\u0027s tipped part fades within tens of milliseconds.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.kind:muscle"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.rf.end+70ms"
+                                                            ],
+                                                   "speed":  "relax"
+                                               },
+                                       "dur":  3.85,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_12",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "4.13",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Signal aur Antenna Voltage - Fat\u0027s fades more slowly, and fat\u0027s protons turn slightly slower, so their colour drifts.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.kind:fat"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard1.fid.end"
+                                                            ],
+                                                   "speed":  "relax"
+                                               },
+                                       "dur":  6.275,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c04_13",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  5,
+                      "title":  "[HI - Hindi] Gradient (Gz Gradient Kshetra)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "5.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Viraam ke baad, protons kshetra ke saath wapas aakar phir tip hote hain.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "cut":  "hard2.rf.end"
+                                               },
+                                       "dur":  4.45,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Yeh Z gradient coils hain, baingani rang mein.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gz"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.35,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Inka current pulse sequence mein, Gz row par dikhta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "sequence"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.05,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - It makes the field grow along the bore: the lines brighten where it is stronger.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "field.b"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard2.gzp.flat@0.3"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.05,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - In the block, this violet arrow shows the field rising along z.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "cube.field"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard2.gzp.flat@0.5"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.325,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - Each plane now precesses at its own frequency, so the colours twist along z.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard2.gzp.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.2,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - When the current stops, every plane shares one frequency again, and the twist stays.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard2.gap.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.625,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_07",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - With phases fanned out, the protons add up to almost nothing: the signal vanishes.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.55,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - Reversing the current unwinds the twist.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gz"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "hard2.gzm.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  3.0,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_09",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "5.10",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gz Gradient Kshetra - The colours line up again, and the signal returns: an echo.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal",
+                                                    "spins.all"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.175,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c05_10",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  6,
+                      "title":  "[HI - Hindi] Slice (Slice Chayan aur Pulse)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "6.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Ek aur viraam ke baad, Z coils phir se current le jaati hain.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gz"
+                                                ],
+                                       "sim":  {
+                                                   "cut":  "s0.r0.ssup.end"
+                                               },
+                                       "dur":  3.9,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "6.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Pratyek plane ki frequency bore ke saath badhti hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "field.b",
+                                                    "cube.field"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.125,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "6.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Z gradient active hone par, yeh pulse center frequency madhya plane ko target karti hai.",
+                                       "generic":  "With the z gradient active, this pulse's centre frequency targets one plane.",
+                                       "refs":  [
+                                                    "coil.rf",
+                                                    "coil.gz"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.ss@0.25"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.675,
+                                       "durGeneric":  5.4,
+                                       "clip":  "Narration/hi_hindi/c06_03",
+                                       "clipGeneric":  "Narration/am_michael/c06_03g"
+                                   },
+                                   {
+                                       "id":  "6.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - Its field reaches the whole volume at once.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "field.b1"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.ss@0.4"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  3.1,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "6.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - Only protons in a 1500-hertz band stay in step, so only their tipping adds up.",
+                                       "generic":  "Only protons in a narrow frequency band stay in step, so only their tipping adds up.",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.ss@0.62"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  6.15,
+                                       "durGeneric":  5.9,
+                                       "clip":  "Narration/hi_hindi/c06_05",
+                                       "clipGeneric":  "Narration/am_michael/c06_05g"
+                                   },
+                                   {
+                                       "id":  "6.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - Elsewhere the field slips past the protons, and its pushes cancel: they stay dim.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.off"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.ss.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.45,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "6.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - The tipped protons form a slab 5 millimetres thick.",
+                                       "generic":  "The tipped protons form one slab.",
+                                       "refs":  [
+                                                    "spins.band",
+                                                    "hand.glow"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.775,
+                                       "durGeneric":  2.65,
+                                       "clip":  "Narration/hi_hindi/c06_07",
+                                       "clipGeneric":  "Narration/am_michael/c06_07g"
+                                   },
+                                   {
+                                       "id":  "6.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - Its thickness is the pulse\u0027s bandwidth divided by how fast frequency changes along z.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  6.15,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "6.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - Through the slab\u0027s thickness, their colours have drifted apart.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.95,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_09",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "6.10",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Slice Chayan aur Pulse - A reversed z pulse, half as long, brings them back in line.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gz"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.reph.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.35,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c06_10",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  7,
+                      "title":  "[HI - Hindi] Readout (Gx Readout aur Echo)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "7.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Yeh X gradient coils hain, cyan rang mein.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gx"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "s0.r0.reph.end",
+                                                                "s0.r0.pe.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  3.35,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Ek chhota reversed pulse pehle slab ke rango ko X ke saath wind karta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band",
+                                                    "cube.field"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.pre.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.25,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Tab current flip hota hai, aur receiver sampling shuru karta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gx"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.adc.start+0.1ms"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  3.85,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - The field now rises along x, as the cyan arrow shows.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "cube.field",
+                                                    "field.b"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.adc.start+0.4ms"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.325,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - So protons at each x precess at their own rate, unwinding the twist.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.adc.start+0.8ms"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.875,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - Halfway, the twist is undone: one colour again, and the signal peaks.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "signal.trace",
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.echo"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.875,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - Every sample is the sum over the whole slab at that instant.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band",
+                                                    "signal.trace"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.echo+0.4ms"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.225,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_07",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - Protons sharing an x but not a y turn alike, so this readout cannot separate them.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.col"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r0.adc.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.925,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - These samples fill one row of a table of measurements, called k-space.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "kspace.row"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.725,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_09",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "7.10",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gx Readout aur Echo - Along the row, kx counts the turns of x twist at each sample.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "kspace.row"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.475,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c07_10",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  8,
+                      "title":  "[HI - Hindi] Phase (Gy Phase Encoding Grid)",
+                      "strobe":  "",
+                      "cues":  [
+                                   {
+                                       "id":  "8.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Viraam ke baad, wahi slab phir se excite hota hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+                                                   "cut":  "s0.r1.reph.end"
+                                               },
+                                       "dur":  3.575,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Is baar Y gradient coils, naarangi mein, pehle pulse le jaati hain.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gy",
+                                                    "sequence"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r1.pe.up.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.45,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Kshetra ab Y ke saath badhta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "cube.field",
+                                                    "field.b"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r1.pe.flat@0.5"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  2.5,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gy Phase Encoding Grid - Protons higher up precess faster, and the colours twist along y.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r1.pe.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  4.625,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gy Phase Encoding Grid - When the current stops, the twist stays.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  2.7,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gy Phase Encoding Grid - Its number of turns, ky, is set by the pulse\u0027s strength times its duration.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gy",
+                                                    "kspace"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.075,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gy Phase Encoding Grid - The readout then runs as before.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "coil.gx"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r1.adc.start+0.2ms"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  2.625,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_07",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.8",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gy Phase Encoding Grid - Each sample now adds up the slab\u0027s protons with the y twist included.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band",
+                                                    "signal.trace"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r1.adc@0.8"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  5.175,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_08",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "8.9",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Gy Phase Encoding Grid - These samples fill a different row of k-space.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "kspace.row"
+                                                ],
+                                       "sim":  {
+                                                   "span":  [
+                                                                "",
+                                                                "s0.r1.adc.end"
+                                                            ],
+                                                   "speed":  "pulse"
+                                               },
+                                       "dur":  3.125,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c08_09",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  9,
+                      "title":  "[HI - Hindi] Image (K-Space aur 2D Chhavi)",
+                      "strobe":  "rows",
+                      "cues":  [
+                                   {
+                                       "id":  "9.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Scanner ise dohrata hai, har baar ek alag Y pulse ke saath.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.2,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "9.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Yahan pratyek repetition keval uske echo par dikhta hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.band"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.5,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "9.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Adhik turns K-space ke madhya se door waali rows ko bharte hain.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "kspace"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.85,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "9.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] K-Space aur 2D Chhavi - The image forms where the slab is, sharpening as rows arrive.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "image.slabs",
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.45,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "9.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] K-Space aur 2D Chhavi - For each point, the samples are added again with that point\u0027s twists undone.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.875,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "9.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] K-Space aur 2D Chhavi - Only that point\u0027s own signal adds up; the rest cancels.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.1,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_06",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "9.7",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] K-Space aur 2D Chhavi - Rows with few turns carry the most signal; outer rows add the fine detail.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "kspace"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.375,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c09_07",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  },
+                  {
+                      "step":  10,
+                      "title":  "[HI - Hindi] Volume (Sampoorna 3D Volume Scan)",
+                      "strobe":  "slices",
+                      "cues":  [
+                                   {
+                                       "id":  "10.1",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] RF frequency badalkar bore ke saath matching plane ko move karein.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "hand.glow",
+                                                    "image.slabs"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.775,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c10_01",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "10.2",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Pratyek slab ko usi tarah excite aur measure kiya jaata hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "image.slabs"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  3.6,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c10_02",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "10.3",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Poora stack haath ko cover karta hai, har slice measure hone ke baad hi judti hai.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "recon",
+                                                    "image.slabs"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.55,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c10_03",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "10.4",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Sampoorna 3D Volume Scan - Its brightness comes from each tissue\u0027s protons and how fast they relax.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.625,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c10_04",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "10.5",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Sampoorna 3D Volume Scan - Cortical bone and tendon lose their signal within a millisecond, so they stay dark.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  5.6,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c10_05",
+                                       "clipGeneric":  ""
+                                   },
+                                   {
+                                       "id":  "10.6",
+                                       "demo":  "",
+                                       "text":  "[HI - Hindi] Sampoorna 3D Volume Scan - Every sample, row and image here came from the protons you watched.",
+                                       "generic":  "",
+                                       "refs":  [
+                                                    "spins.all",
+                                                    "image"
+                                                ],
+                                       "sim":  {
+
+                                               },
+                                       "dur":  4.575,
+                                       "durGeneric":  0.0,
+                                       "clip":  "Narration/hi_hindi/c10_06",
+                                       "clipGeneric":  ""
+                                   }
+                               ]
+                  }
+              ]
+}
